@@ -1,0 +1,41 @@
+:root { --elincou-button-green: #61bb78; }
+body.home [data-brand-button] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding-inline: 1.25rem;
+  border: 1px solid var(--elincou-button-green);
+  background: var(--elincou-button-green);
+  color: white;
+  text-decoration: none;
+  transition: color 220ms ease, background-color 220ms ease;
+}
+body.home [data-brand-button="secondary"],
+body.home [data-brand-button="primary"]:is(:hover,:focus-visible) {
+  color: var(--elincou-button-green);
+  background: transparent;
+  border-color: var(--elincou-button-green);
+}
+body.home [data-brand-button="secondary"]:is(:hover,:focus-visible) {
+  color: white;
+  background: var(--elincou-button-green);
+  border-color: var(--elincou-button-green);
+}
+body.home [data-brand-button] > .brand-button-dot {
+  display: inline-block;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border: 0;
+  clip-path: circle(50%);
+  background: var(--brand-button-dot-color, currentColor);
+}
+.catalogue-hero .catalogue-button:first-child::after,
+.catalogue-card__body a::before { content: none; }
+@media (max-width: 750px) {
+  body.home .elincou-nav__contact[data-brand-button] { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.home [data-brand-button] { transition: none; }
+}
