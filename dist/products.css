@@ -45,7 +45,7 @@
   font-weight: 400;
   text-transform: uppercase;
 }
-.catalogue-keyline { width: min(11rem, 100%); margin-top: .65rem; }
+.catalogue-keyline { margin-top: .65rem; }
 .catalogue-page main h1 {
   margin-block: clamp(25px, 2.65vw, 50px) clamp(18px, 1.6vw, 30px);
   font-size: clamp(3rem, 5.4vw, 6.5rem);

@@ -24,7 +24,6 @@
   letter-spacing: .1em;
   text-transform: uppercase;
 }
-.legal-hero__line { width: 8.5rem; }
 .legal-hero h1 {
   margin: clamp(24px, 2.5vw, 40px) 0 0;
   max-width: 14ch;
