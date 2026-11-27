@@ -21,3 +21,21 @@ form.addEventListener("submit", (event) => {
   location.href = "mailto:hello@elincou.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 });
 form.hidden = false;
+
+const art = document.querySelector(".contact-art");
+const stack = art.querySelector(".optic-stack");
+const interactive = matchMedia("(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)");
+art.addEventListener("pointermove", (event) => {
+  if (!interactive.matches) return;
+  const bounds = art.getBoundingClientRect();
+  const x = (event.clientX - bounds.left) / bounds.width - .5;
+  const y = (event.clientY - bounds.top) / bounds.height - .5;
+  stack.style.setProperty("--tilt-x", x * 18 + "deg");
+  stack.style.setProperty("--tilt-y", -y * 12 + "deg");
+});
+function resetTilt() {
+  stack.style.removeProperty("--tilt-x");
+  stack.style.removeProperty("--tilt-y");
+}
+art.addEventListener("pointerleave", resetTilt);
+interactive.addEventListener("change", resetTilt);
