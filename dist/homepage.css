@@ -17,6 +17,9 @@ body.home {
 .pcard__video, .cta__video { opacity: 1; }
 section[id] { scroll-margin-top: var(--head-h); }
 .marquee:hover *, .marquee:focus-within * { animation-play-state: paused; }
+.el-marquee__track { animation-duration: var(--marquee-duration, 30s); animation-play-state: paused; }
+.el-marquee__track.is-ready { animation-play-state: running; }
+.el-marquee__group, .el-marquee__motif { display: flex; flex: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .pcard { position: static; }

@@ -401,6 +401,34 @@ function setupFaq() {
   }));
 }
 
+function setupMarquee() {
+  const marquee = document.querySelector(".el-marquee");
+  if (!marquee) return;
+
+  const track = marquee.querySelector(".el-marquee__track");
+  const groups = track.children;
+  const motif = groups[0].firstElementChild;
+
+  function fitTrack() {
+    const motifWidth = motif.getBoundingClientRect().width;
+    if (motifWidth === 0) return;
+
+    // Either half of the track must cover the viewport at the loop boundary.
+    const repetitions = Math.max(1, Math.ceil(marquee.clientWidth / motifWidth));
+    for (const group of groups) {
+      while (group.childElementCount < repetitions) group.append(motif.cloneNode(true));
+      while (group.childElementCount > repetitions) group.lastElementChild.remove();
+    }
+    track.style.setProperty("--marquee-duration", repetitions * 30 + "s");
+    track.classList.add("is-ready");
+  }
+
+  fitTrack();
+  const observer = new ResizeObserver(fitTrack);
+  observer.observe(marquee);
+  observer.observe(motif);
+}
+
 revealPage();
 setupMenu();
 setupReveals();
@@ -410,3 +438,4 @@ if (!document.documentElement.classList.contains("portfolio-scroll")) setupSmoot
 setupVideos();
 if (byId("faq-list")) setupFaq();
 setupFooter();
+setupMarquee();

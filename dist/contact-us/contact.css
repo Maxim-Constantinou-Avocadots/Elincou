@@ -93,8 +93,8 @@
 .contact-page main :is(.enquiry-fields input, .enquiry-compose textarea):focus,
 .enquiry-topics input:focus-visible + span {
   border-color: var(--g);
-  outline: 2px solid var(--g);
-  outline-offset: -2px;
+  outline: 1px solid var(--g);
+  outline-offset: -1px;
 }
 .enquiry-fields { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; margin-bottom:1.4rem; }
 .enquiry-fields small { font-weight:400; color:#56685d; }
