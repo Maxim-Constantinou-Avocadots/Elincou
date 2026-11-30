@@ -487,12 +487,19 @@ html:has(.elincou-menu[open]), body:has(.elincou-menu[open]) { overflow: hidden;
   line-height: 1.58;
 }
 .hero__actions { margin-top: 1rem; gap: .6rem; }
-.hero .el-btn {
+.hero .el-btn,
+.faqs__contact {
   justify-content: center;
   gap: 1rem;
   height: 38px;
   padding-inline: 23px;
   font-weight: 400;
+}
+.faqs__contact {
+  margin-top: var(--el-space-6);
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
 }
 .hero .el-btn--accent {
   background: var(--hero-green);
@@ -567,7 +574,8 @@ html:has(.elincou-menu[open]), body:has(.elincou-menu[open]) { overflow: hidden;
   .hero__lines--compact { display: block; }
   .hero__sub { max-width: 39rem; line-height: 1.58; }
   .hero__actions { display: grid; max-width: 28rem; gap: .5rem; }
-  .hero .el-btn { height: 42px; width: 100%; }
+  .hero .el-btn, .faqs__contact { height: 42px; }
+  .hero .el-btn { width: 100%; }
   .hero__spectrum { height: 156px; }
 }
 @media (prefers-reduced-motion: reduce) {
