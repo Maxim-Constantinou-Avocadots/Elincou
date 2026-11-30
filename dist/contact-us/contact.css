@@ -92,7 +92,7 @@
 .contact-page main :focus-visible, .enquiry-topics input:focus-visible + span { outline:2px solid #4b9963; outline-offset:3px; }
 .enquiry-fields { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; margin-bottom:1.4rem; }
 .enquiry-fields small { font-weight:400; color:#56685d; }
-.enquiry-fields input, .enquiry-compose textarea { display:block; width:100%; margin-top:.4rem; padding:.75rem; border:0; border-bottom:1px solid #8b9e8e; border-radius:0; color:#15271a; background:#fff; font:inherit; font-size:1rem; font-weight:400; line-height:1.5; }
+.enquiry-fields input, .enquiry-compose textarea { display:block; width:100%; margin-top:.4rem; padding:.75rem; border:1px solid #8b9e8e; border-radius:0; color:#15271a; background:#fff; font:inherit; font-size:1rem; font-weight:400; line-height:1.5; }
 .enquiry-compose textarea { min-height:8rem; resize:vertical; margin-bottom:1.25rem; }
 .enquiry-status:empty { display:none; }
 .enquiry-status { margin-top:.8rem; }
