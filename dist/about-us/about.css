@@ -14,7 +14,7 @@
   overflow: hidden;
   padding: calc(var(--head-h) + clamp(42px, 3vw, 64px)) var(--about-gutter) clamp(64px, 6vw, 100px);
 }
-.about-hero__content { width: min(100%, 680px); }
+.about-hero__content { width: 73%; }
 .about-hero__eyebrow p {
   font-size: 1rem;
   font-weight: 400;
@@ -57,11 +57,11 @@
 }
 .about-statement__pin {
   display: grid;
-  place-items: center;
+  align-content: start;
   padding: clamp(64px, 8vw, 128px) var(--about-gutter);
 }
 .about-statement h2 {
-  width: min(100%, 1320px);
+  width: min(100%, 1560px);
   margin: 0;
   font-size: clamp(2.35rem, 4.6vw, 5.25rem);
   font-weight: 400;
@@ -74,7 +74,7 @@
   position: sticky;
   top: 0;
   min-height: 100svh;
-  padding-block: 2.2rem;
+  padding-block: clamp(48px, 11svh, 120px) 2.2rem;
 }
 .about-statement.is-pinned .about-statement__word { color: #828780; }
 .about-statement__word { display: inline-block; position: relative; }
@@ -175,6 +175,7 @@
   .about-team__disciplines li { min-height: 0; gap: 22px; padding: 22px; }
 }
 @media (max-width: 900px) {
+  .about-hero__content { width: 100%; }
   .about-hero__globe { opacity: .55; right: -140px; }
 }
 @media (max-width: 560px) {

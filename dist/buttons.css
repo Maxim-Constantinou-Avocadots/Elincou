@@ -22,6 +22,15 @@ body.home [data-brand-button="secondary"]:is(:hover,:focus-visible) {
   background: var(--elincou-button-green);
   border-color: var(--elincou-button-green);
 }
+body.home .elincou-nav__contact[data-brand-button] {
+  color: #fff;
+  background: #0e0e0e;
+  border-color: #0e0e0e;
+}
+body.home .elincou-nav__contact[data-brand-button]:is(:hover, :focus-visible) {
+  background: #292929;
+  border-color: #292929;
+}
 body.home [data-brand-button] > .brand-button-dot {
   display: inline-block;
   flex: none;
