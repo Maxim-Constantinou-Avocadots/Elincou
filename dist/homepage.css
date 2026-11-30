@@ -415,7 +415,6 @@ html:has(.elincou-menu[open]), body:has(.elincou-menu[open]) { overflow: hidden;
 }
 .loader {
   --intro-time: 860ms;
-  background: #0e120f;
   transition: transform 820ms var(--intro-wipe);
 }
 .loader::after {
@@ -447,8 +446,8 @@ html:has(.elincou-menu[open]), body:has(.elincou-menu[open]) { overflow: hidden;
 .loader__globe :nth-child(6) { animation-delay: 150ms; }
 .loader__globe :nth-child(7) { animation-delay: 180ms; }
 .loader__row, .loader__tag { animation: elincou-intro-type 520ms var(--intro-ease) both; }
-.loader__tag { color: #a8b7aa; }
-.loader__count { color: #b6c4b8; font-variant-numeric: tabular-nums; }
+.loader__tag { color: #b0b0b0; }
+.loader__count { color: #c2c2c2; font-variant-numeric: tabular-nums; }
 .loader__bar { height: 2px; }
 .loader__bar i { width: 100%; background: var(--hero-green); transform: scaleX(0); transform-origin: left; }
 .loader.is-done .loader__inner {
