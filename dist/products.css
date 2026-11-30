@@ -51,7 +51,7 @@
   font-size: clamp(3rem, 5.4vw, 6.5rem);
   line-height: 1.13;
 }
-.catalogue-intro, .catalogue-list__head p, .catalogue-contact p {
+.catalogue-intro, .catalogue-list__head p {
   color: var(--catalogue-muted);
   font-size: clamp(1rem, 1.35vw, 1.2rem);
   line-height: 1.58;
@@ -288,10 +288,6 @@
 .catalogue-empty { padding: 2rem 1.2rem; border: 1px solid var(--catalogue-line); background: var(--catalogue-pale); }
 .catalogue-empty h3 { font-size: 1.3rem; font-weight: 600; }
 .catalogue-empty p { margin-top: .45rem; color: var(--catalogue-muted); }
-.catalogue-contact { background: var(--catalogue-pale); }
-.catalogue-contact__inner { display: flex; justify-content: space-between; align-items: center; gap: 1.2rem; padding-block: clamp(40px, 6vw, 94px); }
-.catalogue-contact p { margin-top: .65rem; }
-.catalogue-contact a { flex-shrink: 0; }
 
 @media (min-width: 761px) and (min-height: 780px) {
   .catalogue-filters { position: sticky; top: calc(var(--head-h) + 1rem); }
@@ -311,7 +307,6 @@
   .catalogue-filter-groups label { min-height: 44px; }
   .catalogue-toolbar { gap: .45rem 1rem; margin-bottom: .9rem; }
   .catalogue-results { flex: 1 1 auto; }
-  .catalogue-contact__inner { flex-wrap: wrap; }
 }
 @media (max-width: 520px) {
   .catalogue-grid { grid-template-columns: minmax(0, 1fr); }
