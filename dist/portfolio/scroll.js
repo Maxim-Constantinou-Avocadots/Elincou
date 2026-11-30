@@ -1,6 +1,6 @@
 (() => {
   const cases = [...document.querySelectorAll(".portfolio-case")];
-  const closing = document.querySelector(".portfolio-close");
+  const footer = document.querySelector(".elincou-footer");
   const menu = document.getElementById("menu-panel");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const nativeTouchSnap = matchMedia("(hover: none) and (pointer: coarse)");
@@ -16,20 +16,22 @@
   function destinationFor(direction, distance) {
     const position = window.scrollY;
     const starts = cases.map(panel => panel.getBoundingClientRect().top + position);
-    const closingTop = closing.getBoundingClientRect().top + position;
+    const footerTop = footer.getBoundingClientRect().top + position;
+    const scrollLimit = document.documentElement.scrollHeight - window.innerHeight;
+    const footerStop = Math.min(footerTop, scrollLimit);
     const first = starts[0];
     const projected = position + direction * distance;
 
     if (position < first - edgeTolerance) {
       return direction > 0 && projected >= first - edgeTolerance ? first : null;
     }
-    if (position >= closingTop - edgeTolerance) {
-      if (direction > 0 || projected >= closingTop - edgeTolerance) return null;
+    if (position >= footerStop - edgeTolerance) {
+      if (direction > 0 || projected >= footerStop - edgeTolerance) return null;
       return starts.at(-1);
     }
 
     const index = starts.findLastIndex(top => top <= position + edgeTolerance);
-    const nextTop = starts[index + 1] ?? closingTop;
+    const nextTop = starts[index + 1] ?? footerTop;
     const lastReadablePosition = nextTop - window.innerHeight;
 
     // Keep all text reachable when zoom or a short viewport makes a panel taller than the screen.
@@ -37,7 +39,7 @@
       if (direction > 0 && position < lastReadablePosition - edgeTolerance) return null;
       if (direction < 0 && position > starts[index] + edgeTolerance) return null;
     }
-    return direction > 0 ? nextTop : starts[index - 1] ?? 0;
+    return direction > 0 ? Math.min(nextTop, footerStop) : starts[index - 1] ?? 0;
   }
 
   function cancelTransition() {
