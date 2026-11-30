@@ -406,7 +406,7 @@ setupMenu();
 setupReveals();
 setupDirectionalNavigation();
 if (byId("expertise")) setupScroll();
-setupSmoothWheel();
+if (!document.documentElement.classList.contains("portfolio-scroll")) setupSmoothWheel();
 setupVideos();
 if (byId("faq-list")) setupFaq();
 setupFooter();
