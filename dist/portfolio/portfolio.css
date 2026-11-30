@@ -1,10 +1,4 @@
-/* Snap on the document so touch, wheel, keyboard and anchor links share one scroll surface. */
 html.portfolio-scroll { scroll-padding-top: 0; }
-@media (prefers-reduced-motion: no-preference) {
-  html.portfolio-scroll { scroll-snap-type: y mandatory; }
-  .portfolio-hero, .portfolio-case, .portfolio-close { scroll-snap-align: start; scroll-snap-stop: always; }
-  .portfolio-page .elincou-footer { scroll-snap-align: end; }
-}
 .portfolio-page main {
   --portfolio-edge: #d4e0d6;
   --portfolio-ink: #182620;
