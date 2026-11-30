@@ -14,12 +14,23 @@ html.portfolio-scroll { scroll-padding-top: 0; }
   color: var(--portfolio-ink);
 }
 .portfolio-shell { width: 100%; padding-inline: var(--el-nav-gutter); }
-.portfolio-hero__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, .8fr);
-  align-items: end;
-  gap: clamp(32px, 7vw, 112px);
-  padding-block: clamp(55px, 8vw, 122px);
+.portfolio-hero { position: relative; overflow: hidden; isolation: isolate; }
+.portfolio-hero__inner { padding-block: clamp(44px, 2.8vw, 76px) clamp(44px, 2.3vw, 66px); }
+.portfolio-hero__copy { position: relative; z-index: 1; }
+.portfolio-hero__copy .portfolio-label { letter-spacing: 0; font-weight: 400; }
+.portfolio-hero__globe {
+  position: absolute;
+  top: 50%;
+  right: -7vw;
+  width: clamp(260px, 25vw, 760px);
+  height: auto;
+  translate: 0 -50%;
+  opacity: .68;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .portfolio-hero__globe { animation: portfolio-globe-turn 24s linear infinite; }
+  @keyframes portfolio-globe-turn { to { rotate: 1turn; } }
 }
 .portfolio-label {
   margin: 0;
@@ -34,35 +45,11 @@ html.portfolio-scroll { scroll-padding-top: 0; }
   letter-spacing: -.065em;
   line-height: 1.02;
 }
-.portfolio-hero h1 { font-size: clamp(3.05rem, 6.3vw, 7.5rem); margin-block: 2rem 1.1rem; }
+.portfolio-hero h1 { color: #111; font-size: clamp(3.2rem, 5.35vw, 9rem); line-height: 1.13; margin-block: clamp(36px, 2.7vw, 70px) clamp(22px, 1.5vw, 40px); }
 .portfolio-hero h1 span, .portfolio-case h2 span { color: var(--hero-green); }
-.portfolio-lead { max-width: 43ch; color: var(--portfolio-muted); font-size: clamp(1rem, 1.4vw, 1.25rem); line-height: 1.6; margin: 0; }
-.portfolio-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.6rem; }
-.portfolio-button { min-height: 46px; font-size: 1rem; }
-.portfolio-index {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  padding: clamp(22px, 3.1vw, 50px);
-  background: #0e1c16;
-  color: #fff;
-}
-.portfolio-index img { position: absolute; z-index: -1; width: 68%; height: auto; top: -34%; right: -16%; opacity: .11; transform: rotate(-25deg); }
-.portfolio-index h2 { color: #e3f0e6; font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 600; margin: 0 0 1.25rem; }
-.portfolio-index a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 54px;
-  border-top: 1px solid #425b4b;
-  color: #fff;
-  font-size: clamp(1rem, 1.6vw, 1.4rem);
-  text-decoration: none;
-  transition: color .25s, padding .25s, background .25s;
-}
-.portfolio-index a span { width: 8px; height: 8px; flex: none; background: var(--hero-green); clip-path: circle(50%); }
-.portfolio-index a:is(:hover, :focus-visible) { padding-inline: .75rem; color: #abe2b9; background: #1a3023; }
+.portfolio-lead { max-width: min(65rem, 60%, 100ch); color: var(--portfolio-muted); font-size: 1rem; line-height: 1.6; margin: 0; }
+.portfolio-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: clamp(24px, 2vw, 48px); }
+.portfolio-button { min-height: 40px; font-size: .95rem; }
 .portfolio-page main a:focus-visible { outline: 2px solid #479b66; outline-offset: 3px; }
 .portfolio-case {
   border-top: 1px solid var(--portfolio-edge);
@@ -126,8 +113,8 @@ html.portfolio-scroll { scroll-padding-top: 0; }
 .portfolio-story dt { margin-bottom: .75rem; color: var(--portfolio-muted); font-size: .875rem; font-weight: 600; text-transform: uppercase; }
 .portfolio-story dd { max-width: 60ch; margin: 0; line-height: 1.6; }
 @media (max-width: 850px) {
-  .portfolio-hero__grid { grid-template-columns: 1fr; }
-  .portfolio-index img { width: min(48%, 300px); top: -30%; right: -7%; }
+  .portfolio-hero__globe { right: -14%; opacity: .28; }
+  .portfolio-lead { max-width: 54ch; }
 }
 @media (max-width: 650px) {
   .portfolio-story { grid-template-columns: 1fr; }
@@ -139,5 +126,4 @@ html.portfolio-scroll { scroll-padding-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html.portfolio-scroll { scroll-behavior: auto; }
-  .portfolio-index a { transition: none; }
 }
