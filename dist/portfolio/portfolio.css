@@ -14,10 +14,7 @@ html.portfolio-scroll { scroll-padding-top: 0; }
   color: var(--portfolio-ink);
 }
 .portfolio-shell { width: 100%; padding-inline: var(--el-nav-gutter); }
-.portfolio-hero { position: relative; overflow: hidden; isolation: isolate; }
-.portfolio-hero__inner { padding-block: clamp(44px, 2.8vw, 76px) clamp(44px, 2.3vw, 66px); }
-.portfolio-hero__copy { position: relative; z-index: 1; }
-.portfolio-hero__copy .portfolio-label { letter-spacing: 0; font-weight: 400; }
+.portfolio-label { letter-spacing: 0; font-weight: 400; }
 .portfolio-hero__globe {
   position: absolute;
   top: 50%;
@@ -39,17 +36,13 @@ html.portfolio-scroll { scroll-padding-top: 0; }
   font-weight: 600;
   text-transform: uppercase;
 }
-.portfolio-hero h1, .portfolio-case h2 {
+.portfolio-case h2 {
   margin: 0;
   font-weight: 400;
   letter-spacing: -.065em;
   line-height: 1.02;
 }
-.portfolio-hero h1 { color: #111; font-size: clamp(3.2rem, 5.35vw, 9rem); line-height: 1.13; margin-block: clamp(36px, 2.7vw, 70px) clamp(22px, 1.5vw, 40px); }
-.portfolio-hero h1 span, .portfolio-case h2 span { color: var(--hero-green); }
-.portfolio-lead { max-width: min(65rem, 60%, 100ch); color: var(--portfolio-muted); font-size: 1rem; line-height: 1.6; margin: 0; }
-.portfolio-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: clamp(24px, 2vw, 48px); }
-.portfolio-button { min-height: 40px; font-size: .95rem; }
+.portfolio-case h2 span { color: var(--hero-green); }
 .portfolio-page main a:focus-visible { outline: 2px solid #479b66; outline-offset: 3px; }
 .portfolio-case {
   border-top: 1px solid var(--portfolio-edge);
@@ -113,16 +106,10 @@ html.portfolio-scroll { scroll-padding-top: 0; }
 .portfolio-story dt { margin-bottom: .75rem; color: var(--portfolio-muted); font-size: .875rem; font-weight: 600; text-transform: uppercase; }
 .portfolio-story dd { max-width: 60ch; margin: 0; line-height: 1.6; }
 @media (max-width: 850px) {
-  .portfolio-hero__globe { right: -14%; opacity: .28; }
-  .portfolio-lead { max-width: 54ch; }
 }
 @media (max-width: 650px) {
   .portfolio-story { grid-template-columns: 1fr; }
   .portfolio-story dt { margin-bottom: .4rem; }
-}
-@media (max-width: 450px) {
-  .portfolio-hero h1 { font-size: clamp(2.6rem, 11vw, 3.05rem); }
-  .portfolio-button { padding-inline: .9rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html.portfolio-scroll { scroll-behavior: auto; }

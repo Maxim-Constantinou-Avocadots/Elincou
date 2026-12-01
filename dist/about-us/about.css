@@ -5,51 +5,10 @@
   --about-surface: #fff;
 }
 .home.about-page { overflow-x: clip; }
-.about-page main { background: var(--about-surface); color: var(--about-ink); }
+.about-page main { padding-top: var(--head-h); background: var(--about-surface); color: var(--about-ink); }
 .about-page main p { margin: 0; }
 
-.about-hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  padding: calc(var(--head-h) + clamp(42px, 3vw, 64px)) var(--about-gutter) clamp(64px, 6vw, 100px);
-}
-.about-hero__content { width: 73%; }
-.about-hero__eyebrow p {
-  font-size: 1rem;
-  font-weight: 400;
-  text-transform: uppercase;
-}
-.about-hero__keyline { margin-top: .4rem; }
-.about-hero h1 {
-  margin: clamp(28px, 2.6vw, 46px) 0 1.15rem;
-  font-size: clamp(2.85rem, 5.4vw, 6.5rem);
-  font-weight: 400;
-  letter-spacing: -.045em;
-  line-height: 1.09;
-}
 .about-period { color: var(--hero-green); }
-.about-hero__intro {
-  max-width: 62ch;
-  color: var(--about-muted);
-  font-size: clamp(1rem, 1.25vw, 1.2rem);
-  line-height: 1.58;
-}
-.about-hero__globe {
-  position: absolute;
-  z-index: -1;
-  top: calc(var(--head-h) + clamp(24px, 2.3vw, 54px));
-  right: -5.3vw;
-  width: clamp(260px, 26vw, 550px);
-  color: #e0e0e4;
-  rotate: -40deg;
-}
-.about-page.is-loaded:not(.intro-skip) .about-hero__eyebrow { animation: about-enter 750ms var(--intro-ease) 120ms both; }
-.about-page.is-loaded:not(.intro-skip) .about-hero h1 { animation: about-enter 960ms var(--intro-ease) 190ms both; }
-.about-page.is-loaded:not(.intro-skip) .about-hero__intro { animation: about-enter 900ms var(--intro-ease) 260ms both; }
-.about-page.is-loaded:not(.intro-skip) .about-hero__globe { animation: about-art 1300ms var(--intro-ease) 120ms both; }
-@keyframes about-enter { from { opacity: 0; transform: translateY(24px); } }
-@keyframes about-art { from { opacity: 0; transform: translateX(32px) rotate(10deg); } }
 
 .about-statement {
   background: #0e0f0d;
@@ -174,18 +133,10 @@
   .about-team__disciplines { grid-template-columns: minmax(0, 1fr); }
   .about-team__disciplines li { min-height: 0; gap: 22px; padding: 22px; }
 }
-@media (max-width: 900px) {
-  .about-hero__content { width: 100%; }
-  .about-hero__globe { opacity: .55; right: -140px; }
-}
 @media (max-width: 560px) {
-  .about-hero { padding-bottom: 64px; }
-  .about-hero__break { display: none; }
-  .about-hero__globe { opacity: .3; right: -150px; }
   .about-statement h2 { font-size: clamp(1.9rem, 7.5vw, 2.8rem); line-height: 1.22; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .about-page.is-loaded .about-hero * { animation: none !important; }
   .about-statement.is-pinned { min-height: auto; }
   .about-statement.is-pinned .about-statement__pin { position: static; min-height: auto; padding-block: 4rem; }
   .about-statement.is-pinned .about-statement__word { color: inherit; }

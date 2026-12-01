@@ -41,7 +41,6 @@ body.home [data-brand-button] > .brand-button-dot {
   clip-path: circle(50%);
   background: var(--brand-button-dot-color, currentColor);
 }
-.catalogue-hero .catalogue-button:first-child::after,
 .catalogue-card__body a::before { content: none; }
 @media (max-width: 750px) {
   body.home .elincou-nav__contact[data-brand-button] { display: none; }

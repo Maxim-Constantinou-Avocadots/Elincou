@@ -1,0 +1,134 @@
+.inner-hero {
+  --inner-hero-gutter: clamp(22px, 5.5vw, 108px);
+  background: var(--el-white);
+  color: var(--el-onyx);
+}
+
+.inner-hero__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 56%) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(24px, 3.5vw, 68px);
+  min-height: clamp(510px, 40vw, 760px);
+  padding: clamp(48px, 4vw, 76px) var(--inner-hero-gutter) clamp(44px, 4vw, 76px);
+}
+
+.inner-hero__copy {
+  align-self: start;
+}
+
+.inner-hero .inner-hero__eyebrow {
+  margin: 0;
+  color: #506157;
+  font-size: clamp(.81rem, .9vw, 1rem);
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.inner-hero .inner-hero__keyline {
+  margin-block: clamp(.7rem, 1vw, 1.1rem) 0;
+}
+
+main .inner-hero h1 {
+  margin: clamp(32px, 4vw, 74px) 0 clamp(20px, 2.4vw, 44px);
+  font-size: clamp(3rem, 7.4vw, 9.3rem);
+  font-weight: 400;
+  letter-spacing: -.07em;
+  line-height: 1;
+}
+
+main :is(.about-hero, .catalogue-hero).inner-hero h1 {
+  font-size: clamp(2.8rem, 5.85vw, 8.5rem);
+}
+
+.inner-hero .inner-hero__period {
+  color: var(--elincou-button-green);
+}
+
+.inner-hero .inner-hero__lead {
+  max-width: 40ch;
+  margin: 0;
+  color: #506157;
+  font-size: clamp(1rem, 1.25vw, 1.3rem);
+  line-height: 1.55;
+}
+
+.inner-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-top: clamp(1.5rem, 2vw, 2.35rem);
+}
+
+.inner-hero__actions a {
+  min-height: clamp(46px, 3.3vw, 60px);
+  padding-block: .55rem;
+  font-size: clamp(.9375rem, 1.1vw, 1.2rem);
+  font-weight: 600;
+}
+
+.inner-hero__art {
+  display: grid;
+  place-items: center;
+}
+
+.inner-hero__globe {
+  width: min(100%, 55svh, 29rem);
+  aspect-ratio: 1;
+  background-color: var(--elincou-button-green);
+  mask: url("/assets/Logo/elincou-discipline.svg") center / contain no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .is-loaded:not(.intro-skip) .inner-hero h1 {
+    animation: inner-hero-enter 850ms var(--intro-ease) both;
+  }
+
+  .is-loaded:not(.intro-skip) .inner-hero__art {
+    animation: inner-hero-enter 975ms var(--intro-ease) both;
+  }
+
+  .portfolio-hero .inner-hero__globe {
+    animation: inner-hero-rotate 24s linear infinite;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .inner-hero__globe { transition: transform 900ms var(--intro-ease); }
+    .inner-hero__globe:hover { transform: rotate(-9deg); }
+  }
+
+  @keyframes inner-hero-enter {
+    from { opacity: 0; transform: translateY(22px); }
+  }
+
+  @keyframes inner-hero-rotate {
+    to { rotate: 1turn; }
+  }
+}
+
+@media (max-width: 760px) {
+  .inner-hero__layout {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2rem;
+    min-height: 0;
+    padding-block: 42px 38px;
+  }
+
+  main .inner-hero h1 {
+    font-size: clamp(2.6rem, 10.8vw, 5.2rem);
+  }
+
+  main :is(.about-hero, .catalogue-hero).inner-hero h1 {
+    font-size: clamp(2.6rem, 9.5vw, 4.65rem);
+    text-wrap: balance;
+  }
+
+  :is(.about-hero, .catalogue-hero).inner-hero h1 br {
+    display: none;
+  }
+
+  .inner-hero__globe {
+    width: clamp(168px, 49vw, 260px);
+  }
+}

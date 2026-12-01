@@ -26,51 +26,10 @@
   cursor: pointer;
 }
 
-/* Products hero */
-.catalogue-hero { background: #fff; color: #101010; }
-.catalogue-hero__main {
-  position: relative;
-  isolation: isolate;
-  overflow: clip;
-  border-top: 1px solid #e3e4e3;
-}
-.catalogue-hero__copy {
-  position: relative;
-  z-index: 1;
-  width: min(67%, 68rem);
-  padding-block: clamp(48px, 3.65vw, 68px) clamp(42px, 3vw, 58px);
-}
-.catalogue-eyebrow {
-  font-size: clamp(.875rem, 1.18vw, 1.375rem);
-  font-weight: 400;
-  text-transform: uppercase;
-}
-.catalogue-keyline { margin-top: .65rem; }
-.catalogue-page main h1 {
-  margin-block: clamp(25px, 2.65vw, 50px) clamp(18px, 1.6vw, 30px);
-  font-size: clamp(3rem, 5.4vw, 6.5rem);
-  line-height: 1.13;
-}
-.catalogue-intro, .catalogue-list__head p {
+.catalogue-list__head p {
   color: var(--catalogue-muted);
   font-size: clamp(1rem, 1.35vw, 1.2rem);
   line-height: 1.58;
-}
-.catalogue-hero .catalogue-intro {
-  font-size: clamp(1rem, 1.25vw, 1.375rem);
-  font-weight: 400;
-}
-.catalogue-hero__copy .catalogue-button { margin-top: clamp(24px, 2vw, 36px); }
-.catalogue-hero__globe {
-  position: absolute;
-  z-index: 0;
-  top: 50%;
-  inset-inline-end: clamp(-10rem, -8vw, -4rem);
-  width: clamp(280px, 31vw, 620px);
-  height: auto;
-  opacity: .63;
-  transform: translateY(-50%) rotate(86deg);
-  pointer-events: none;
 }
 .catalogue-hero__strip { background: #101010; color: #fff; }
 .catalogue-hero__strip-inner {
@@ -296,11 +255,8 @@
   .catalogue-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
-  .catalogue-hero__copy { width: 100%; max-width: 34rem; }
-  .catalogue-hero__break { display: none; }
   .catalogue-page main h1 { font-size: clamp(2.65rem, 8vw, 4rem); }
   .catalogue-hero__strip a { font-size: .8125rem; }
-  .catalogue-hero__globe { top: 0; inset-inline-end: -9.5rem; opacity: .23; transform: rotate(86deg); }
   .catalogue-list__head { display: block; }
   .catalogue-list__head p { margin-top: .55rem; }
   .catalogue-layout:has(.catalogue-filters:not([hidden])) { grid-template-columns: minmax(0, 1fr); gap: .85rem; }
