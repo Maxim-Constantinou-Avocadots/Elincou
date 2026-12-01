@@ -211,8 +211,16 @@ section[id] { scroll-margin-top: var(--head-h); }
   clip-path: circle(50%);
   background: currentColor;
 }
-.elincou-nav__toggle { min-width: 123px; background: #61bb78; }
-.elincou-nav__toggle:hover { background: #499e60; }
+.elincou-nav__toggle {
+  min-width: 123px;
+  border: 1px solid var(--hero-green);
+  background: var(--hero-green);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+.elincou-nav__toggle:is(:hover, :focus-visible) {
+  background: #fff;
+  color: var(--hero-green);
+}
 .elincou-nav__toggle svg { width: 18px; height: 18px; flex: none; }
 .elincou-nav a:focus-visible, .elincou-nav button:focus-visible,
 .elincou-menu a:focus-visible, .elincou-menu button:focus-visible {
