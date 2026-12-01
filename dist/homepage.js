@@ -269,7 +269,7 @@ function setupScroll() {
 function setupVideos() {
   const playing = new Set();
   const sync = (video) => {
-    if (playing.has(video) && !motion.matches && !document.hidden && !video.hasAttribute("data-paused")) {
+    if (playing.has(video) && !motion.matches && !document.hidden) {
       video.play().catch(() => {});
     } else {
       video.pause();
@@ -286,7 +286,6 @@ function setupVideos() {
   videos.forEach((video) => {
     video.muted = true;
     observer.observe(video);
-    video.addEventListener("footer-motion-change", () => sync(video));
   });
   document.addEventListener("visibilitychange", () => videos.forEach(sync));
   motion.addEventListener("change", () => videos.forEach(sync));
@@ -295,72 +294,20 @@ function setupVideos() {
 function setupFooter() {
   const carousel = byId("footer-values");
   const controls = carousel.querySelector(".elincou-footer__controls");
-  const pause = carousel.querySelector(".elincou-footer__pause");
-  const slides = [...carousel.querySelectorAll(".elincou-footer__slide")];
   const buttons = [...carousel.querySelectorAll(".elincou-footer__pages button")];
-  const slideGroup = carousel.querySelector(".elincou-footer__slides");
-  const video = document.querySelector("[data-footer-video]");
-  let active = 0;
-  let timer;
-  let visible = false;
-  let paused = false;
-  let hover = false;
 
-  function showSlide(index) {
-    active = index;
-    slides.forEach((slide, position) => {
-      const selected = position === index;
+  buttons.forEach(button => button.addEventListener("click", () => {
+    carousel.dataset.activeValue = button.getAttribute("aria-controls");
+    for (const selector of buttons) {
+      const selected = selector === button;
+      const slide = byId(selector.getAttribute("aria-controls"));
       slide.setAttribute("aria-hidden", String(!selected));
       slide.inert = !selected;
-      if (selected) buttons[position].setAttribute("aria-current", "true");
-      else buttons[position].removeAttribute("aria-current");
-    });
-  }
-
-  function syncRotation() {
-    clearInterval(timer);
-    const manual = paused || motion.matches || hover || carousel.contains(document.activeElement);
-    slideGroup.setAttribute("aria-live", manual ? "polite" : "off");
-    if (manual || !visible || document.hidden) return;
-    timer = setInterval(() => showSlide((active + 1) % slides.length), 6000);
-  }
-
-  buttons.forEach((button, index) => button.addEventListener("click", () => {
-    slideGroup.setAttribute("aria-live", "polite");
-    showSlide(index);
-    syncRotation();
+      if (selected) selector.setAttribute("aria-current", "true");
+      else selector.removeAttribute("aria-current");
+    }
   }));
-  pause.addEventListener("click", () => {
-    paused = !paused;
-    pause.classList.toggle("is-paused", paused);
-    pause.setAttribute("aria-label", paused ? "Resume footer animation" : "Pause footer animation");
-    video.toggleAttribute("data-paused", paused);
-    video.dispatchEvent(new Event("footer-motion-change"));
-    syncRotation();
-  });
-  carousel.addEventListener("pointerenter", (event) => {
-    if (event.pointerType !== "mouse") return;
-    hover = true;
-    syncRotation();
-  });
-  carousel.addEventListener("pointerleave", () => {
-    hover = false;
-    syncRotation();
-  });
-  carousel.addEventListener("focusin", syncRotation);
-  carousel.addEventListener("focusout", () => requestAnimationFrame(syncRotation));
-  document.addEventListener("visibilitychange", syncRotation);
-  function updatePreference() {
-    pause.hidden = motion.matches;
-    syncRotation();
-  }
-  motion.addEventListener("change", updatePreference);
-  new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
-    syncRotation();
-  }, { threshold: .2 }).observe(carousel);
   controls.hidden = false;
-  updatePreference();
 }
 
 function setupFaq() {

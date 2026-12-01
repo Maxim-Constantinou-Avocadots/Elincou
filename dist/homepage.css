@@ -71,13 +71,22 @@ section[id] { scroll-margin-top: var(--head-h); }
   outline: 2px solid #92d8a7;
   outline-offset: 2px;
 }
+#footer-values {
+  --footer-value-accent: var(--el-spectrum-blue);
+  --footer-mark-ink: #fff;
+}
+#footer-values[data-active-value="footer-value-2"] { --footer-value-accent: var(--hero-green); }
+#footer-values[data-active-value="footer-value-1"] {
+  --footer-value-accent: var(--el-mustard);
+  --footer-mark-ink: var(--el-onyx);
+}
 .elincou-footer__mark {
   display: grid;
-  width: 3rem;
+  width: 3.75rem;
   aspect-ratio: 1;
   place-items: center;
-  color: #fff;
-  background: #4db282;
+  color: var(--footer-mark-ink);
+  background: var(--footer-value-accent);
 }
 .elincou-footer__mark svg { width: 68%; height: 68%; }
 .elincou-footer__slides { display: grid; margin-top: 1.2rem; }
@@ -99,9 +108,9 @@ section[id] { scroll-margin-top: var(--head-h); }
   gap: .55rem;
   margin-top: 1.15rem;
 }
-.elincou-footer__controls[hidden], .elincou-footer__pause[hidden] { display: none; }
+.elincou-footer__controls[hidden] { display: none; }
 .elincou-footer__pages { display: flex; }
-.elincou-footer__pages button, .elincou-footer__pause {
+.elincou-footer__pages button {
   display: grid;
   place-items: center;
   border: 0;
@@ -109,21 +118,15 @@ section[id] { scroll-margin-top: var(--head-h); }
   background: transparent;
   cursor: pointer;
 }
-.elincou-footer__pages button { width: 1.55rem; height: 2.75rem; }
+.elincou-footer__pages button { justify-items: start; width: 1.92rem; height: 2.75rem; }
 .elincou-footer__pages button::before {
   content: "";
   display: block;
-  width: 1.22rem;
+  width: 1.55rem;
   aspect-ratio: 1;
   background: #e2e2e2;
 }
-.elincou-footer__pages button[aria-current="true"]::before { background: #61b877; }
-.elincou-footer__pause { width: 2rem; min-height: 2.75rem; color: #d3d3d3; }
-.elincou-footer__pause svg { width: .9rem; height: .9rem; }
-.elincou-footer__pause-icon { fill: none; stroke: currentColor; stroke-width: 1.5px; }
-.elincou-footer__play-icon { display: none; fill: currentColor; }
-.elincou-footer__pause.is-paused .elincou-footer__play-icon { display: block; }
-.elincou-footer__pause.is-paused .elincou-footer__pause-icon { display: none; }
+.elincou-footer__pages button[aria-current="true"]::before { background: var(--footer-value-accent); }
 .elincou-footer__credit { margin-top: auto; padding-top: 2rem; line-height: 1.6; }
 .elincou-footer__spectrum {
   display: grid;
