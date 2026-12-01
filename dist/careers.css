@@ -191,18 +191,8 @@
   transform: translateX(4px);
 }
 
-/* General application band */
-.cr-general { background: var(--onyx); color: #fff; }
-.cr-general__inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1.5rem 2rem;
-  padding-block: clamp(44px, 5vw, 84px);
-}
-.careers-page main .cr-general h2 { font-size: clamp(2rem, 3.6vw, 3.9rem); }
-.cr-general [data-brand-button] { min-height: 56px; padding-inline: 1.75rem; font-size: 1.05rem; font-weight: 600; }
+.cr-role--general { border-top: 1px dashed #0e0e0e33; margin-top: -1px; }
+.cr-role--general .cr-role__idx { color: var(--el-grey-olive); }
 
 /* Values */
 .cr-values { padding-block: clamp(64px, 7.5vw, 140px); background: var(--ghost); }
@@ -447,7 +437,7 @@
   .cr-role__idx { display: none; }
   .cr-role :is(.cr-role__dept, .cr-role__text) { grid-column: 1; }
   .cr-role__arrow { grid-column: 2; width: 2.5rem; height: 2.5rem; }
-  .cr-general [data-brand-button], .cr-apply__cta, .cr-head [data-brand-button] { width: 100%; }
+  .cr-apply__cta, .cr-head [data-brand-button] { width: 100%; }
   .cr-values .cr-shell, .cr-related .cr-shell { padding-inline: 0; }
   .cr-values :is(.cr-label, h2), .cr-related .cr-head { padding-inline: var(--pad); }
   .cr-values__grid, .cr-related__grid { border-inline: 0; }
