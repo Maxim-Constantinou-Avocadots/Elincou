@@ -318,3 +318,107 @@
   .about-history__controls button { transition: none; }
   .about-history__arrows button:not([aria-disabled="true"]):is(:hover, :focus-visible) { transform: none; }
 }
+
+/* About hero — the shared Elincou hero: split layout, mono labels, line globe with orbit. */
+.ah-hero {
+  --g: var(--elincou-button-green);
+  --pad: clamp(22px, 5.6vw, 108px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  min-height: clamp(600px, calc(100svh - var(--head-h)), 920px);
+  border-bottom: 1px solid var(--el-onyx);
+  background: var(--el-white);
+  color: var(--el-onyx);
+}
+.ah-hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(40px, 4.4vw, 84px) var(--pad) clamp(36px, 3.6vw, 64px);
+}
+.ah-hero :is(h1, p) { margin: 0; }
+.ah-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: clamp(28px, 3.2vw, 56px) !important;
+  padding: 8px 14px;
+  border: 1px solid var(--el-border-strong);
+  color: var(--el-text-muted);
+  font-family: var(--el-font-mono);
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.ah-chip__dot { flex: none; width: 7px; height: 7px; background: var(--g); }
+.ah-label {
+  color: var(--g);
+  font-family: var(--el-font-mono);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.ah-hero__keyline { width: min(240px, 60vw); height: 3px; margin-top: 12px; }
+main .ah-hero__title {
+  margin: clamp(28px, 3.4vw, 60px) 0 clamp(20px, 2.2vw, 38px);
+  font-size: clamp(2.8rem, 5.2vw, 6.8rem);
+  font-weight: 400;
+  letter-spacing: -.065em;
+  line-height: .94;
+}
+.ah-hero__title span { display: block; }
+.ah-hero__title em { color: var(--g); font-style: normal; }
+.ah-hero__lead {
+  max-width: 40ch;
+  color: var(--el-text-muted);
+  font-size: clamp(1rem, 1.25vw, 1.3rem);
+  line-height: 1.55;
+}
+.ah-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin-top: clamp(1.5rem, 2vw, 2.35rem);
+}
+.ah-hero__actions a {
+  min-height: clamp(46px, 3.3vw, 58px);
+  padding-block: .55rem;
+  font-size: clamp(.9375rem, 1.05vw, 1.125rem);
+  font-weight: 600;
+}
+.ah-hero__media {
+  position: relative;
+  overflow: hidden;
+  border-left: 1px solid var(--el-line);
+  background: var(--el-ghost-white);
+}
+.ah-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ah-art__orbit { transform-box: view-box; transform-origin: 300px 400px; }
+@media (prefers-reduced-motion: no-preference) {
+  .is-loaded:not(.intro-skip) .ah-hero__title { animation: ah-rise 900ms var(--intro-ease) both; }
+  .is-loaded:not(.intro-skip) :is(.ah-hero__lead, .ah-hero__actions) { animation: ah-rise 850ms var(--intro-ease) 180ms both; }
+  .is-loaded:not(.intro-skip) .ah-art__globe :is(circle, ellipse, line) {
+    stroke-dasharray: 1;
+    animation: ah-draw 1.3s var(--intro-ease) both;
+  }
+  .ah-art__globe :nth-child(2) { animation-delay: 60ms !important; }
+  .ah-art__globe :nth-child(3) { animation-delay: 120ms !important; }
+  .ah-art__globe :nth-child(4) { animation-delay: 180ms !important; }
+  .ah-art__globe :nth-child(5) { animation-delay: 240ms !important; }
+  .ah-art__globe :nth-child(6) { animation-delay: 300ms !important; }
+  .ah-art__globe :nth-child(7) { animation-delay: 360ms !important; }
+  .ah-art__orbit { animation: ah-orbit 48s linear infinite; }
+  @keyframes ah-rise { from { opacity: 0; transform: translateY(22px); } }
+  @keyframes ah-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes ah-orbit { to { transform: rotate(1turn); } }
+}
+@media (max-width: 960px) {
+  .ah-hero { grid-template-columns: 1fr; min-height: 0; }
+  .ah-hero__media { order: -1; height: clamp(340px, 100vw, 560px); border-left: 0; border-bottom: 1px solid var(--el-line); }
+}
+@media (max-width: 600px) {
+  .ah-hero__copy { padding-top: 32px; }
+  main .ah-hero__title { font-size: clamp(2.3rem, 9.6vw, 3.8rem); }
+  .ah-hero__actions { display: grid; width: 100%; }
+}
