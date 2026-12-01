@@ -1,5 +1,5 @@
 (() => {
-  const cases = [...document.querySelectorAll(".portfolio-case")];
+  const cases = [...document.querySelectorAll(".po-stop, .portfolio-case")];
   const footer = document.querySelector(".elincou-footer");
   const menu = document.getElementById("menu-panel");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
