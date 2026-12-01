@@ -200,7 +200,7 @@ function setupDirectionalNavigation() {
 function setupScroll() {
   const expertise = byId("expertise");
   const track = byId("hs-track");
-  const shortViewport = matchMedia("(max-height: 640px)");
+  const shortViewport = matchMedia("(max-height: 440px)");
   const current = byId("hs-current");
   const expertiseCardCount = track.children.length;
   const expertiseProgress = byId("hs-progress");
