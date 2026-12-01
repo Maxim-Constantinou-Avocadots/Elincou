@@ -1,0 +1,31 @@
+name: Deploy Elincou to Wix
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: elincou-wix-production
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.1'
+      - name: Prepare Wix frontend
+        run: python3 scripts/build-wix.py
+      - name: Publish to Wix
+        env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+        run: |
+          if [ -z "$WIX_API_KEY" ]; then
+            echo "::error::Set the WIX_API_KEY repository secret to enable Wix deployments."
+            exit 1
+          fi
+          npm exec --yes --package=@wix/cli@1.2.20 -- wix login --api-key "$WIX_API_KEY"
+          npm exec --yes --package=@wix/cli@1.2.20 -- wix release --comment "GitHub ${GITHUB_SHA}"
