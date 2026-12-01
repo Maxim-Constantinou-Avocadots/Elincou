@@ -3,7 +3,7 @@
 // required flags, length limits and dropdown options are read from it at load, and the submission is
 // built from it, so a field the markup doesn't render can never be sent and vice versa.
 import { getForm } from "/js/wix/wix-forms.js";
-import { uploadFormFiles, toSubmissionValues, createSubmission } from "/js/wix/wix-forms-submissions.js";
+import { getMediaUploadUrl, toSubmissionValues, createSubmission } from "/js/wix/wix-forms-submissions.js";
 import { errorsForField, mapSubmissionErrors } from "/js/wix/wix-form-validate.js";
 import * as read from "/js/wix/wix-form-schema-utils.js";
 import { WIX_FORMS } from "/js/wix/wix-forms.config.js";
@@ -126,9 +126,15 @@ async function setup(form) {
 
     setBusy(true, "Uploading files…");
     try {
-      const uploaded = await uploadFormFiles(config.formId, fields, values);
+      const submission = toSubmissionValues(fields, { ...values });
+      for (const field of fields.filter(read.isFile)) {
+        const target = read.targetOf(field);
+        const uploads = [];
+        for (const file of values[target]) uploads.push(await uploadFile(config.formId, file));
+        if (uploads.length) submission[target] = uploads;
+      }
       setBusy(true, "Sending…");
-      await createSubmission(config.formId, toSubmissionValues(fields, uploaded));
+      await createSubmission(config.formId, submission);
       showDone();
     } catch (error) {
       console.error("Careers form: submission failed", error);
@@ -166,6 +172,24 @@ async function setup(form) {
 
   loading.hidden = true;
   form.hidden = false;
+}
+
+// A file field submits an ARRAY of file objects — { fileId, displayName, url, fileType } — taken from
+// the Media upload response. (The live API rejects a bare upload URL with "must be array" and an array
+// of URLs with "must be object", so the shipped uploadFormFiles/toSubmissionValues file path is not
+// used here; their other behaviour is.)
+async function uploadFile(formId, file) {
+  const mimeType = file.type || "application/octet-stream";
+  const uploadUrl = await getMediaUploadUrl(formId, file.name, mimeType);
+  const response = await fetch(`${uploadUrl}?filename=${encodeURIComponent(file.name)}`, {
+    method: "PUT",
+    headers: { "Content-Type": mimeType },
+    body: file,
+  });
+  if (!response.ok) throw new Error(`Could not upload "${file.name}" (${response.status}).`);
+  const media = (await response.json()).file;
+  if (!media?.id) throw new Error(`Could not upload "${file.name}" (no file returned).`);
+  return { fileId: media.id, displayName: media.displayName || file.name, url: media.url, fileType: media.mediaType };
 }
 
 function applySchema(form, field) {
