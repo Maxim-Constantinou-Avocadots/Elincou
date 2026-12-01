@@ -5,16 +5,19 @@ const byId = (id) => document.getElementById(id);
 
 function revealPage() {
   const loader = byId("loader");
-  const count = byId("loader-count");
-  const bar = byId("loader-bar");
   const body = document.body;
+  const root = document.documentElement;
+  const skipIntro = motion.matches || location.hash || root.classList.contains("route-entry");
 
-  if (motion.matches || location.hash) {
-    body.classList.add("is-loaded", "intro-skip");
-    loader.remove();
+  if (!loader || skipIntro || !root.classList.contains("home-intro")) {
+    body.classList.add("is-loaded");
+    if (loader || skipIntro) body.classList.add("intro-skip");
+    loader?.remove();
     return;
   }
 
+  const count = byId("loader-count");
+  const bar = byId("loader-bar");
   let duration = 860;
   try {
     if (sessionStorage.getItem("elincou-intro-seen")) duration = 540;

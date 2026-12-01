@@ -623,3 +623,50 @@ html:has(.elincou-menu[open]), body:has(.elincou-menu[open]) { overflow: hidden;
   .hs__panel:nth-child(odd) { border-right: 1px solid var(--el-line); }
   .hs__panel:nth-last-child(-n + 2) { border-bottom: 0; }
 }
+
+html:not(.home-intro) #loader { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+
+  ::view-transition {
+    background: linear-gradient(var(--hero-green) 2px, var(--el-onyx) 2px);
+  }
+
+  ::view-transition-group(root) { animation-duration: 660ms; }
+
+  ::view-transition-old(root) {
+    mix-blend-mode: normal;
+    animation: elincou-route-out 660ms cubic-bezier(.72, 0, .22, 1) both;
+  }
+
+  ::view-transition-new(root) {
+    mix-blend-mode: normal;
+    animation: elincou-route-in 660ms cubic-bezier(.72, 0, .22, 1) both;
+  }
+
+  @keyframes elincou-route-out {
+    to { opacity: .35; transform: translateY(-1.5%) scale(.98); }
+  }
+
+  @keyframes elincou-route-in {
+    from { clip-path: inset(100% 0 0); transform: translateY(4%); }
+    to { clip-path: inset(0); transform: translateY(0); }
+  }
+
+  /* Same-origin arrival when the browser cannot animate across documents. */
+  html.route-entry:not(.has-page-transition)::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    background: var(--el-onyx);
+    border-block-end: 2px solid var(--hero-green);
+    animation: elincou-route-uncover 420ms cubic-bezier(.65, 0, .25, 1) both;
+  }
+
+  @keyframes elincou-route-uncover {
+    to { transform: translateY(-100%); visibility: hidden; }
+  }
+}
