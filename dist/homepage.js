@@ -37,10 +37,11 @@ function revealPage() {
       cleanup();
       return;
     }
-    loader.addEventListener("transitionend", (event) => {
-      if (event.target === loader && event.propertyName === "transform") cleanup();
-    });
-    setTimeout(cleanup, 950);
+    const exit = loader.animate(
+      [{ transform: "translateY(0)" }, { transform: "translateY(-100%)" }],
+      { duration: 820, easing: "cubic-bezier(.42, 0, .24, 1)", fill: "forwards" }
+    );
+    exit.finished.then(cleanup, cleanup);
   }
 
   const start = performance.now();

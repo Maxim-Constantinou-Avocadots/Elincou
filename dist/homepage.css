@@ -416,16 +416,13 @@ html:has(.elincou-menu[open]), body:has(.elincou-menu[open]) { overflow: hidden;
   .elincou-menu__close button:is(:hover, :focus-visible) svg { transform: none; }
 }
 
-/* The loader and hero use the same release curve and share one handoff. */
+/* Shared menu, loader and hero styling. */
 :root {
   --hero-green: #61bb78;
   --intro-ease: cubic-bezier(.22, .72, .22, 1);
   --intro-wipe: cubic-bezier(.72, 0, .18, 1);
 }
-.loader {
-  --intro-time: 860ms;
-  transition: transform 820ms var(--intro-wipe);
-}
+.loader { --intro-time: 860ms; }
 .loader::after {
   content: "";
   position: absolute;
