@@ -86,7 +86,7 @@
   gap: .8rem;
   min-height: 61px;
   padding: .8rem 1rem;
-  background: #17382a;
+  background: var(--el-onyx);
   color: #fff;
   cursor: pointer;
   font-size: .9375rem;
@@ -95,8 +95,8 @@
 }
 .legal-contents summary::-webkit-details-marker { display: none; }
 .legal-contents__label { display: flex; align-items: center; gap: .65rem; }
-.legal-contents__label svg { width: 1.45rem; height: 1.45rem; color: #98d6a6; }
-.legal-contents__chevron { flex: 0 0 1rem; width: 1rem; color: #b8d9c0; transition: transform 200ms ease; }
+.legal-contents__label svg { width: 1.45rem; height: 1.45rem; color: var(--hero-green); }
+.legal-contents__chevron { flex: 0 0 1rem; width: 1rem; color: var(--hero-green); transition: transform 200ms ease; }
 .legal-contents[open] .legal-contents__chevron { transform: rotate(180deg); }
 .legal-contents summary:hover .legal-contents__chevron { color: #fff; }
 .legal-contents nav {
