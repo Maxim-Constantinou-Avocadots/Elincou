@@ -90,8 +90,30 @@ html.portfolio-scroll { scroll-padding-top: 0; }
   border-left: 1px solid var(--line);
   background: var(--ghost);
 }
-.po-art { position: absolute; inset: 0; width: 100%; height: 100%; }
-.po-art__orbit { transform-box: view-box; transform-origin: 300px 400px; }
+.po-hero__media { display: grid; place-items: center; padding: clamp(28px, 4vw, 72px); }
+.po-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 68svh, 620px);
+}
+.po-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--ink);
+}
+.po-tile__idx {
+  position: absolute;
+  top: clamp(10px, 1.1vw, 16px);
+  left: clamp(12px, 1.2vw, 18px);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: .16em;
+}
+.po-tile__globe { width: 64%; transform: rotate(var(--r)); }
 
 /* Case index */
 .po-index { background: var(--onyx); color: #fff; }
@@ -337,15 +359,21 @@ html.portfolio-scroll { scroll-padding-top: 0; }
 @media (prefers-reduced-motion: no-preference) {
   .is-loaded:not(.intro-skip) .po-hero__title { animation: po-rise 900ms var(--intro-ease) both; }
   .is-loaded:not(.intro-skip) :is(.po-hero__lead, .po-hero__actions) { animation: po-rise 850ms var(--intro-ease) 180ms both; }
-  .is-loaded:not(.intro-skip) .po-art__globe :is(circle, ellipse, line) {
+  .is-loaded:not(.intro-skip) .po-tile { animation: po-fade 700ms var(--intro-ease) calc(120ms + var(--i) * 110ms) both; }
+  .is-loaded:not(.intro-skip) .po-tile__lines :is(circle, ellipse, line) {
     stroke-dasharray: 1;
-    animation: po-draw 1.3s var(--intro-ease) both;
+    animation: po-draw 1.3s var(--intro-ease) calc(250ms + var(--i) * 110ms) both;
   }
-  .po-art__orbit { animation: po-orbit 40s linear infinite; }
-  .po-case__art { animation: po-turn 90s linear infinite; }
+  .po-tile__globe { animation: po-spin 70s linear infinite; }
+  .po-tile:nth-child(even) .po-tile__globe { animation-direction: reverse; }
+  @media (hover: hover) and (pointer: fine) {
+    .po-tile__globe { transition: scale .9s var(--intro-ease); }
+    .po-tile:hover .po-tile__globe { scale: 1.08; }
+  }
   @keyframes po-rise { from { opacity: 0; transform: translateY(22px); } }
   @keyframes po-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-  @keyframes po-orbit { to { transform: rotate(1turn); } }
+  @keyframes po-spin { from { transform: rotate(var(--r)); } to { transform: rotate(calc(var(--r) + 1turn)); } }
+  @keyframes po-fade { from { opacity: 0; } }
   @keyframes po-turn { to { rotate: 1turn; } }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -364,7 +392,8 @@ html.portfolio-scroll { scroll-padding-top: 0; }
 }
 @media (max-width: 960px) {
   .po-hero { grid-template-columns: 1fr; min-height: 0; }
-  .po-hero__media { order: -1; height: clamp(340px, 100vw, 560px); border-left: 0; border-bottom: 1px solid var(--line); }
+  .po-hero__media { order: -1; border-left: 0; border-bottom: 1px solid var(--line); }
+  .po-tiles { width: min(100%, 440px); }
   .po-case { min-height: 0; }
   .po-case__art { right: -30vw; width: 110vw; }
 }
