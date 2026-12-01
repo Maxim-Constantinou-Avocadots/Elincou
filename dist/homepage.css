@@ -589,3 +589,23 @@ html:has(.elincou-menu[open]), body:has(.elincou-menu[open]) { overflow: hidden;
 @media (prefers-reduced-motion: reduce) {
   .loader *, .loader::after { animation: none !important; transition: none !important; }
 }
+
+/* Fit the pinned expertise cards within the viewport, including their bottom padding. */
+@media (min-width: 961px) and (min-height: 641px) and (prefers-reduced-motion: no-preference) {
+  .hs__panel {
+    padding-block: clamp(24px, 4.5vh, 48px) clamp(36px, 6vh, 64px);
+  }
+
+  .hs__art { width: min(16vw, 23vh, 220px); }
+  .hs__panel h3 { margin-top: clamp(24px, 4.5vh, 48px); }
+}
+
+@media (max-height: 640px), (prefers-reduced-motion: reduce) {
+  .hs { height: auto; }
+  .hs__pin { height: auto; position: static; overflow: visible; }
+  .hs__track { padding-inline: var(--el-gutter); flex-direction: column; transform: none !important; }
+  .hs__panel { width: 100%; padding: 2rem 0 2.5rem; border-left: 0; border-bottom: 1px solid var(--el-line); }
+  .hs__panel:last-child { border-right: 0; border-bottom: 0; }
+  .hs__art { width: clamp(72px, 12vw, 120px); }
+  .hs__counter, .hs__progress { display: none; }
+}

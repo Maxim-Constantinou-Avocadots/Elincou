@@ -200,6 +200,7 @@ function setupDirectionalNavigation() {
 function setupScroll() {
   const expertise = byId("expertise");
   const track = byId("hs-track");
+  const shortViewport = matchMedia("(max-height: 640px)");
   const current = byId("hs-current");
   const expertiseProgress = byId("hs-progress");
   const cards = [...document.querySelectorAll(".pcard")];
@@ -223,15 +224,16 @@ function setupScroll() {
     const height = window.innerHeight;
     const noMotion = motion.matches;
     const stacked = mobile.matches || noMotion;
+    const expertiseStacked = stacked || shortViewport.matches;
     const expertiseBox = expertise.getBoundingClientRect();
     const extent = Math.max(1, expertiseBox.height - height);
     const expertiseFraction = clamp(-expertiseBox.top / extent);
     const gutter = Number.parseFloat(getComputedStyle(track).paddingLeft) || 0;
     const trackDistance = Math.max(0, track.scrollWidth - document.documentElement.clientWidth + gutter);
-    const target = stacked ? 0 : -expertiseFraction * trackDistance;
-    trackOffset = stacked ? 0 : trackOffset + (target - trackOffset) * .14;
+    const target = expertiseStacked ? 0 : -expertiseFraction * trackDistance;
+    trackOffset = expertiseStacked ? 0 : trackOffset + (target - trackOffset) * .14;
     if (Math.abs(target - trackOffset) < .4) trackOffset = target;
-    track.style.transform = stacked ? "" : `translate3d(${trackOffset}px,0,0)`;
+    track.style.transform = expertiseStacked ? "" : `translate3d(${trackOffset}px,0,0)`;
     expertiseProgress.style.width = `${expertiseFraction * 100}%`;
     current.textContent = String(clamp(Math.floor(cards.length * expertiseFraction) + 1, 1, cards.length)).padStart(2, "0");
 
