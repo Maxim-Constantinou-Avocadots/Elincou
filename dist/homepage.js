@@ -202,6 +202,7 @@ function setupScroll() {
   const track = byId("hs-track");
   const shortViewport = matchMedia("(max-height: 640px)");
   const current = byId("hs-current");
+  const expertiseCardCount = track.children.length;
   const expertiseProgress = byId("hs-progress");
   const cards = [...document.querySelectorAll(".pcard")];
   const vision = byId("vision");
@@ -235,7 +236,7 @@ function setupScroll() {
     if (Math.abs(target - trackOffset) < .4) trackOffset = target;
     track.style.transform = expertiseStacked ? "" : `translate3d(${trackOffset}px,0,0)`;
     expertiseProgress.style.width = `${expertiseFraction * 100}%`;
-    current.textContent = String(clamp(Math.floor(cards.length * expertiseFraction) + 1, 1, cards.length)).padStart(2, "0");
+    current.textContent = String(clamp(Math.floor(expertiseCardCount * expertiseFraction) + 1, 1, expertiseCardCount)).padStart(2, "0");
 
     const cardPositions = stacked ? [] : cards.map((card) => card.getBoundingClientRect());
     cards.slice(0, -1).forEach((card, index) => {
