@@ -89,12 +89,12 @@ section[id] { scroll-margin-top: var(--head-h); }
   background: var(--footer-value-accent);
 }
 .elincou-footer__mark svg { width: 68%; height: 68%; }
-.elincou-footer__slides { display: grid; margin-top: 1.2rem; }
+.elincou-footer__slides { position: relative; display: grid; margin-top: 1.2rem; }
 .elincou-footer__slide {
   grid-area: 1 / 1;
   transition: opacity 380ms ease;
 }
-.elincou-footer__slide[aria-hidden="true"] { opacity: 0; visibility: hidden; transition: none; }
+.elincou-footer__slide[aria-hidden="true"] { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: none; }
 .elincou-footer__slide h3 {
   margin: 0 0 .5rem;
   font-size: clamp(1.375rem, 2.22vw, 2.1rem);
@@ -105,8 +105,7 @@ section[id] { scroll-margin-top: var(--head-h); }
 .elincou-footer__controls {
   display: flex;
   align-items: center;
-  gap: .55rem;
-  margin-top: 1.15rem;
+  margin-top: .75rem;
 }
 .elincou-footer__controls[hidden] { display: none; }
 .elincou-footer__pages { display: flex; }
@@ -118,11 +117,11 @@ section[id] { scroll-margin-top: var(--head-h); }
   background: transparent;
   cursor: pointer;
 }
-.elincou-footer__pages button { justify-items: start; width: 1.92rem; height: 2.75rem; }
+.elincou-footer__pages button { place-items: start; width: 1.5rem; height: 1.5rem; }
 .elincou-footer__pages button::before {
   content: "";
   display: block;
-  width: 1.55rem;
+  width: .875rem;
   aspect-ratio: 1;
   background: #e2e2e2;
 }
@@ -152,9 +151,8 @@ section[id] { scroll-margin-top: var(--head-h); }
   .elincou-footer__mark { width: 2.25rem; }
   .elincou-footer__slides { margin-top: .25rem; }
   .elincou-footer__slide h3 { margin-bottom: .2rem; }
-  .elincou-footer__controls { margin-top: 0; }
-  .elincou-footer__pages button { width: 1.05rem; }
-  .elincou-footer__pages button::before { width: .76rem; }
+  .elincou-footer__controls { margin-top: .5rem; }
+  .elincou-footer__pages button::before { width: .6875rem; }
   .elincou-footer__credit { padding-top: 2rem; }
   .elincou-footer__spectrum { margin-top: 1.85rem; }
 }
