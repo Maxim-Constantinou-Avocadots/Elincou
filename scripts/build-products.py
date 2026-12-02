@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 DATA = ROOT / "data" / "products.json"
 CATALOGUE = DIST / "products" / "index.html"
-VERSION = "20261202-4"  # bump when products.css / product.css / product.js / products.js change
+VERSION = "20261202-5"  # bump when products.css / product.css / product.js / products.js change
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -97,7 +97,7 @@ def product_head(head, p):
     head = re.sub(r"<title>.*?</title>", f"<title>{ESC(title)}</title>", head)
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{ESC(desc)}">', head)
     head = re.sub(r'<link rel="stylesheet" href="/products\.css[^"]*">', "", head)
-    head = re.sub(r'<script src="/products\.js[^"]*"[^>]*></script>', "", head)
+    head = re.sub(r'<script[^>]*src="/products\.js[^"]*"[^>]*></script>', "", head)  # catalogue script
     image = image_url(p.get("mainImage"), 1200, 1200)
     ld = {"@context": "https://schema.org", "@type": "Product", "name": p["title"], "description": desc,
           "category": p.get("discipline") or None, "image": image or None,

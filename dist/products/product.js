@@ -67,23 +67,6 @@ const lines = (value) => esc(value).split("\n").map((l) => `<span>${l}</span>`).
 
 // ---------- section templates ----------
 
-function stageSVG() {
-  const nodes = Array.from({ length: 9 }, (_, i) => {
-    const a = (i / 9) * Math.PI * 2 - Math.PI / 2;
-    const x = 400 + Math.cos(a) * 318;
-    const y = 360 + Math.sin(a) * 318;
-    const fill = ["#61bb78", "#3777ff", "#ffe156"][i % 3];
-    return `<rect x="${(x - 5).toFixed(1)}" y="${(y - 5).toFixed(1)}" width="10" height="10" fill="${fill}" transform="rotate(45 ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
-  }).join("");
-  const ry = [217, 174, 131, 88, 45].map((r) => `<ellipse pathLength="1" cx="400" cy="360" rx="262" ry="${r}"/>`).join("");
-  return `<svg class="ip-stage__art" viewBox="0 0 800 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-    <g class="ip-stage__orbit"><circle cx="400" cy="360" r="318" fill="none" stroke="#0e0e0e" stroke-opacity=".22" stroke-width="1.2" stroke-dasharray="1 9" stroke-linecap="round"/>${nodes}</g>
-    <g class="ip-stage__globe" fill="none" stroke="#61bb78" stroke-width="1.4" transform="rotate(-18 400 360)">
-      <circle pathLength="1" cx="400" cy="360" r="262"/>${ry}<line pathLength="1" x1="138" y1="360" x2="662" y2="360"/>
-    </g>
-  </svg>`;
-}
-
 function heroHTML(p) {
   const pics = images(p);
   const chip = [p.discipline, p.installation].filter(Boolean).join(" · ");
@@ -121,8 +104,7 @@ function heroHTML(p) {
       </ul>
     </div>
     <div class="ip-stage" data-count="${pics.length}">
-      ${stageSVG()}
-      <figure class="ip-stage__product">${main}<span class="ip-stage__shadow" aria-hidden="true"></span></figure>
+      <figure class="ip-stage__product">${main}</figure>
       ${pics.length ? `<button class="ip-zoom" type="button" aria-label="View larger image">${ICON.zoom}</button>` : ""}
       ${thumbs}
     </div>
@@ -404,19 +386,6 @@ function wire(p) {
     if (e.key === "ArrowRight") showBox(current + 1);
   });
   box.addEventListener("close", () => show(current));
-
-  // Depth: the product and the globe drift in opposite directions with the pointer.
-  const stage = root.querySelector(".ip-stage");
-  if (stage && !reduceMotion.matches && matchMedia("(hover: hover)").matches) {
-    const move = (e) => {
-      const r = stage.getBoundingClientRect();
-      stage.style.setProperty("--mx", ((e.clientX - r.left) / r.width - 0.5).toFixed(3));
-      stage.style.setProperty("--my", ((e.clientY - r.top) / r.height - 0.5).toFixed(3));
-    };
-    const leave = () => { stage.style.setProperty("--mx", 0); stage.style.setProperty("--my", 0); };
-    stage.addEventListener("pointermove", move);
-    stage.addEventListener("pointerleave", leave);
-  }
 
   // Key figures count up once when they scroll into view.
   const counters = [...root.querySelectorAll(".ip-figures [data-count]")];
