@@ -47,6 +47,7 @@ async function setup(form) {
   fields = fields.filter((field) => form.elements[read.targetOf(field)]);
 
   for (const field of fields) applySchema(form, field);
+  for (const field of fields) if (read.componentTypeOf(field) === "DROPDOWN") enhanceSelect(form.elements[read.targetOf(field)]);
   const submitText = read.submitTextOf(schema);
   if (submitText) submitLabel.textContent = submitText;
 
@@ -216,4 +217,157 @@ function applySchema(form, field) {
     for (const { value, label: text } of read.choicesOf(field)) control.add(new Option(text, value));
     control.value = read.choicesOf(field).some((choice) => choice.value === preset) ? preset : "";
   }
+}
+
+// Branded dropdown. The native <select> stays in the form as the value the submission reads; this
+// draws a button and an option list over it and keeps the two in sync. The list follows the
+// listbox pattern: arrows/Home/End move, Enter/Space pick, Escape closes, letters jump to a match.
+function enhanceSelect(select) {
+  const wrap = select.closest(".cr-select");
+  if (!wrap || wrap.classList.contains("is-enhanced")) return;
+  const id = select.id;
+  const label = document.querySelector(`label[for="${id}"]`);
+  const choices = [...select.options].filter((option) => !option.disabled && option.value);
+  const placeholder = [...select.options].find((option) => option.disabled)?.text || "Select an option";
+
+  const trigger = document.createElement("button");
+  trigger.type = "button";
+  trigger.id = `${id}-trigger`;
+  trigger.className = "cr-dd__trigger";
+  trigger.setAttribute("aria-haspopup", "listbox");
+  trigger.setAttribute("aria-expanded", "false");
+  trigger.setAttribute("aria-controls", `${id}-list`);
+  const value = document.createElement("span");
+  value.className = "cr-dd__value";
+  value.id = `${id}-value`;
+  trigger.append(value);
+  if (label) {
+    label.id ||= `${id}-label`;
+    label.htmlFor = trigger.id;
+    trigger.setAttribute("aria-labelledby", `${label.id} ${value.id}`);
+  }
+  const describedBy = select.getAttribute("aria-describedby");
+  if (describedBy) trigger.setAttribute("aria-describedby", describedBy);
+
+  const list = document.createElement("ul");
+  list.id = `${id}-list`;
+  list.className = "cr-dd__list";
+  list.setAttribute("role", "listbox");
+  list.dataset.nativeScroll = ""; // the site's smooth wheel leaves this list to scroll on its own
+  list.tabIndex = -1;
+  if (label) list.setAttribute("aria-labelledby", label.id);
+  list.hidden = true;
+  const items = choices.map((option, index) => {
+    const item = document.createElement("li");
+    item.id = `${id}-opt-${index}`;
+    item.className = "cr-dd__option";
+    item.setAttribute("role", "option");
+    item.dataset.value = option.value;
+    item.innerHTML = '<span class="cr-dd__idx" aria-hidden="true"></span><span class="cr-dd__text"></span><span class="cr-dd__mark" aria-hidden="true"></span>';
+    item.querySelector(".cr-dd__idx").textContent = String(index + 1).padStart(2, "0");
+    item.querySelector(".cr-dd__text").textContent = option.text;
+    list.append(item);
+    return item;
+  });
+
+  select.tabIndex = -1;
+  select.setAttribute("aria-hidden", "true");
+  select.focus = () => trigger.focus(); // submit focuses the first invalid control
+  wrap.classList.add("is-enhanced");
+  wrap.append(trigger, list);
+
+  let active = -1;
+  const sync = () => {
+    const picked = choices.findIndex((option) => option.value === select.value);
+    value.textContent = picked >= 0 ? choices[picked].text : placeholder;
+    trigger.classList.toggle("is-placeholder", picked < 0);
+    items.forEach((item, index) => item.setAttribute("aria-selected", String(index === picked)));
+    return picked;
+  };
+  const setActive = (index) => {
+    active = Math.max(0, Math.min(items.length - 1, index));
+    items.forEach((item, i) => item.classList.toggle("is-active", i === active));
+    list.setAttribute("aria-activedescendant", items[active].id);
+    // Keep the active option visible by scrolling the list only, never the page.
+    const item = items[active];
+    if (item.offsetTop < list.scrollTop + 3) list.scrollTop = item.offsetTop - 3;
+    else if (item.offsetTop + item.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = item.offsetTop + item.offsetHeight - list.clientHeight;
+  };
+  const isOpen = () => !list.hidden;
+  const open = () => {
+    if (isOpen()) return;
+    list.hidden = false;
+    const room = window.innerHeight - trigger.getBoundingClientRect().bottom;
+    wrap.classList.toggle("opens-up", room < list.offsetHeight + 16 && trigger.getBoundingClientRect().top > room);
+    wrap.classList.add("is-open");
+    trigger.setAttribute("aria-expanded", "true");
+    setActive(Math.max(0, sync()));
+    list.focus({ preventScroll: true });
+  };
+  const close = (refocus = true) => {
+    if (!isOpen()) return;
+    list.hidden = true;
+    wrap.classList.remove("is-open");
+    trigger.setAttribute("aria-expanded", "false");
+    if (refocus) trigger.focus();
+    select.dispatchEvent(new Event("blur")); // marks the field touched and validates it
+  };
+  const choose = (index) => {
+    const changed = select.value !== choices[index].value;
+    select.value = choices[index].value;
+    sync();
+    if (changed) {
+      select.dispatchEvent(new Event("input", { bubbles: true }));
+      select.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    close();
+  };
+
+  trigger.addEventListener("click", () => (isOpen() ? close() : open()));
+  trigger.addEventListener("keydown", (event) => {
+    if (["ArrowDown", "ArrowUp", "Enter", " "].includes(event.key)) {
+      event.preventDefault();
+      open();
+    }
+  });
+  let typed = "";
+  let typedAt = 0;
+  list.addEventListener("keydown", (event) => {
+    const keys = {
+      ArrowDown: () => setActive(active + 1),
+      ArrowUp: () => setActive(active - 1),
+      Home: () => setActive(0),
+      End: () => setActive(items.length - 1),
+      Enter: () => choose(active),
+      " ": () => choose(active),
+      Escape: () => close(),
+    };
+    if (keys[event.key]) {
+      event.preventDefault();
+      keys[event.key]();
+    } else if (event.key === "Tab") {
+      close(false);
+    } else if (event.key.length === 1 && /\S/.test(event.key)) {
+      typed = event.timeStamp - typedAt > 700 ? event.key : typed + event.key;
+      typedAt = event.timeStamp;
+      const match = choices.findIndex((option) => option.text.toLowerCase().startsWith(typed.toLowerCase()));
+      if (match >= 0) setActive(match);
+    }
+  });
+  list.addEventListener("pointermove", (event) => {
+    const item = event.target.closest(".cr-dd__option");
+    if (item) setActive(items.indexOf(item));
+  });
+  list.addEventListener("click", (event) => {
+    const item = event.target.closest(".cr-dd__option");
+    if (item) choose(items.indexOf(item));
+  });
+  document.addEventListener("pointerdown", (event) => {
+    if (isOpen() && !wrap.contains(event.target)) close(false);
+  });
+  list.addEventListener("focusout", (event) => {
+    if (isOpen() && !wrap.contains(event.relatedTarget)) close(false);
+  });
+  select.form?.addEventListener("reset", () => setTimeout(sync));
+  sync();
 }
