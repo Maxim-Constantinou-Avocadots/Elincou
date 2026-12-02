@@ -55,39 +55,22 @@ body.home [data-brand-button] > .brand-button-dot {
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .elincou-cursor-target {
-    cursor: none !important;
+  :root {
+    --elincou-arrow: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2227%22%20height=%2230%22%20viewBox=%220%200%2027%2030%22%3E%20%3Cpath%20d=%22M4.6%203.2%2023%2011.6c.8.4.7%201.5-.2%201.7l-7.9%202.2-3.8%207.3c-.4.8-1.6.7-1.8-.2L3.2%204.5c-.3-1%20.5-1.8%201.4-1.3Z%22%20fill=%22%23101010%22%20stroke=%22%23fff%22%20stroke-width=%221.45%22%20stroke-linejoin=%22round%22/%3E%20%3C/svg%3E") 4 3;
+    cursor: var(--elincou-arrow), auto;
   }
-}
 
-.elincou-cursor {
-  position: fixed;
-  inset: 0 auto auto 0;
-  z-index: 2147483647;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 120ms ease-out;
-}
+  :is(a:any-link, button:enabled, summary, [role="button"]:not([aria-disabled="true"])) {
+    cursor: var(--elincou-arrow), pointer;
+  }
 
-.elincou-cursor.is-visible {
-  opacity: 1;
-}
+  :is(textarea, input:is(:not([type]), [type="text"], [type="search"], [type="email"],
+    [type="tel"], [type="url"], [type="password"], [type="number"]),
+    [contenteditable]:not([contenteditable="false"])) {
+    cursor: text;
+  }
 
-.elincou-cursor__arrow {
-  position: absolute;
-  inset: 0 auto auto 0;
-  pointer-events: none;
-  will-change: transform;
-}
-
-.elincou-cursor__arrow svg {
-  display: block;
-  width: 27px;
-  height: 30px;
-  transform-origin: 4px 3px;
-  transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.elincou-cursor.is-pressed .elincou-cursor__arrow svg {
-  transform: scale(0.9);
+  :is(select, iframe, dialog[open]) {
+    cursor: auto;
+  }
 }
