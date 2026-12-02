@@ -138,61 +138,9 @@
   height: 100%;
   object-fit: contain;
   mix-blend-mode: multiply;
-  cursor: zoom-in;
-  transition: opacity .35s var(--exp), transform .6s var(--exp);
 }
-.ip-stage__img.is-swapping { opacity: 0; transform: translateY(8px) scale(.985); }
 .ip-stage__empty { display: grid; justify-items: center; gap: 1rem; color: var(--el-grey-olive); font-family: var(--mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
 .ip-stage__empty svg { width: clamp(72px, 7vw, 104px); color: #0e0e0e; opacity: .14; }
-.ip-zoom {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  z-index: 2;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--line);
-  background: #ffffffd9;
-  color: var(--onyx);
-  cursor: pointer;
-  transition: background-color .3s var(--exp), color .3s var(--exp), border-color .3s var(--exp);
-}
-.ip-zoom svg { width: 18px; height: 18px; }
-.ip-zoom:hover { border-color: var(--g); background: var(--g); color: #fff; }
-.ip-thumbs {
-  position: absolute;
-  left: 18px;
-  bottom: 18px;
-  z-index: 2;
-  display: flex;
-  gap: 8px;
-}
-.ip-thumbs button {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 56px;
-  padding: 4px;
-  border: 1px solid var(--line);
-  background: #fff;
-  cursor: pointer;
-  transition: border-color .3s var(--exp);
-}
-.ip-thumbs img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
-.ip-thumbs span {
-  position: absolute;
-  top: 3px;
-  left: 4px;
-  color: var(--el-grey-olive);
-  font-family: var(--mono);
-  font-size: 8px;
-  letter-spacing: .1em;
-}
-.ip-thumbs button:hover { border-color: var(--onyx); }
-.ip-thumbs button[aria-current] { border-color: var(--g); box-shadow: inset 0 -3px 0 var(--g); }
 
 /* Key figures */
 .ip-figures { background: var(--onyx); color: #fff; }
@@ -571,31 +519,6 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
 /* Fixed card size whatever the count; each card carries its own border so empty columns stay blank. */
 .ip-related__grid > li { border: 1px solid var(--line); margin: 0 -1px -1px 0; }
 
-/* Lightbox */
-.ip-lightbox { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: #f4f4f9f7; }
-.ip-lightbox::backdrop { background: #0e0e0e99; }
-.ip-lightbox__inner { position: relative; display: grid; place-items: center; width: 100%; height: 100%; }
-.ip-lightbox img { max-width: min(92vw, 1400px); max-height: 82dvh; object-fit: contain; mix-blend-mode: multiply; }
-.ip-lightbox button {
-  position: absolute;
-  display: grid;
-  place-items: center;
-  width: 52px;
-  height: 52px;
-  border: 1px solid var(--onyx);
-  background: #fff;
-  color: var(--onyx);
-  cursor: pointer;
-  transition: background-color .25s var(--exp), color .25s var(--exp);
-}
-.ip-lightbox button:hover { background: var(--onyx); color: #fff; }
-.ip-lightbox button svg { width: 22px; height: 22px; }
-.ip-lightbox__close { top: 20px; right: 20px; }
-.ip-lightbox__prev { left: 20px; top: 50%; transform: translateY(-50%); }
-.ip-lightbox__next { right: 20px; top: 50%; transform: translateY(-50%) scaleX(-1); }
-.ip-lightbox.is-single :is(.ip-lightbox__prev, .ip-lightbox__next, .ip-lightbox__count) { display: none; }
-.ip-lightbox__count { position: absolute; left: 24px; bottom: 20px; font-family: var(--mono); font-size: 11px; letter-spacing: .16em; }
-
 /* Mobile CTA bar */
 .ip-mobilebar { display: none; }
 
@@ -653,7 +576,6 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
   .ip-actions { display: grid; width: 100%; }
   .ip-actions a { justify-content: center; }
   .ip-crumbs__idx { display: none; }
-  .ip-thumbs button { width: 52px; height: 46px; }
   .ip-spec__row, .ip-spec__row:last-child:nth-child(odd) { grid-template-columns: 1fr; gap: .5rem; }
   .ip-support__grid, .ip-related__grid { grid-template-columns: 1fr; }
   .ip-related__grid > li:nth-child(3) { display: list-item; }
@@ -671,7 +593,7 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
 
 /* Print: a clean spec sheet */
 @media print {
-  .elincou-nav, .elincou-menu, .elincou-footer, .ip-tabs, .ip-actions, .ip-quick, .ip-thumbs, .ip-zoom, .ip-tools,
+  .elincou-nav, .elincou-menu, .elincou-footer, .ip-tabs, .ip-actions, .ip-quick, .ip-tools,
   .ip-video, .ip-support, .ip-quote, .ip-related, .ip-mobilebar, .ip-cmp__bar, .loader { display: none !important; }
   .product-page main { padding-top: 0; }
   .ip-hero { grid-template-columns: 1fr 1fr; min-height: 0; border: 0; }

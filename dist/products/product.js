@@ -21,9 +21,6 @@ let cleanup = [];
 
 const ICON = {
   play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>',
-  zoom: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>',
-  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>',
-  prev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>',
   print: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7z"/></svg>',
   link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
   out: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
@@ -68,17 +65,14 @@ const lines = (value) => esc(value).split("\n").map((l) => `<span>${l}</span>`).
 // ---------- section templates ----------
 
 function heroHTML(p) {
-  const pics = images(p);
+  const heroImage = p.mainImage || images(p)[0];
   const chip = [p.discipline, p.installation].filter(Boolean).join(" · ");
   const maker = p.manufacturer
     ? `<div class="ip-maker">${p.manufacturerLogo ? `<img src="${esc(imageUrl(p.manufacturerLogo, 260, 90))}" alt="${esc(p.manufacturer)}" height="28">` : `<span class="ip-maker__name">${esc(p.manufacturer)}</span>`}<span class="ip-maker__by">Manufacturer</span></div>`
     : "";
-  const main = pics[0]
-    ? `<img class="ip-stage__img" src="${esc(imageUrl(pics[0], 1600, 1600))}" alt="${esc(p.title)}" width="${imageSize(pics[0]).width}" height="${imageSize(pics[0]).height}" fetchpriority="high">`
+  const main = heroImage
+    ? `<img class="ip-stage__img" src="${esc(imageUrl(heroImage, 1600, 1600))}" alt="${esc(p.title)}" width="${imageSize(heroImage).width}" height="${imageSize(heroImage).height}" fetchpriority="high">`
     : `<div class="ip-stage__empty">${PLACEHOLDER}</div>`;
-  const thumbs = pics.length > 1
-    ? `<ol class="ip-thumbs" aria-label="Product images">${pics.map((src, i) => `<li><button type="button" data-image="${i}" aria-label="Show image ${i + 1} of ${pics.length}"${i === 0 ? ' aria-current="true"' : ""}><img src="${esc(imageUrl(src, 160, 140))}" alt="" loading="lazy"><span>${pad(i + 1)}</span></button></li>`).join("")}</ol>`
-    : "";
   const video = p.youtubeUrl || p.videoUrl;
   return `
   <nav class="ip-crumbs" aria-label="Breadcrumb"><ol>
@@ -103,10 +97,8 @@ function heroHTML(p) {
         ${p.manufacturerUrl ? `<li><a href="${esc(p.manufacturerUrl)}" target="_blank" rel="noopener">Manufacturer page ${ICON.out}</a></li>` : ""}
       </ul>
     </div>
-    <div class="ip-stage" data-count="${pics.length}">
+    <div class="ip-stage">
       <figure class="ip-stage__product">${main}</figure>
-      ${pics.length ? `<button class="ip-zoom" type="button" aria-label="View larger image">${ICON.zoom}</button>` : ""}
-      ${thumbs}
     </div>
   </section>`;
 }
@@ -329,64 +321,13 @@ function render(p) {
   const quoteN = next();
   const related = relatedHTML(p, (p.related || []).length ? next() : 0);
   root.innerHTML = heroHTML(p) + figuresHTML(p) + tabsHTML(p) + sections.join("") + quoteHTML(p, quoteN) + related
-    + `<div class="ip-mobilebar" aria-hidden="true"><a href="#quote" data-request="Quotation" tabindex="-1" data-brand-button="primary">Request a quote <span class="brand-button-dot"></span></a></div>
-       <dialog class="ip-lightbox" aria-label="${esc(p.title)} images"><div class="ip-lightbox__inner">
-         <img alt="">
-         <p class="ip-lightbox__count" aria-live="polite"></p>
-         <button type="button" class="ip-lightbox__prev" aria-label="Previous image">${ICON.prev}</button>
-         <button type="button" class="ip-lightbox__next" aria-label="Next image">${ICON.prev}</button>
-         <button type="button" class="ip-lightbox__close" aria-label="Close">${ICON.close}</button>
-       </div></dialog>`;
+    + `<div class="ip-mobilebar" aria-hidden="true"><a href="#quote" data-request="Quotation" tabindex="-1" data-brand-button="primary">Request a quote <span class="brand-button-dot"></span></a></div>`;
   wire(p);
 }
 
 // ---------- behaviour ----------
 
 function wire(p) {
-  const pics = images(p);
-  let current = 0;
-
-  // Gallery: thumbnails swap the stage image; the zoom button opens the lightbox.
-  const stageImg = root.querySelector(".ip-stage__img");
-  const thumbs = [...root.querySelectorAll(".ip-thumbs button")];
-  const show = (i) => {
-    current = (i + pics.length) % pics.length;
-    thumbs.forEach((t, k) => (k === current ? t.setAttribute("aria-current", "true") : t.removeAttribute("aria-current")));
-    if (!stageImg) return;
-    stageImg.classList.add("is-swapping");
-    const next = new Image();
-    next.onload = () => {
-      stageImg.src = next.src;
-      stageImg.removeAttribute("width");
-      stageImg.removeAttribute("height");
-      requestAnimationFrame(() => stageImg.classList.remove("is-swapping"));
-    };
-    next.src = imageUrl(pics[current], 1600, 1600);
-  };
-  thumbs.forEach((t) => t.addEventListener("click", () => show(+t.dataset.image)));
-
-  const box = root.querySelector(".ip-lightbox");
-  const boxImg = box.querySelector("img");
-  const boxCount = box.querySelector(".ip-lightbox__count");
-  const showBox = (i) => {
-    current = (i + pics.length) % pics.length;
-    boxImg.src = imageUrl(pics[current], 2400, 2400);
-    boxImg.alt = `${p.title}, image ${current + 1} of ${pics.length}`;
-    boxCount.textContent = `${pad(current + 1)} / ${pad(pics.length)}`;
-    box.classList.toggle("is-single", pics.length < 2);
-  };
-  root.querySelector(".ip-zoom")?.addEventListener("click", () => { showBox(current); box.showModal(); });
-  stageImg?.addEventListener("click", () => { showBox(current); box.showModal(); });
-  box.querySelector(".ip-lightbox__close").addEventListener("click", () => box.close());
-  box.querySelector(".ip-lightbox__prev").addEventListener("click", () => showBox(current - 1));
-  box.querySelector(".ip-lightbox__next").addEventListener("click", () => showBox(current + 1));
-  box.addEventListener("click", (e) => { if (e.target === box) box.close(); });
-  box.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowLeft") showBox(current - 1);
-    if (e.key === "ArrowRight") showBox(current + 1);
-  });
-  box.addEventListener("close", () => show(current));
-
   // Key figures count up once when they scroll into view.
   const counters = [...root.querySelectorAll(".ip-figures [data-count]")];
   if (counters.length && !reduceMotion.matches && "IntersectionObserver" in window) {
