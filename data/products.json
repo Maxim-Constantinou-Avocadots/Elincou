@@ -2888,8 +2888,15 @@
   "cardDescription": "Automated liquid handling system for precise multichannel pipetting, supporting high-throughput sample preparation and consistent dispensing at microlitre scale across laboratory plates.",
   "intro": "The Automated Liquid Handler supports laboratory sample preparation through automated multichannel pipetting. It is designed for precise dispensing at microlitre scale across laboratory plates.",
   "overview": "<p>By automating liquid handling steps, the system supports consistent dispensing and high-throughput sample preparation workflows.</p>",
-  "mainImage": "",
-  "gallery": [],
+  "mainImage": "wix:image://v1/2ea7da_03e7566f1fd44bb79df5cf8144111628~mv2.webp/automated-liquid-handler.webp#originWidth=960&originHeight=540",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_03e7566f1fd44bb79df5cf8144111628~mv2.webp/automated-liquid-handler.webp#originWidth=960&originHeight=540",
+    "title": "Automated Liquid Handler",
+    "description": ""
+   }
+  ],
   "specifications": [],
   "youtubeUrl": "",
   "videoUrl": "",

@@ -31,4 +31,20 @@ export const WIX_FORMS = {
       message_iazl9k: true,
     },
   },
+  // Created 2026-12-02 and verified (schema + summary read back, 8 fields; test submission
+  // accepted, then deleted). Used by the request-a-quote form on every product page.
+  product_enquiry: {
+    formId: "0ebec139-4e1d-4090-b2e0-01c410667fc6",
+    name: "Product enquiry",
+    targets: {
+      instrument_76xcrz: true,
+      request_xka1s7: true,
+      first_name_i7lflb: true,
+      last_name_p6npdc: true,
+      email_1yhean: true,
+      phone_5586pw: true,
+      organisation_0t19vv: true,
+      message_rookz1: true,
+    },
+  },
 };

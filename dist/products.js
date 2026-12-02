@@ -1,29 +1,41 @@
+// Catalogue — filters, search and paging over the instrument cards. The cards are rendered at build
+// time from the Products CMS snapshot; on load the live collection is fetched and, if anything was
+// added or edited in the Wix dashboard since, the cards, filters and counts are redrawn from it.
+import { cardHTML, fetchProducts, slim, esc, pad } from "/js/products-shared.js";
+
 const filters = document.getElementById("catalogue-filters");
 const search = filters.elements.q;
 const filterPanel = filters.querySelector("details");
 const selectedCount = document.getElementById("catalogue-active-filters");
-const filterGroups = ["discipline", "setup"].map((name) => ({
-  name,
-  options: [...filters.querySelectorAll(`[name="${name}"]`)],
-}));
+const grid = document.getElementById("catalogue-grid");
 const count = document.getElementById("catalogue-count");
 const empty = document.getElementById("catalogue-empty");
 const reset = document.getElementById("catalogue-reset");
 const more = document.getElementById("catalogue-more");
 const compactLayout = matchMedia("(max-width: 760px)");
+const snapshot = JSON.parse(document.getElementById("catalogue-data").textContent);
+const built = new Set(snapshot.built);
 const pageSize = 12;
 let limit = pageSize;
+let filterGroups = [];
+let products = [];
 
 function normalize(value) {
   return value.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 }
 
-const products = [...document.querySelectorAll("[data-product]")].map((card) => ({
-  card,
-  text: normalize(card.querySelector(".catalogue-card__body").textContent),
-  discipline: card.dataset.category.split("|"),
-  setup: card.dataset.installation.split("|"),
-}));
+function collect() {
+  filterGroups = ["discipline", "setup"].map((name) => ({
+    name,
+    options: [...filters.querySelectorAll(`[name="${name}"]`)],
+  }));
+  products = [...grid.querySelectorAll("[data-product]")].map((card) => ({
+    card,
+    text: normalize(card.querySelector(".catalogue-card__body").textContent),
+    discipline: card.dataset.category.split("|"),
+    setup: card.dataset.installation.split("|"),
+  }));
+}
 
 function readFilters() {
   const query = new URLSearchParams(location.search);
@@ -76,6 +88,26 @@ function update() {
   render();
 }
 
+/** Redraw cards, discipline options and counts from a product list (live CMS data). */
+function redraw(list) {
+  const checked = new Set([...filters.querySelectorAll('[name="discipline"]:checked')].map((o) => o.value));
+  grid.innerHTML = list.map((p, i) => `<li data-product data-category="${esc(p.discipline)}" data-installation="${esc(p.installation)}">${cardHTML(p, i + 1, built.has(p.slug))}</li>`).join("");
+  const disciplines = [...new Set(list.map((p) => p.discipline).filter(Boolean))].sort();
+  const fieldset = filters.querySelector('[name="discipline"]')?.closest("fieldset");
+  if (fieldset) {
+    fieldset.querySelectorAll("label").forEach((l) => l.remove());
+    fieldset.insertAdjacentHTML("beforeend", disciplines.map((d) => `<label><input type="checkbox" name="discipline" value="${esc(d)}"${checked.has(d) ? " checked" : ""}>${esc(d)}</label>`).join(""));
+  }
+  const stats = document.querySelectorAll(".pg-stats__grid > div");
+  stats.forEach((div) => {
+    const dt = div.querySelector("dt")?.textContent.trim();
+    if (dt === "Disciplines") div.querySelector("dd").textContent = pad(disciplines.length);
+    if (dt === "Instruments") div.querySelector("dd").textContent = list.length;
+  });
+  collect();
+  render({ updateURL: false });
+}
+
 filters.addEventListener("submit", (event) => event.preventDefault());
 filters.addEventListener("input", update);
 search.addEventListener("input", update);
@@ -97,8 +129,15 @@ compactLayout.addEventListener("change", ({ matches }) => {
   filterPanel.open = !matches;
 });
 
+collect();
 readFilters();
 render({ updateURL: false });
 filterPanel.open = !compactLayout.matches;
 filters.hidden = false;
 document.getElementById("catalogue-toolbar").hidden = false;
+
+fetchProducts().then((live) => {
+  const fresh = live.map(slim);
+  if (JSON.stringify(fresh) === JSON.stringify(snapshot.products)) return;
+  redraw(fresh);
+}).catch((error) => console.warn("Catalogue: showing the published snapshot;", error?.message || error));
