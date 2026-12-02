@@ -1,0 +1,2900 @@
+[
+ {
+  "_id": "024c61b5-3cfb-4083-82d4-981d6c3ba01f",
+  "title": "VES-MATIC MINI-CUBE",
+  "slug": "ves-matic-mini-cube",
+  "discipline": "ESR",
+  "installation": "",
+  "manufacturer": "DIESSE",
+  "manufacturerLogo": "wix:image://v1/2ea7da_13ab85146c314c33a18f2f02115952cf~mv2.png/diesse-logo.png",
+  "manufacturerUrl": "https://www.diesse.it/en/products/mini-cube/",
+  "cardDescription": "Compact automated ESR analyzer processing four EDTA samples simultaneously, requiring just 0.5 ml per sample and delivering reliable results within 20 minutes.",
+  "intro": "Automatic, continuous-loading ESR system capable of performing four tests at the same time directly from the EDTA tube. With a micro-volume requirement of only 0.5 ml, it provides rapid, reliable results in only 20 minutes.",
+  "overview": "<p>Equipped with four clearly marked cuvette positions and continuous sample loading, the system ensures rapid turnaround, providing complete ESR results in 20 minutes. An optional correction function automatically adjusts ESR values for samples with hematocrit levels under 40%. The test is carried out directly on routine lavender‑top EDTA tubes, eliminating the need for special collection tubes.</p>",
+  "mainImage": "wix:image://v1/2ea7da_1b58a5b5e4de451f8c9bfb412429dd71~mv2.webp/MINI_CUBE-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_1b58a5b5e4de451f8c9bfb412429dd71~mv2.webp/MINI_CUBE-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "VES-MATIC MINI-CUBE",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_c4c8d722f580431c9d660fe6325b877a~mv2.webp/Screenshot-2026-04-16-at-8.52.02-PM.webp#originWidth=1162&originHeight=1136",
+    "title": "VES-MATIC MINI-CUBE",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Cuvette-holder",
+    "value": "With 4 numbered recesses for the relative cuvettes"
+   },
+   {
+    "label": "DAS 28 calculation",
+    "value": "Calculation of the DAS 28"
+   },
+   {
+    "label": "Minimum blood volume",
+    "value": "0.5 mL"
+   },
+   {
+    "label": "Tube compatibility",
+    "value": "Analyze different and non-dedicated tubes"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 125 x 135 x 191 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "1.5kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=pyjAHMMtSh8",
+  "videoUrl": "",
+  "relatedProducts": [
+   "e9fc3cf4-88a4-4bef-87e7-4e011a042826",
+   "ec9f5c92-4e69-450d-af64-0281d4ea278e"
+  ],
+  "sortOrder": 1,
+  "highlights": [
+   {
+    "value": "0.5",
+    "unit": "mL",
+    "label": "Minimum blood volume"
+   },
+   {
+    "value": "1.5",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "16c212f2-f77d-488a-901c-8fa360997b7f",
+  "title": "BC-6000",
+  "slug": "bc-6000",
+  "discipline": "Hematology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/5-part-differential-analyzers/bc-6000",
+  "cardDescription": "Compact six-part differential hematology analyzer with SF Cube technology and enhanced flagging, helping laboratories reduce manual microscopy and review workloads.",
+  "intro": "Compact, affordable 6-part differential analyzer with enhanced flagging efficiency, reducing the need for manual microscopic examination. Proprietary SF Cube® technology for more refined and reliable cell differentiation. Compatible with LabXpert® software.",
+  "overview": "<p>Measures in routine CBC, the actual number of nucleated red blood cells (NRBCs), if they are present in the sample, without any additional reagents or extra costs. The analyzer also automatically calculates the neutrophil-to-lymphocyte ratio (NLR) parameter in each CBC + DIFF. Apart from the 5-part, it also introduces InR (information about malaria) as a parameter to test for malaria, hence the 6-part terminology that is often used.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_bfc36fc779554ce7b4707f1c108e66ff~mv2.webp/BC-5150-2-1-1-1.webp#originWidth=1037&originHeight=968",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_bfc36fc779554ce7b4707f1c108e66ff~mv2.webp/BC-5150-2-1-1-1.webp#originWidth=1037&originHeight=968",
+    "title": "BC-6000",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_043c6f2c8b604016bba42944d62a5534~mv2.webp/08_Living_D_N-1-1-1.webp#originWidth=1037&originHeight=876",
+    "title": "BC-6000",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Parameters (whole blood)",
+    "value": "29 reportable parameters + 20 research parameters (whole blood)"
+   },
+   {
+    "label": "Parameters (body fluids)",
+    "value": "7 reportable parameters + 11 research parameters (body fluids)"
+   },
+   {
+    "label": "Histograms",
+    "value": "2 for RBC, PLT"
+   },
+   {
+    "label": "3D Scattergrams",
+    "value": "2 (DIFF, WNB)"
+   },
+   {
+    "label": "Sample Volume",
+    "value": "Whole Blood (Autoloader, Closed Tube) 80μL\nCapillary Blood (Closed Tube) 35μL\nPrediluted (Closed Tube) 20μL\nBody Fluid (Closed Tube) 85μL"
+   },
+   {
+    "label": "Throughput",
+    "value": "Up to 110 samples/hour (CBC + DIFF)\nUp to 40 samples/hour (Body fluid)"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 826 x 672 x 695 mm"
+   },
+   {
+    "label": "2D Scattergrams",
+    "value": "2 (DIFF, WNB)"
+   },
+   {
+    "label": "Weight",
+    "value": "87.5kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=YQhz7jxorMg",
+  "videoUrl": "",
+  "relatedProducts": [
+   "f25ac4ac-a712-48eb-a7ba-2d627cb97739",
+   "cba43208-2fba-4810-b1d1-771e8d6d046f",
+   "241705fc-de0c-4e34-8bcf-316ae35c2647"
+  ],
+  "sortOrder": 2,
+  "highlights": [
+   {
+    "value": "Up to 110",
+    "unit": "samples/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "80",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "29",
+    "unit": "reportable parameters",
+    "label": "Parameters"
+   },
+   {
+    "value": "87.5",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "1c496125-1d9c-4f05-b8a9-7d976b9ee925",
+  "title": "Infinity 48S",
+  "slug": "infinity-48s",
+  "discipline": "PCR",
+  "installation": "",
+  "manufacturer": "Cepheid",
+  "manufacturerLogo": "",
+  "manufacturerUrl": "https://www.cepheid.com/en-CY/systems/genexpert-family-of-systems/genexpert-infinity.html",
+  "cardDescription": "Automated molecular diagnostic analyzer supporting on-demand, real-time PCR testing, combining rapid results with flexible processing modes and streamlined clinical laboratory workflows.",
+  "intro": "Automated, multi-mode molecular diagnostic analyzer designed for on-demand, real-time PCR processing in clinical diagnostics, delivering rapid, reliable results with streamlined workflow efficiency.",
+  "overview": "<p>The GeneXpert Infinity system, powered by advanced 10‑color technology, enables laboratories to run an exceptionally broad test menu on a single, scalable platform. With flexible configurations that support both 6‑ and 10‑color modules, the system’s enhanced multiplexing capability allows independent monitoring of more targets, delivering actionable results that support timely clinical decisions—often in under 60 minutes. The closed‑cartridge design minimizes contamination risk while supporting true random‑access, mix‑and‑match testing for maximum operational flexibility. The GeneXpert platform, together with its continually expanding portfolio of rapid, accurate, and user‑friendly PCR assays—including advanced multiplex and syndromic panels—provides clinicians with clinically actionable, on‑demand results across a wide spectrum of disease areas, all within a unified and scalable system.</p>",
+  "mainImage": "wix:image://v1/2ea7da_cf38c98a1fc04f079497ed9d48b843ac~mv2.webp/Infinity_48S-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_cf38c98a1fc04f079497ed9d48b843ac~mv2.webp/Infinity_48S-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "Infinity 48S",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_349923b094cf457ea66f1fafd908eea9~mv2.webp/Infinity-System.webp#originWidth=1360&originHeight=760",
+    "title": "Infinity 48S",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Number of modules",
+    "value": "48"
+   },
+   {
+    "label": "Reagents",
+    "value": "Cepheid test-specific, ready-to-use, barcoded kit"
+   },
+   {
+    "label": "Test throughput",
+    "value": "1300 in 24 hours"
+   },
+   {
+    "label": "Walk away capacity",
+    "value": "119 samples per Infinity ( 48 loaded in modules, 48 queued, 19 conveyors, 4 shuttle)"
+   },
+   {
+    "label": "Connectivity options",
+    "value": "LIS and POC interfacing\nCepheid C360\nRemote support"
+   },
+   {
+    "label": "Dimensions (DxWxH)",
+    "value": "2160 x 890 x 2000 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "725.7kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=CGL9syJtkYQ",
+  "videoUrl": "",
+  "relatedProducts": [
+   "a1d2d227-2a25-4eb4-ba03-aa97fea1f2b4"
+  ],
+  "sortOrder": 3,
+  "highlights": [
+   {
+    "value": "1300",
+    "unit": "in 24 hours",
+    "label": "Test throughput"
+   },
+   {
+    "value": "48",
+    "unit": "modules",
+    "label": "Number of modules"
+   },
+   {
+    "value": "725.7",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "22129b3a-0b8a-4519-988a-a9e9d75c5542",
+  "title": "BC-7600 Series",
+  "slug": "bc-7600-series",
+  "discipline": "Hematology",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/5-part-differential-analyzers/bc-7600-series",
+  "cardDescription": "Automated hematology analyzers combining five-part differentiation, malignancy screening flags and body fluid analysis, helping laboratories investigate samples with greater clinical insight.",
+  "intro": "Accurate, cost-effective, automatic 5-part hematology analyzers with additional Hematological Malignancy Channel (HMC) and disease-related flags to assist clinical screening, along with high-precision body fluid analysis. Proprietary SF Cube® technology for more refined and reliable cell differentiation. Compatible with LabXpert® software.",
+  "overview": "<p>Performs PLT-H and PLT-O in every CD mode to help remove the interference of fragmented RBC/microcyte RBC/large PLT during PLT counting. What distinguishes the BC-7600 Series is its advanced diagnostic capabilities; beyond the traditional Mindray disease-related flags that assist clinical screening, this series offers additional flagging for the detection of Infectious Mononucleosis (IM). Moreover, during general CBC counting, the system conducts Hematological Malignant Cell screening, enabling early identification of abnormal promyelocytes that may appear in the peripheral blood of patients with acute promyelocytic leukemia (APL). These analyzers are also adapted for use in Blood Banks, offering dedicated Blood Bank modes.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_ada0ff95ba9242aba9ba131e9edbbdc7~mv2.webp/BC-5150-2-1-3.webp#originWidth=1037&originHeight=968",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_ada0ff95ba9242aba9ba131e9edbbdc7~mv2.webp/BC-5150-2-1-3.webp#originWidth=1037&originHeight=968",
+    "title": "BC-7600 Series",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_946b415ad8064e9cbc821d80ebde1855~mv2.webp/08_Living_D_N-1-2-1.webp#originWidth=1037&originHeight=876",
+    "title": "BC-7600 Series",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_c828c7e1dacd4f91b45f416d6edc2823~mv2.webp/BC-700_720-2-1-1.webp#originWidth=504&originHeight=338",
+    "title": "BC-7600 Series",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Models",
+    "value": "BC-7600, BC-7800, BC-7900"
+   },
+   {
+    "label": "Reportable Parameters (Whole Blood / Body Fluids)",
+    "value": "BC-7600: 37/7\nBC-7800: 54/7\nBC-7900: 37/7"
+   },
+   {
+    "label": "Research Parameters (Whole Blood / Body Fluids)",
+    "value": "BC-7600: 59/11\nBC-7800: 77/30\nBC-7900: 60/11"
+   },
+   {
+    "label": "Blood Bank Parameters (Reportable / Research Use Only)",
+    "value": "BC-7600: 6/12\nBC-7800: 6/12\nBC-7900: 6/12"
+   },
+   {
+    "label": "Histograms",
+    "value": "BC-7600: 3 (RBC, PLT, PPLT-H)\nBC-7800: 3 (RBC, PLT, PPLT-H)\nBC-7900: 3 (RBC, PLT, PPLT-H)"
+   },
+   {
+    "label": "Scattergrams 2D",
+    "value": "BC-7600: 4 (DIFF, DIFF-EXT, WNB, PLT-H)\nBC-7800: 9 (DIFF, DIFF-EXT, WNB, PLT-H, RET, PLT-O, RET-EXT, RBC, RBC VHF)\nBC-7900: 5 (DIFF, DIFF-EXT, WNB, PLT-H, HMC)"
+   },
+   {
+    "label": "Scattergrams 3D",
+    "value": "BC-7600: 3 (DIFF, WNB, PLT- H)\nBC-7800: 5 (DIFF, WNB, PLT- H, RET, RBC VHF)\nBC-7900: 4 (DIFF, WNB, PLT- H, HMC)"
+   },
+   {
+    "label": "Sample Volume Whole Blood C (µL)",
+    "value": "BC-7600: 85\nBC-7800: 85\nBC-7900: 85"
+   },
+   {
+    "label": "Sample Volume Whole Blood CBC + ESR (µL)",
+    "value": "BC-7600: 140\nBC-7800: 140\nBC-7900: 140"
+   },
+   {
+    "label": "Sample Volume Prediluted (µL)",
+    "value": "BC-7600: 20\nBC-7800: 20\nBC-7900: 20"
+   },
+   {
+    "label": "Maximum Throughput (samples/hour)",
+    "value": "BC-7600: 110\nBC-7800: 110\nBC-7900: 110"
+   },
+   {
+    "label": "Dimensions DxWxH (mm)",
+    "value": "BC-7600: 870 x 675 x 850\nBC-7800: 870 x 675 x 850\nBC-7900: 870 x 675 x 850"
+   },
+   {
+    "label": "Weight (kg)",
+    "value": "BC-7600: ≤150 kg\nBC-7800: ≤150 kg\nBC-7900: ≤150kg"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "",
+  "relatedProducts": [
+   "b3496da3-9cd6-4bd6-92ea-545c17c57ce2",
+   "f25ac4ac-a712-48eb-a7ba-2d627cb97739",
+   "cba43208-2fba-4810-b1d1-771e8d6d046f"
+  ],
+  "sortOrder": 4,
+  "highlights": [
+   {
+    "value": "3",
+    "unit": "models",
+    "label": "In the series"
+   },
+   {
+    "value": "110",
+    "unit": "samples/hour",
+    "label": "Maximum throughput"
+   }
+  ]
+ },
+ {
+  "_id": "229b3a4c-d60a-44ae-8f70-a4c0eefec5b9",
+  "title": "TDR-Z200 Turbidimeter",
+  "slug": "tdr-z200-turbidimeter",
+  "discipline": "Microbiology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en",
+  "cardDescription": "Microbial turbidimeter using infrared light scattering to measure bacterial concentration, combining straightforward operation with high accuracy for routine laboratory sample assessment.",
+  "intro": "User-friendly and accurate Turbidimeter.",
+  "overview": "<p>The TDR-Z200 Microbial Turbidimeter is designed for measuring bacterial concentration using infrared light scattering, featuring user-friendly operation and high accuracy.</p>",
+  "mainImage": "",
+  "gallery": [],
+  "specifications": [
+   {
+    "label": "Measuring range",
+    "value": "0-6 MCF (0.5 MCF = 1.5 x 104 CFU/mL)"
+   },
+   {
+    "label": "Readout accuracy",
+    "value": "0.01 MCF"
+   },
+   {
+    "label": "Accuracy",
+    "value": "Within ±0.1 MCF"
+   },
+   {
+    "label": "Repeatability",
+    "value": "≤5%"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 240 x 96 x 78 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "3kg"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "",
+  "relatedProducts": [
+   "3bfc7eae-7ec3-4688-8927-8df2d9fc2d71",
+   "6b6b4580-8cd2-4858-8321-01d7db8f7e5d"
+  ],
+  "sortOrder": 5,
+  "highlights": []
+ },
+ {
+  "_id": "241705fc-de0c-4e34-8bcf-316ae35c2647",
+  "title": "BC-6800 Plus",
+  "slug": "bc-6800-plus",
+  "discipline": "Hematology",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/5-part-differential-analyzers/bc-6800-plus",
+  "cardDescription": "High-throughput hematology analyzer delivering routine CBC and five-part differential results, with SF Cube technology and LabXpert compatibility for efficient laboratory workflows.",
+  "intro": "Highest-throughput hematology analyzer out there. Reliable routine CBC + 5-part DIFF results. Proprietary SF Cube® technology for more refined and reliable cell differentiation. As the flagship of hematology analyzers, it sets the benchmark for performance and innovation. Compatible with LabXpert® software.",
+  "overview": "<p>The BC-6800 Plus delivers greater clinical value with higher flagging efficiency, helping reduce the need for microscopic examination. It supports CBC + ESR joint testing and provides NRBC, RET, and Body Fluid results in a high-speed system – all while maintaining cost-effectiveness. Designed to meet all the demands of modern laboratories, the BC-6800 Plus not only fulfills requirements but also exceeds expectations in terms of value, operational efficiency, and affordability.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_a0bf8855e04641babd773bd9c5702fe3~mv2.png/BC-5150-2-1-17.png#originWidth=932&originHeight=869",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_a0bf8855e04641babd773bd9c5702fe3~mv2.png/BC-5150-2-1-17.png#originWidth=932&originHeight=869",
+    "title": "BC-6800 Plus",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_54b7322903654c948943e4df59a0d8f9~mv2.png/08_Living_D_N-1-16.png#originWidth=1037&originHeight=876",
+    "title": "BC-6800 Plus",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Parameters (whole blood)",
+    "value": "54 reportable parameters + 53 research parameters (whole blood)"
+   },
+   {
+    "label": "Parameters (body fluids)",
+    "value": "7 reportable parameters + 11 research parameters (body fluids)"
+   },
+   {
+    "label": "Histograms",
+    "value": "3 for RBC, PLT, PLT-H"
+   },
+   {
+    "label": "3D Scattergrams",
+    "value": "5 (DIFF, WNB, RET, ERP, RBC VHF)"
+   },
+   {
+    "label": "Sample Volume",
+    "value": "Whole Blood (Autoloader, Closed Tube) 190μL\nCD (Whole Blood Open Vial) 130μL\nPrediluted (Open Vial) 40μL\nBody Fluid (Open Vial) 130μL"
+   },
+   {
+    "label": "Throughput",
+    "value": "Up to 200 samples/hour (CBC + DIFF)\nUp to 120 samples/hour (CBC + DIFF + ESR)\nUp to 85 samples/hour (CBC + DIFF + RET + ESR)\nUp to 40 samples/hour (Body Fluid)"
+   },
+   {
+    "label": "2D Scattergrams",
+    "value": "8 (DIFF, WNB, RET, RET-EXT, PLT-O, RBC SCT, RBC VHF, PLT-H)"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 850 x 680 x 700 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "125kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=YQhz7jxorMg",
+  "videoUrl": "",
+  "relatedProducts": [
+   "cba43208-2fba-4810-b1d1-771e8d6d046f",
+   "f25ac4ac-a712-48eb-a7ba-2d627cb97739",
+   "b3496da3-9cd6-4bd6-92ea-545c17c57ce2"
+  ],
+  "sortOrder": 6,
+  "highlights": [
+   {
+    "value": "Up to 200",
+    "unit": "samples/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "190",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "54",
+    "unit": "reportable parameters",
+    "label": "Parameters"
+   },
+   {
+    "value": "125",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "2800676b-b1ce-4ccc-9132-f7322c0aa4ec",
+  "title": "EU 5600 Pro/5300 Pro",
+  "slug": "eu-5600-pro-5300-pro",
+  "discipline": "Urinalysis",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/urinalysis/urinalysis-automation-line/eu-5600-pro-eu-5300-pro",
+  "cardDescription": "Automated urinalysis system combining precise analysis with LabXpert compatibility, helping laboratories increase testing efficiency while substantially reducing the need for manual microscopy.",
+  "intro": "Precise, advanced, and automated urinalysis system designed to maximize efficiency while virtually eliminating the need for manual microscopic review. Compatible with LabXpert® software.",
+  "overview": "<p>The system combines dry chemistry, automated formed element analysis, and RBC phase analysis to significantly enhance time and space management efficiency. Equipped with 2K full-color imaging that closely replicates manual microscopy, it enables report generation without the need for manual microscopic review of positive samples. Additionally, the system captures up to 60 high-resolution images from the sample and employs advanced algorithms to accurately identify various formed elements from panoramic views, reducing the risk of missed positive findings. It automatically provides detailed parameters for different urinary RBC types, including histograms that clearly illustrate cell size, shape, and hemoglobin content. By analyzing RBC morphological variations and leveraging high-quality images, the system supports rapid and precise identification of hematuria sources through a comprehensive review and validation process.</p><p>Furthermore, it accommodates closed-tube urine sample processing, ensuring superior biosafety standards.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_8083928c1cd74baca146db05de15c33d~mv2.webp/BC-5150-2-1-12.webp#originWidth=1037&originHeight=968",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_8083928c1cd74baca146db05de15c33d~mv2.webp/BC-5150-2-1-12.webp#originWidth=1037&originHeight=968",
+    "title": "EU 5600 Pro/5300 Pro",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_f97e08dd7f154c48bbb27321d03d2686~mv2.webp/08_Living_D_N-1-11.webp#originWidth=1037&originHeight=876",
+    "title": "EU 5600 Pro/5300 Pro",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_d95586e6d45f449fa12684f425099272~mv2.webp/BC-700_720-2-3.webp#originWidth=1008&originHeight=676",
+    "title": "EU 5600 Pro/5300 Pro",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Models",
+    "value": "BS-5300 Pro, BS-5600 Pro"
+   },
+   {
+    "label": "Throughput - Sediment",
+    "value": "BS-5300 Pro: ≥70 tests/hour\nBS-5600 Pro: ≥100 tests/hour"
+   },
+   {
+    "label": "Throughput - Dry Chemistry",
+    "value": "BS-5300 Pro: ≥160 tests/hour\nBS-5600 Pro: ≥160 tests/hour"
+   },
+   {
+    "label": "Throughput - Combined",
+    "value": "BS-5300 Pro: ≥70 tests/hour\nBS-5600 Pro: ≥100 tests/hour"
+   },
+   {
+    "label": "Sampling",
+    "value": "BS-5300 Pro: Autoloader (50 tubes)\nBS-5600 Pro: Autoloader (50 tubes)"
+   },
+   {
+    "label": "Minimum Sample volume (µL)",
+    "value": "BS-5300 Pro: 2.5\nBS-5600 Pro: 2.5"
+   },
+   {
+    "label": "Counting Channel",
+    "value": "BS-5300 Pro: 2\nBS-5600 Pro: 4"
+   },
+   {
+    "label": "Dry Chemistry strips",
+    "value": "BS-5300 Pro: 11p, 14p\nBS-5600 Pro: 11p, 14p"
+   },
+   {
+    "label": "Reportable parameters (Physical)",
+    "value": "BS-5300 Pro: 3\nBS-5600 Pro: 3"
+   },
+   {
+    "label": "Reportable parameters (Sediment)",
+    "value": "BS-5300 Pro: 31\nBS-5600 Pro: 31"
+   },
+   {
+    "label": "RBC Phase parameters",
+    "value": "BS-5300 Pro: 11\nBS-5600 Pro: 11"
+   },
+   {
+    "label": "Histograms",
+    "value": "BS-5300 Pro: 3 (RBC size, RBC shape, RBC chroma)\nBS-5600 Pro: 3 (RBC size, RBC shape, RBC chroma)"
+   },
+   {
+    "label": "Scattergrams",
+    "value": "BS-5300 Pro: 2 (RBC size-RBC shape, RBC size-RBC chroma)\nBS-5600 Pro: 2 (RBC size-RBC shape, RBC size-RBC chroma)"
+   },
+   {
+    "label": "Dimensions DxWxH (mm)",
+    "value": "BS-5300 Pro: 770 x 600 x 530\nBS-5600 Pro: 770 x 600 x 530"
+   },
+   {
+    "label": "Weight (kg)",
+    "value": "BS-5300 Pro: ≤71.5\nBS-5600 Pro: ≤71.5"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://www.mindray.com/content/dam/xpace/en/resources/videos/prodcut-information/eu-5300-5600-pro-product-video-en.mp4",
+  "relatedProducts": [],
+  "sortOrder": 7,
+  "highlights": [
+   {
+    "value": "2",
+    "unit": "models",
+    "label": "In the series"
+   },
+   {
+    "value": "≥160",
+    "unit": "tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "2.5",
+    "unit": "μL",
+    "label": "Minimum sample volume"
+   },
+   {
+    "value": "≤71.5",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "3bfc7eae-7ec3-4688-8927-8df2d9fc2d71",
+  "title": "AF-300",
+  "slug": "af-300",
+  "discipline": "Microbiology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/microbiology/af-600-300",
+  "cardDescription": "Automated microbial identification and susceptibility testing system with comprehensive ID/AST panels, combining accurate analysis and intelligent workflows to improve laboratory efficiency.",
+  "intro": "Accurate, automated identification and susceptibility testing system featuring comprehensive ID/AST panels, and an intelligent, streamlined workflow for maximum efficiency.",
+  "overview": "<p>The system provides comprehensive morphology and culture analysis, along with pathogenicity and epidemiological data for common strains, helping laboratories verify the accuracy of identification results. It flags rare antimicrobial resistance, conflicting susceptibility results, and other phenotype- and treatment-related information based on CLSI/EUCAST standards and multiple clinical guidelines. Moreover, the system supports identification of more than 200 antimicrobials and can accommodate up to 32 specimens for simultaneous testing, with real-time inspection capability. During the test card detection process, features such as automatic dynamic interpretation, data collection, and self-inspection greatly optimize workflow efficiency. Data files in WHONET-approved format can be exported with a single click, eliminating the need for additional software conversion. The software also offers multi-dimensional statistical analysis, including bacterial detection rates, antibiotic resistance rates, resistance trends, multidrug resistance phenotypes, submission rates, workload, and more.</p>",
+  "mainImage": "wix:image://v1/2ea7da_bc504cc49ccc4fe6862251605471fd3a~mv2.webp/BC-5150-2-1-15.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_bc504cc49ccc4fe6862251605471fd3a~mv2.webp/BC-5150-2-1-15.webp#originWidth=938&originHeight=875",
+    "title": "AF-300",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_980a4d72ea2247a98c940e6dbd8cb817~mv2.webp/08_Living_D_N-1-14.webp#originWidth=1037&originHeight=876",
+    "title": "AF-300",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Types of ID/AST combined panels",
+    "value": "TRD YEAST-96, TRD STAPH-96, TDR STR-96, TDR NF-96, TDR ONE-96, TDR NH-96"
+   },
+   {
+    "label": "Records data",
+    "value": "every 20 mins"
+   },
+   {
+    "label": "Wavelengths",
+    "value": "5"
+   },
+   {
+    "label": "Time to result",
+    "value": "4-24 Hours"
+   },
+   {
+    "label": "Capacity",
+    "value": "32 cards"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 710 x 500 x 700 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "60 ± 2kg"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://www.mindray.com/content/dam/xpace/en/resources/videos/prodcut-information/af-600-300-product-video.mp4",
+  "relatedProducts": [
+   "6b6b4580-8cd2-4858-8321-01d7db8f7e5d",
+   "229b3a4c-d60a-44ae-8f70-a4c0eefec5b9"
+  ],
+  "sortOrder": 8,
+  "highlights": [
+   {
+    "value": "32",
+    "unit": "cards",
+    "label": "Capacity"
+   },
+   {
+    "value": "4-24",
+    "unit": "Hours",
+    "label": "Time to result"
+   },
+   {
+    "value": "60 ± 2",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "478d3a8c-d611-469a-b36f-c3cc27c0d694",
+  "title": "HELIA",
+  "slug": "helia",
+  "discipline": "Immunology",
+  "installation": "Stand Alone",
+  "manufacturer": "AESKU",
+  "manufacturerLogo": "wix:image://v1/2ea7da_8eb7c2a5acb946feaf70a8681516d757~mv2.png/aesku-logo.png",
+  "manufacturerUrl": "https://www.aesku.com/images/images/automation/flyer_helia_en.pdf",
+  "cardDescription": "Automated line immunoassay analyzer managing every immunoblot processing step, including result reading and reporting, to simplify testing and streamline laboratory workflows.",
+  "intro": "HELIA is an automated analyzer for line immunoassays that performs all immunoblot processing steps and delivers fully automated reading and reporting of results.",
+  "overview": "<p>The system streamlines and automates immunoblot testing with a strong emphasis on standardization, a minimal footprint, and easy implementation. It delivers full immunoblot automation, from primary sample tube to final result interpretation providing a true walk-away workflow. HELIA comes with a pre-installed, space-saving all-in-one PC, a 5-megapixel CMOS color-sensor camera, and an integrated barcode scanner for automatic sample detection and identification. Its menu covers autoimmunity, infectious serology, food intolerance, allergy, and gluten-related disorders.</p>",
+  "mainImage": "wix:image://v1/2ea7da_2cc708ffac6a48e4bded27e3896b41dc~mv2.webp/Screenshot_2026-04-16_at_7.13.33_PM-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_2cc708ffac6a48e4bded27e3896b41dc~mv2.webp/Screenshot_2026-04-16_at_7.13.33_PM-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "HELIA",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_683ab8e729e048ea9207eb8a457e5cc2~mv2.webp/Screenshot-2026-04-16-at-7.16.45-PM.webp#originWidth=1340&originHeight=1236",
+    "title": "HELIA",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Number of samples",
+    "value": "40"
+   },
+   {
+    "label": "Sample volume",
+    "value": "1-300μl"
+   },
+   {
+    "label": "Work mode",
+    "value": "Batch"
+   },
+   {
+    "label": "Sample identification",
+    "value": "Barcode recognition of sample"
+   },
+   {
+    "label": "Test panels",
+    "value": "Up to 9 panels per run"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "18"
+   },
+   {
+    "label": "Image capture",
+    "value": "3 seconds per tray"
+   },
+   {
+    "label": "Dimensions (D x W x H)",
+    "value": "750 x 650 x 50 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "31.5kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=92sGN-V-5lU",
+  "videoUrl": "",
+  "relatedProducts": [
+   "b0b60662-384a-48dc-8075-a84d6100b6c4",
+   "749b023e-8e0e-4bed-a6cc-250699230b0a",
+   "70070780-5216-4eb9-a232-8f678a6d08fa"
+  ],
+  "sortOrder": 9,
+  "highlights": [
+   {
+    "value": "1-300",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "40",
+    "unit": "samples",
+    "label": "Number of samples"
+   },
+   {
+    "value": "18",
+    "unit": "",
+    "label": "Reagent positions"
+   },
+   {
+    "value": "31.5",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "4d7faf32-dabe-4b28-a68f-44acbaaf39bc",
+  "title": "CX-9000 Series",
+  "slug": "cx-9000-series",
+  "discipline": "Hemostasis",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/coagulation/fully-auto-coagulation/cx-9000",
+  "cardDescription": "Advanced coagulation analyzer combining intelligent software, automated workflows and high analytical performance, helping laboratories manage demanding testing volumes with greater efficiency.",
+  "intro": "The CX‑9000 is an award‑winning, next‑generation coagulation analyzer that elevates instrument design, software intelligence, and workflow interaction to a new level. It delivers a breakthrough solution for modern coagulation analysis, combining advanced automation with exceptional analytical performance.",
+  "overview": "<p>The CX 9000 is a floor‑standing analyzer equipped with a Sample Delivery Module (SDM) and can be seamlessly configured as a dual or triple system to accommodate higher testing volumes. Its fixed‑frequency, constant‑speed technology, multimodal instant heating, and rapid reagent replenishment collectively deliver exceptional improvements in turnaround time and overall workflow efficiency. Sealed liquid reagent cups, combined with an intelligent information management platform, ensure lean reagent consumption and effective cost control. The system incorporates an automated seven‑step APTT mixing workflow, a Sample Quality Validation (SQV) module with HIL nine‑square assessment, and a comprehensive External Quality Control (EQC) system that automates daily QC uploads, statistical evaluation, and performance monitoring. Additional conveniences include uninterrupted online reagent replacement, an independent auto‑sensing, auto‑adaptive loading tray for true place‑and‑go reagent handling, and automatic disposal of used reagent kits. Reagents offer more than two weeks of on‑board stability, feature volatility‑proof cross‑sealed integrated kits, and benefit from independent refrigeration at 2–8 °C even after system shutdown. The analyser operates with ready‑to‑use liquid reagents available in 100‑ or 200‑test kit formats, supporting both flexibility and operational efficiency.</p>",
+  "mainImage": "wix:image://v1/2ea7da_ef10bd2cbabe46e2a7047d43e63bf514~mv2.webp/cx-9000-removebg-preview-2.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_ef10bd2cbabe46e2a7047d43e63bf514~mv2.webp/cx-9000-removebg-preview-2.webp#originWidth=938&originHeight=875",
+    "title": "CX-9000 Series",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_9ff04c02528b45c3aff429ce8cc91b85~mv2.webp/cx-9000-side.webp#originWidth=938&originHeight=875",
+    "title": "CX-9000 Series",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "450T/H"
+   },
+   {
+    "label": "Reagent position",
+    "value": "33+10"
+   },
+   {
+    "label": "STAT position",
+    "value": "5"
+   },
+   {
+    "label": "Number of probes",
+    "value": "5"
+   },
+   {
+    "label": "Cuvette loading capacity",
+    "value": "1000 pcs"
+   },
+   {
+    "label": "Barcode scanning",
+    "value": "Barcode rotary scanning by 360°"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://www.mindray.com/content/dam/xpace/en/resources/videos/prodcut-information/cx-9000-product-video-en.mp4",
+  "relatedProducts": [
+   "970f710c-e017-42b1-94a8-a6a75a98b6e9"
+  ],
+  "sortOrder": 10,
+  "highlights": [
+   {
+    "value": "450",
+    "unit": "T/H",
+    "label": "Throughput"
+   },
+   {
+    "value": "33+10",
+    "unit": "",
+    "label": "Reagent position"
+   }
+  ]
+ },
+ {
+  "_id": "4fcab11c-24f3-4dc2-8f8c-17dd7daa7dc6",
+  "title": "CL-2000i",
+  "slug": "cl-2000i",
+  "discipline": "Immunology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemiluminescence-immunoassay/medium-test-volume/cl-2000i",
+  "cardDescription": "Scalable chemiluminescence immunoassay analyzer delivering high-throughput testing, straightforward operation and biochemistry integration to support efficient analysis across growing laboratory testing workloads.",
+  "intro": "Scalable, high-throughput, fully automated chemiluminescence immunoassay analyzer that is easy to operate and integrates with a biochemistry analyzer.",
+  "overview": "<p>Equipped with an efficient washing system that cleans the probe’s interior and exterior using preheated, high-pressure water to reduce carryover. Moreover, it offers intelligent status indicators that streamline daily operations – covering cuvettes, waste, washer buffer, and substrate consumption. Additionally, it features a user-friendly interface with real-time QC status monitoring, comprehensive test result traceability, reflex and re-run functions, test summaries, and a step-by-step maintenance guide.</p>",
+  "mainImage": "wix:image://v1/2ea7da_950068a7a1834a73b89911fc15bc362e~mv2.webp/BC-5150-2-1-8.webp#originWidth=840&originHeight=785",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_950068a7a1834a73b89911fc15bc362e~mv2.webp/BC-5150-2-1-8.webp#originWidth=840&originHeight=785",
+    "title": "CL-2000i",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_4f54978322bc44af80c4832ba21a7e74~mv2.webp/08_Living_D_N-1-7.webp#originWidth=1037&originHeight=876",
+    "title": "CL-2000i",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "up to 240 tests/hour"
+   },
+   {
+    "label": "Sample positions",
+    "value": "300 (on racks)"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "36"
+   },
+   {
+    "label": "Barcode scanning",
+    "value": "Automatic scanning of reagents, samples, QC barcodes"
+   },
+   {
+    "label": "Reagent packs",
+    "value": "2 x 50 tests (100 tests total) or 2 x 100 tests (200 tests total)"
+   },
+   {
+    "label": "Reagent cooling",
+    "value": "Continuous reagent cooling system (2-8°C)"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 1020 x 2150 x 1200 mm (incl. main unit + SDM)"
+   },
+   {
+    "label": "Weight",
+    "value": "550kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=K7Yn-hgBeYI",
+  "videoUrl": "",
+  "relatedProducts": [
+   "fe221eca-fccd-44f0-b02f-2789a3f651ea",
+   "c49fd12f-14d8-498e-b90f-9cf7e1b4704a",
+   "5d10d2ce-1850-4cac-8463-50045e996b23"
+  ],
+  "sortOrder": 11,
+  "highlights": [
+   {
+    "value": "Up to 240",
+    "unit": "tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "300",
+    "unit": "",
+    "label": "Sample positions"
+   },
+   {
+    "value": "36",
+    "unit": "",
+    "label": "Reagent positions"
+   },
+   {
+    "value": "550",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "53af8804-36dc-4ff9-a938-f36716e22914",
+  "title": "CAL-9000",
+  "slug": "cal-9000",
+  "discipline": "Hematology",
+  "installation": "Integrated",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/cellular-analysis-line/cal-9000",
+  "cardDescription": "Fully integrated hematology solution connecting pre-analytical, analytical and post-analytical processes, with SF Cube technology and LabXpert compatibility for coordinated laboratory workflows.",
+  "intro": "Fully integrated solution that manages every step of the workflow – from the pre-analytical phase through to post-analytical processes. Proprietary SF Cube® technology featured on all analyzers included in the setup. Compatible with LabXpert® software.",
+  "overview": "<p>All-in-one solution for comprehensive cellular analysis, integrating advanced sample processing with hematology analysis featuring the full capabilities of the BC-7600 Series. It includes a fully automated slide maker and stainer, digital cell morphology powered by multi-layer fusion technology for superior imaging, and HbA1c testing using the gold-standard high-performance liquid chromatography (HPLC) method. Its modular design allows configuration to meet diverse workflow requirements, with the number of analyzer units tailored to specific needs. Additionally, flexible setup options enable easy adaptation to various room layouts, including space-constrained environments. This system drives precision, automation, and efficiency in a single platform.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_d829777c4c0e4a2bab16ac75a880aaed~mv2.webp/BC-5150-2-1-4.webp#originWidth=1149&originHeight=1073",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_d829777c4c0e4a2bab16ac75a880aaed~mv2.webp/BC-5150-2-1-4.webp#originWidth=1149&originHeight=1073",
+    "title": "CAL-9000",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_72b1585baf2143e184d7af8ca7b10277~mv2.webp/08_Living_D_N-1-3-1.webp#originWidth=1037&originHeight=876",
+    "title": "CAL-9000",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Monitoring display",
+    "value": "Integrated display for continuous monitoring of equipment and reagent status"
+   },
+   {
+    "label": "Morphology capacity",
+    "value": "up to 60 slides/hour"
+   },
+   {
+    "label": "Can process",
+    "value": "up to 1000 tests/hour"
+   },
+   {
+    "label": "Tube Slots",
+    "value": "1050"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://mindray.scene7.com/is/content/mindray/cal-9000-product-video-1.0-en-0x720-2500k",
+  "relatedProducts": [
+   "b3498037-04f6-46c7-9b37-74f991af5922",
+   "89909651-7f6e-41b5-bed5-c74622359a4f",
+   "241705fc-de0c-4e34-8bcf-316ae35c2647"
+  ],
+  "sortOrder": 12,
+  "highlights": [
+   {
+    "value": "Up to 1000",
+    "unit": "tests/hour",
+    "label": "Can process"
+   },
+   {
+    "value": "1050",
+    "unit": "",
+    "label": "Tube slots"
+   }
+  ]
+ },
+ {
+  "_id": "5d10d2ce-1850-4cac-8463-50045e996b23",
+  "title": "CL-960i",
+  "slug": "cl-960i",
+  "discipline": "Immunology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/in/products/laboratory-diagnostics/chemiluminescence-immunoassay/small-test-volume/cl-960i/",
+  "cardDescription": "Compact automated immunoassay analyzer combining chemiluminescence technology, fast assay processing and generous capacity, with minimal maintenance requirements for efficient laboratory operation.",
+  "intro": "Compact, fully automated chemiluminescence immunoassay analyzer that combines a large capacity and fast assay speed into a small form factor, while ensuring minimal maintenance requirements.",
+  "overview": "<p>Performs routine immunoassay tests with high sensitivity using enhanced ALP-AMPPD chemiluminescence technology and magnetic particle separation, without requiring additional infrastructure or complex setup. The analyzer delivers up to 180 tests per hour and supports continuous loading for true walk-away operation. Beyond its broad test menu – including thyroid, fertility, tumor markers, cardiac, diabetes, and infectious disease panels – it ensures long calibration stability of 28 days and cost-effective operation with ready-to-use reagents. What sets the CL-960i apart is its compact design combined with premium performance, making it an ideal solution for labs seeking speed, accuracy, and efficiency without sacrificing space or budget.</p>",
+  "mainImage": "wix:image://v1/2ea7da_be8f65344b4d45b68eb6403940d9fa61~mv2.webp/BC-5150-2-1-6.webp#originWidth=840&originHeight=785",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_be8f65344b4d45b68eb6403940d9fa61~mv2.webp/BC-5150-2-1-6.webp#originWidth=840&originHeight=785",
+    "title": "CL-960i",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_d5408662c34e4855a32657823e62f9a9~mv2.webp/08_Living_D_N-1-5.webp#originWidth=1037&originHeight=876",
+    "title": "CL-960i",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "up to 180 tests/hour"
+   },
+   {
+    "label": "Sample positions",
+    "value": "50"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "15 w/ continuous loading capability"
+   },
+   {
+    "label": "Sample volume",
+    "value": "15 – 200μL"
+   },
+   {
+    "label": "Reagent packs",
+    "value": "2 x 50 tests (100 tests total) or 2 x 100 tests (200 tests total)"
+   },
+   {
+    "label": "Reagent cooling",
+    "value": "Continuous reagent cooling system (2-8°C)"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 740 x 860 x 560 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "132kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=_tPWnOSsKDU",
+  "videoUrl": "",
+  "relatedProducts": [
+   "fe221eca-fccd-44f0-b02f-2789a3f651ea",
+   "4fcab11c-24f3-4dc2-8f8c-17dd7daa7dc6",
+   "c49fd12f-14d8-498e-b90f-9cf7e1b4704a"
+  ],
+  "sortOrder": 13,
+  "highlights": [
+   {
+    "value": "Up to 180",
+    "unit": "tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "15–200",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "50",
+    "unit": "",
+    "label": "Sample positions"
+   },
+   {
+    "value": "15",
+    "unit": "",
+    "label": "Reagent positions"
+   }
+  ]
+ },
+ {
+  "_id": "6b6b4580-8cd2-4858-8321-01d7db8f7e5d",
+  "title": "AP-100",
+  "slug": "ap-100",
+  "discipline": "Microbiology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en",
+  "cardDescription": "Compact automated dosing system for Mindray ID/AST testing, reducing manual intervention while supporting accurate plate dosing and safer operation inside biosafety cabinets.",
+  "intro": "Compact, Automated Dosing System, designed for accurate and safe dosing of Mindray ID/AST.",
+  "overview": "<p>Multi-location technology helps to reduce manual intervention and improve both accuracy and speed. The compact design allows for plate dosing in the biosafety cabinet, which ensures higher safety during operation.</p>",
+  "mainImage": "wix:image://v1/2ea7da_1f46f007586847f5b0b59904b5939420~mv2.webp/BC-5150-2-1-14.webp#originWidth=840&originHeight=785",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_1f46f007586847f5b0b59904b5939420~mv2.webp/BC-5150-2-1-14.webp#originWidth=840&originHeight=785",
+    "title": "AP-100",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_592c1439a2524ae9a0645930aeb538a9~mv2.webp/08_Living_D_N-1-13.webp#originWidth=1037&originHeight=876",
+    "title": "AP-100",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Display",
+    "value": "LED digital screen for displaying test card categories"
+   },
+   {
+    "label": "Sampling Range",
+    "value": "TRD YEAST-96, TRD STAPH-96, TDR STR-96, TDR NF-96, TDR ONE-96, TDR NH-96"
+   },
+   {
+    "label": "Throughput",
+    "value": "30 test cards/hour"
+   },
+   {
+    "label": "Reproducibility",
+    "value": "CV ≤ 5%"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "",
+  "relatedProducts": [
+   "3bfc7eae-7ec3-4688-8927-8df2d9fc2d71",
+   "229b3a4c-d60a-44ae-8f70-a4c0eefec5b9"
+  ],
+  "sortOrder": 14,
+  "highlights": []
+ },
+ {
+  "_id": "749b023e-8e0e-4bed-a6cc-250699230b0a",
+  "title": "HELMED",
+  "slug": "helmed",
+  "discipline": "Immunology",
+  "installation": "Stand Alone",
+  "manufacturer": "AESKU",
+  "manufacturerLogo": "wix:image://v1/2ea7da_8eb7c2a5acb946feaf70a8681516d757~mv2.png/aesku-logo.png",
+  "manufacturerUrl": "https://www.aesku.com/index.php/automation/helmed-automated-lab-processor",
+  "cardDescription": "Integrated laboratory processor combining IFA, ELISA and BLOT techniques on one platform, providing flexible assay processing with intuitive operation and patented innovations.",
+  "intro": "HELMED is an all-in-one processor featuring a range of unique, patented innovations designed for maximum usability and flexibility, bringing together the strengths of IFA, ELISA, and BLOT techniques on a single integrated platform.",
+  "overview": "<p>HELMED brings together the three major laboratory techniques- IFA, ELISA, and BLOT- within a compact 1m<sup>3</sup> footprint. Its three-needle and three independent processing rings reduce overall assay time and enhance result reproducibility. A built-in barcode reader enables automatic detection and scanning of sample tube IDs, eliminating transcription errors and improving workflow reliability. Before each run, HELMED’s green protective cover locks automatically, creating a controlled and reproducible internal environment that shields assay from external interference. Despite its small size, the system’s IFA module can process up to 190 samples in a single run and supports both screening and titration from a single worklist. IFA screening can be confirmed directly on the same instrument through the BLOT and ELISA modules. None of the techniques require sample pre-dilution, further simplifying operation and reducing hands-on time.</p>",
+  "mainImage": "wix:image://v1/2ea7da_948af74d505d49a4a8ec490d83139f53~mv2.webp/helmed-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_948af74d505d49a4a8ec490d83139f53~mv2.webp/helmed-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "HELMED",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_f38dbf72f85b49908181493022e745dd~mv2.webp/helmed2.webp#originWidth=875&originHeight=700",
+    "title": "HELMED",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Sample capacity",
+    "value": "IFA: 190 samples, ELISA: 96 samples, BLOT: 40 samples"
+   },
+   {
+    "label": "Sample identification",
+    "value": "Built-in multi-format extractable racks"
+   },
+   {
+    "label": "Level detection",
+    "value": "Continuous"
+   },
+   {
+    "label": "Minimum sample volume pick-up",
+    "value": "1μl"
+   },
+   {
+    "label": "Minimum sample volume required",
+    "value": "50μl"
+   },
+   {
+    "label": "Modularity",
+    "value": "Up to 3 HELMED systems controlled by a single PC"
+   },
+   {
+    "label": "Dimensions (D x W x H)",
+    "value": "750 x 650 x 570 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "28kg"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://www.aesku.com/images/mp4/demo_helmed_three_needle_performance.mp4",
+  "relatedProducts": [
+   "478d3a8c-d611-469a-b36f-c3cc27c0d694",
+   "b0b60662-384a-48dc-8075-a84d6100b6c4",
+   "8cd59da2-adde-4036-8d21-66bba0501a16"
+  ],
+  "sortOrder": 15,
+  "highlights": [
+   {
+    "value": "1",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "190",
+    "unit": "samples",
+    "label": "Sample capacity"
+   },
+   {
+    "value": "28",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "89909651-7f6e-41b5-bed5-c74622359a4f",
+  "title": "CAL-8000",
+  "slug": "cal-8000",
+  "discipline": "Hematology",
+  "installation": "Integrated",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/cellular-analysis-line/cal-8000",
+  "cardDescription": "Integrated hematology solution combining blood analysis, automated slide preparation and staining, with SF Cube technology for a streamlined, connected laboratory workflow.",
+  "intro": "Integrated solution that combines hematology analysis with automated slide preparation and staining in a single, streamlined workflow. Proprietary SF Cube® technology featured on all analyzers included in the setup. Compatible with LabXpert® software.",
+  "overview": "<p>All-in-one solution for comprehensive cellular analysis, integrating advanced sample processing with hematology analysis featuring the full capabilities of the BC-6800 Plus analyzer. The system also includes a fully automated slide maker and stainer for seamless workflow integration. Its modular design offers exceptional flexibility, allowing configurations tailored to diverse laboratory requirements, with the number of analyzer units customized to meet specific needs.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_df6f9a5477e34a3e915fceeabc775a63~mv2.webp/BC-5150-2-1-5.webp#originWidth=1149&originHeight=1073",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_df6f9a5477e34a3e915fceeabc775a63~mv2.webp/BC-5150-2-1-5.webp#originWidth=1149&originHeight=1073",
+    "title": "CAL-8000",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_0a2f47803c144a4aa1e16b4b073e920b~mv2.webp/08_Living_D_N-1-4.webp#originWidth=1037&originHeight=876",
+    "title": "CAL-8000",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Hematology analysis",
+    "value": "up to 500 tests/hour"
+   },
+   {
+    "label": "Staining capacity",
+    "value": "up to 240 slides/hour"
+   },
+   {
+    "label": "Load area capacity",
+    "value": "up to 200 sample tubes"
+   },
+   {
+    "label": "STAT support",
+    "value": "STAT position"
+   },
+   {
+    "label": "Tube racks",
+    "value": "Special tube racks that differentiate specific testing purposes for the tubes in them, such as ‘QC’, ‘Slide making & staining only’, and ‘RET’."
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=sddi07SQFN4",
+  "videoUrl": "",
+  "relatedProducts": [
+   "b3498037-04f6-46c7-9b37-74f991af5922",
+   "53af8804-36dc-4ff9-a938-f36716e22914",
+   "b3496da3-9cd6-4bd6-92ea-545c17c57ce2"
+  ],
+  "sortOrder": 16,
+  "highlights": []
+ },
+ {
+  "_id": "8cd59da2-adde-4036-8d21-66bba0501a16",
+  "title": "Chorus TRIO",
+  "slug": "chorus-trio",
+  "discipline": "Immunology",
+  "installation": "Stand Alone",
+  "manufacturer": "DIESSE",
+  "manufacturerLogo": "wix:image://v1/2ea7da_13ab85146c314c33a18f2f02115952cf~mv2.png/diesse-logo.png",
+  "manufacturerUrl": "https://www.diesse.it/en/products/chorustrio/#prodotto_dettaglio_accessori",
+  "cardDescription": "Flexible ELISA immunoassay analyzer combining efficient testing with minimal manual intervention, offering an extensive assay menu and intuitive operation across clinical applications.",
+  "intro": "High-performance, efficient, and flexible ELISA immunoassay analyzer that requires minimal manual intervention, ensuring safe and intuitive operation. Extensive test menu spans a wide range of clinical areas.",
+  "overview": "<p>Supporting up to 30 tests per analytical run in monotest format, the analyzer employs the ELISA detection principle to ensure high analytical sensitivity and specificity. Its broad assay portfolio encompasses autoimmunity, infectious diseases, urinary and stool antigens, inflammatory markers, bone metabolism, complement fixation, endocrinology, tumor markers, anemia, and allergy.</p>",
+  "mainImage": "wix:image://v1/2ea7da_5288f9bd44a4465cb41fd6166e071853~mv2.webp/chorus_trio-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_5288f9bd44a4465cb41fd6166e071853~mv2.webp/chorus_trio-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "Chorus TRIO",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_eef66199fba248ca9467c319041b3a80~mv2.webp/chorus-trio-2.webp#originWidth=1600&originHeight=1600",
+    "title": "Chorus TRIO",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Test Capacity",
+    "value": "up to 30 different tests per run"
+   },
+   {
+    "label": "Methods",
+    "value": "ELISA"
+   },
+   {
+    "label": "Barcode Reader",
+    "value": "Automatic internal"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 660 x 520 x 450 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "45kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=vyXUZ8NybsY",
+  "videoUrl": "",
+  "relatedProducts": [
+   "70070780-5216-4eb9-a232-8f678a6d08fa",
+   "749b023e-8e0e-4bed-a6cc-250699230b0a",
+   "478d3a8c-d611-469a-b36f-c3cc27c0d694"
+  ],
+  "sortOrder": 17,
+  "highlights": [
+   {
+    "value": "Up to 30",
+    "unit": "different tests",
+    "label": "Test capacity"
+   },
+   {
+    "value": "45",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "970f710c-e017-42b1-94a8-a6a75a98b6e9",
+  "title": "CX-6000 Series",
+  "slug": "cx-6000-series",
+  "discipline": "Hemostasis",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/coagulation/fully-auto-coagulation/cx-6000",
+  "cardDescription": "Automated coagulation analyzers combining high throughput, stable integrated reagent cassettes and intelligent retesting, supporting consistent analytical performance and efficient laboratory operation.",
+  "intro": "Automated, efficient, and innovative coagulation analyzers equipped with advanced technology to ensure consistent, high-quality performance. These mid-range systems set new standards by delivering high throughput, an ultra-stable integrated reagent cassette, intelligent retesting, and long-lasting aspiration needles as part of the standard configuration.",
+  "overview": "<p>These next‑generation systems combine a compact footprint with advanced automation, including automatic sample loading, continuous sample addition, and intelligent re‑examination to streamline daily workflows. They provide more than two weeks of on‑board reagent stability, use integrated reagent kits with volatility‑proof cross‑seals, and maintain independent refrigeration of the reagent tray at 2–8 °C even after shutdown. The platforms operate with convenient tear‑and‑use liquid reagents available in 100‑ or 200‑test kit formats. Further enhancements include a Sample Quality Validation (SQV) system with HIL nine‑square assessment and an External Quality Control (EQC) system that automatically uploads daily QC data, performs statistical evaluation based on EQC rules, and delivers real‑time performance feedback.</p>",
+  "mainImage": "wix:image://v1/2ea7da_a67399f724da4ec8a2725b4f6ba510d2~mv2.webp/cx-6000-fig1-en_copy-removebg-preview-2.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_a67399f724da4ec8a2725b4f6ba510d2~mv2.webp/cx-6000-fig1-en_copy-removebg-preview-2.webp#originWidth=938&originHeight=875",
+    "title": "CX-6000 Series",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_4c2ae922ba244fec8eb15ad11d12e49a~mv2.webp/cx-6000-side-img-scaled.webp#originWidth=2560&originHeight=1000",
+    "title": "CX-6000 Series",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_8d09cce304294f489821d4b1f3af1009~mv2.webp/cx6000.webp#originWidth=938&originHeight=875",
+    "title": "CX-6000 Series",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_78244c8dff394cc593cbfc6a24f7b228~mv2.webp/cx6010.webp#originWidth=938&originHeight=875",
+    "title": "CX-6000 Series",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Models",
+    "value": "CX-6000, CX-6010"
+   },
+   {
+    "label": "Configuration",
+    "value": "CX-6000: Standing\nCX-6010: Benchtop"
+   },
+   {
+    "label": "Throughput (tests/hour)",
+    "value": "CX-6000: 400\nCX-6010: 400"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "CX-6000: 15\nCX-6010: 15"
+   },
+   {
+    "label": "STAT position",
+    "value": "CX-6000: 5\nCX-6010: 5"
+   },
+   {
+    "label": "Number of probes",
+    "value": "CX-6000: 2\nCX-6010: 2"
+   },
+   {
+    "label": "Cuvette loading capacity (pcs)",
+    "value": "CX-6000: 500\nCX-6010: 500"
+   },
+   {
+    "label": "Barcode rotary scanning",
+    "value": "CX-6000: 360°\nCX-6010: 360°"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=kn2mWptznGE",
+  "videoUrl": "",
+  "relatedProducts": [
+   "4d7faf32-dabe-4b28-a68f-44acbaaf39bc"
+  ],
+  "sortOrder": 18,
+  "highlights": [
+   {
+    "value": "2",
+    "unit": "models",
+    "label": "In the series"
+   },
+   {
+    "value": "400",
+    "unit": "tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "15",
+    "unit": "",
+    "label": "Reagent positions"
+   }
+  ]
+ },
+ {
+  "_id": "a1d2d227-2a25-4eb4-ba03-aa97fea1f2b4",
+  "title": "GeneXpert System",
+  "slug": "genexpert-system",
+  "discipline": "PCR",
+  "installation": "",
+  "manufacturer": "Cepheid",
+  "manufacturerLogo": "",
+  "manufacturerUrl": "https://www.cepheid.com/en-CY/systems/genexpert-family-of-systems/genexpert-system.html",
+  "cardDescription": "Fully automated PCR testing system with flexible module configurations and single-use Xpert cartridges, delivering consistent performance across a comprehensive molecular testing menu.",
+  "intro": "The GeneXpert System delivers fully automated PCR testing across flexible 2‑, 4‑, and 16‑module configurations. Each platform is built around the same proven GeneXpert analytical module and uses the patented, single‑use Xpert® cartridge technology to ensure consistent, reliable performance across the entire test menu.",
+  "overview": "<p>GeneXpert systems are advanced molecular analyzers designed to deliver rapid, reliable results—often in about an hour, including minimum sample preparation. The patented Xpert® cartridge technology supports an extensive test menu and accommodates a wide range of sample types, while the compact, consolidated system design saves valuable laboratory space and reduces the need for multiple platforms. These next‑generation systems are also stackable, offering flexible scalability. Each GeneXpert platform fully integrates and automates sample extraction, amplification, and detection within a single cartridge. Modular configurations allow a two‑site system to operate with 1 or 2 modules, a four‑site system with 1 to 4 modules, and a sixteen‑site system with 4, 8, 12, or 16 modules, ensuring adaptable performance for laboratories of any size.</p>",
+  "mainImage": "wix:image://v1/2ea7da_b4857f690edf40c1b814f658163996e0~mv2.webp/genexpert_system.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_b4857f690edf40c1b814f658163996e0~mv2.webp/genexpert_system.webp#originWidth=938&originHeight=875",
+    "title": "GeneXpert System",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_eccf3bad529c4fa0bb263776aa9ae52a~mv2.webp/cartridge.webp#originWidth=938&originHeight=875",
+    "title": "GeneXpert System",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Cartridges",
+    "value": "Single-use disposable"
+   },
+   {
+    "label": "Reaction sites",
+    "value": "Use up to 16 independently controlled reaction sites"
+   },
+   {
+    "label": "Temperature control",
+    "value": "Solid state heater and forced-air cooling at each site"
+   },
+   {
+    "label": "Dimensions (DxWxH)",
+    "value": "GX-II: 297.2 x 161.3 x 304.8 mm | GX-IV: 297.2 x 279.4 x 304.8 mm | GX-XVI: 336.6 x 577.9 x 655.3 mm"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=UuHansCZ0d8",
+  "videoUrl": "",
+  "relatedProducts": [
+   "1c496125-1d9c-4f05-b8a9-7d976b9ee925"
+  ],
+  "sortOrder": 19,
+  "highlights": []
+ },
+ {
+  "_id": "b0b60662-384a-48dc-8075-a84d6100b6c4",
+  "title": "HELIOS",
+  "slug": "helios",
+  "discipline": "Immunology",
+  "installation": "Stand Alone",
+  "manufacturer": "AESKU",
+  "manufacturerLogo": "wix:image://v1/2ea7da_8eb7c2a5acb946feaf70a8681516d757~mv2.png/aesku-logo.png",
+  "manufacturerUrl": "https://www.aesku.com/index.php/automation/helios-fully-automated-ifa-processor",
+  "cardDescription": "Automated IFA system combining process control, traceability and standardization, helping laboratories simplify operation and improve efficiency throughout their immunofluorescence testing workflows.",
+  "intro": "Automated IFA system whose revolutionary design offers unparalleled process control, traceability, standardization, ease of use, and maximum efficiency.",
+  "overview": "<p>HELIOS automated IFA system combines an all-in-one IFA processor and reader with the distinction of being the only platform on the market that ensures IFA processing meets ISO, FDA, and WHO standards. It supports a broad menu of autoimmune and infectious-disease serology tests, requires no pre-dilution, and initiates reading automatically. Before each run, HELIOS automatically locks its protective cover, maintaining a controlled, reproducible environment that safeguards the assay from external interference. A comprehensive onboard pattern library, including the ICAP library, enhances interpretation accuracy, while well-by-well liquid management maintains consistent incubation times and prevents cross-contamination.</p>",
+  "mainImage": "wix:image://v1/2ea7da_dddef629452445ea8a3c4afa4bd64a2a~mv2.webp/helios-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_dddef629452445ea8a3c4afa4bd64a2a~mv2.webp/helios-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "HELIOS",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_cebdd6cb991d450b97e539a212381a49~mv2.webp/helios2.webp#originWidth=699&originHeight=514",
+    "title": "HELIOS",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Sample capacity",
+    "value": "Up to 190 samples"
+   },
+   {
+    "label": "Slide capacity",
+    "value": "Up to 20 slides"
+   },
+   {
+    "label": "IFA test capacity",
+    "value": "Up to 4 different tests with 4 different conjugates per run"
+   },
+   {
+    "label": "Sample identification",
+    "value": "Built-in multi-type barcode reader for sample detection and identification"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(D x W x H) 750 x 650 x 570 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "33kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=3aiXq0jeLN0",
+  "videoUrl": "",
+  "relatedProducts": [
+   "478d3a8c-d611-469a-b36f-c3cc27c0d694",
+   "749b023e-8e0e-4bed-a6cc-250699230b0a",
+   "70070780-5216-4eb9-a232-8f678a6d08fa"
+  ],
+  "sortOrder": 20,
+  "highlights": [
+   {
+    "value": "Up to 190",
+    "unit": "samples",
+    "label": "Sample capacity"
+   },
+   {
+    "value": "33",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "b3496da3-9cd6-4bd6-92ea-545c17c57ce2",
+  "title": "BC-700 Series",
+  "slug": "bc-700-series",
+  "discipline": "Hematology",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/5-part-differential-analyzers/bc-700-series",
+  "cardDescription": "Automated hematology analyzers combining CBC and ESR testing with SF Cube technology, supporting reliable cell differentiation and streamlined laboratory workflows.",
+  "intro": "Accurate, Automatic analyzer with integrated CBC + ESR detection. Proprietary SF Cube® technology for more refined and reliable cell differentiation. Compatible with LabXpert® software.",
+  "overview": "<p>Performs, without any additional cost, NRBC in every test to ensure the reliability and accuracy of WBC result and help diagnosis for anemia and optical PLT-H in every CD mode to help remove the interference of fragmented RBC/microcyte RBC/large PLT during PLT counting. Also performs CBC + ESR combined examination, using only one tube of blood sample, to provide an efficient and convenient tool for inflammation diagnosis.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_bf90154e6f0b4da9a1808b3e08a5ad41~mv2.webp/BC-5150-2-1-1.webp#originWidth=1037&originHeight=968",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_bf90154e6f0b4da9a1808b3e08a5ad41~mv2.webp/BC-5150-2-1-1.webp#originWidth=1037&originHeight=968",
+    "title": "BC-700 Series",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_97835b85d56b4ac3abf7476653d1c48a~mv2.webp/08_Living_D_N-1-3.webp#originWidth=1037&originHeight=876",
+    "title": "BC-700 Series",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Models",
+    "value": "BC-700, BC-720, BC-760, BC-780"
+   },
+   {
+    "label": "Reportable Parameters (Whole Blood / Body Fluids)",
+    "value": "BC-700: 34 / 7\nBC-720: 41 / 7\nBC-760: 34 / 7\nBC-780: 41 / 7"
+   },
+   {
+    "label": "Research Parameters (Whole Blood / Body Fluids)",
+    "value": "BC-700: 54 / 11\nBC-720: 68 / 11\nBC-760: 54 / 11\nBC-780: 68 / 11"
+   },
+   {
+    "label": "Histograms",
+    "value": "BC-700: 4 (PLT, RBC, PLT-H, WBC)\nBC-720: 4 (PLT, RBC, PLT-H, WBC)\nBC-760: 4 (PLT, RBC, PLT-H, WBC)\nBC-780: 4 (PLT, RBC, PLT-H, WBC)"
+   },
+   {
+    "label": "Scattergrams",
+    "value": "BC-700: 4 (DIFF*3, PLT-H)\nBC-720: 7 (DIFF*3, RET*2,PLT-O, PLT-H)\nBC-760: 4 (DIFF*3, PLT-H)\nBC-780: 7 (DIFF*3, RET*2,PLT-O, PLT-H)"
+   },
+   {
+    "label": "Sample Volume Whole Blood CBC (μL)",
+    "value": "BC-700: 23\nBC-720: 23\nBC-760: 25\nBC-780: 25"
+   },
+   {
+    "label": "Sample Volume Whole Blood CBC + ESR (μL)",
+    "value": "BC-700: 160\nBC-720: 160\nBC-760: 160\nBC-780: 160"
+   },
+   {
+    "label": "Sample Volume Prediluted (μL)",
+    "value": "BC-700: 20\nBC-720: 20\nBC-760: 20\nBC-780: 20"
+   },
+   {
+    "label": "Throughput CD (samples/hour)",
+    "value": "BC-700: 80\nBC-720: 80\nBC-760: 80\nBC-780: 80"
+   },
+   {
+    "label": "Throughput CD + RET (samples/hour)",
+    "value": "BC-700: 45\nBC-720: 45†\nBC-760: 45\nBC-780: 45"
+   },
+   {
+    "label": "Throughput CD + ESR (samples/hour)",
+    "value": "BC-700: 40\nBC-720: 40\nBC-760: 40\nBC-780: 40"
+   },
+   {
+    "label": "Autoloader",
+    "value": "BC-700: No\nBC-720: No\nBC-760: Yes\nBC-780: Yes"
+   },
+   {
+    "label": "Dimensions DxWxH (mm)",
+    "value": "BC-700: 500 x 325 x 450\nBC-720: 500 x 325 x 450\nBC-760: 840 x 655 x 600\nBC-780: 840 x 655 x 600"
+   },
+   {
+    "label": "Weight (kg)",
+    "value": "BC-700: ≤35\nBC-720: ≤35\nBC-760: ≤70.6\nBC-780: ≤70.6"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://www.mindray.com/content/dam/xpace/en/resources/videos/prodcut-information/mindray-bc-700-series.mp4",
+  "relatedProducts": [
+   "22129b3a-0b8a-4519-988a-a9e9d75c5542",
+   "241705fc-de0c-4e34-8bcf-316ae35c2647",
+   "cba43208-2fba-4810-b1d1-771e8d6d046f"
+  ],
+  "sortOrder": 21,
+  "highlights": [
+   {
+    "value": "4",
+    "unit": "models",
+    "label": "In the series"
+   },
+   {
+    "value": "80",
+    "unit": "samples/hour",
+    "label": "Throughput CD"
+   }
+  ]
+ },
+ {
+  "_id": "b3498037-04f6-46c7-9b37-74f991af5922",
+  "title": "CAL-6000",
+  "slug": "cal-6000",
+  "discipline": "Hematology",
+  "installation": "Integrated",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/cellular-analysis-line/cal-6000",
+  "cardDescription": "Integrated benchtop hematology solution combining blood analysis and automated slide staining, with SF Cube technology and LabXpert compatibility for streamlined laboratory workflows.",
+  "intro": "Integrated benchtop solution that combines hematology analysis with automated slide staining within a unified, seamless workflow. Proprietary SF Cube® technology featured on all analyzers included in the setup. Compatible with LabXpert® software.",
+  "overview": "<p>Comprehensive cellular analysis solution that integrates sample processing with hematology analysis featuring all the capabilities of the BC‑6000/BC‑6200 analyzer. The setup also incorporates a fully automated slide stainer, enabling a smooth, efficient workflow from hematology analysis to slide preparation. The system can be configured with one or two hematology analyzers, allowing laboratories to scale throughput according to their workload.</p><p><strong>LabXpert® Software: </strong>streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_9832d63a1b764faba29c63f113f82add~mv2.webp/cal-6000.thumb_.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_9832d63a1b764faba29c63f113f82add~mv2.webp/cal-6000.thumb_.webp#originWidth=938&originHeight=875",
+    "title": "CAL-6000",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_0a2f47803c144a4aa1e16b4b073e920b~mv2.webp/08_Living_D_N-1-4.webp#originWidth=1037&originHeight=876",
+    "title": "CAL-6000",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Hematology analysis",
+    "value": "up to 220 tests/hour"
+   },
+   {
+    "label": "Staining capacity",
+    "value": "up to 120 slides/hour"
+   },
+   {
+    "label": "STAT support",
+    "value": "STAT position"
+   },
+   {
+    "label": "Slide capacity",
+    "value": "180 slides"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=89bfSxnimiE",
+  "videoUrl": "",
+  "relatedProducts": [
+   "89909651-7f6e-41b5-bed5-c74622359a4f",
+   "53af8804-36dc-4ff9-a938-f36716e22914",
+   "b3496da3-9cd6-4bd6-92ea-545c17c57ce2"
+  ],
+  "sortOrder": 22,
+  "highlights": [
+   {
+    "value": "Up to 220",
+    "unit": "tests/hour",
+    "label": "Hematology analysis"
+   },
+   {
+    "value": "180",
+    "unit": "slides",
+    "label": "Slide capacity"
+   }
+  ]
+ },
+ {
+  "_id": "c49fd12f-14d8-498e-b90f-9cf7e1b4704a",
+  "title": "CL-8000i",
+  "slug": "cl-8000i",
+  "discipline": "Immunology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemiluminescence-immunoassay/large-test-volume/cl-8000i",
+  "cardDescription": "High-throughput chemiluminescence immunoassay analyzer with intelligent automation and flexible biochemistry integration, helping laboratories increase productivity without the need for daily maintenance.",
+  "intro": "Massive throughput, intelligent, fully automated chemiluminescence immunoassay analyzer that maximizes efficiency and productivity. Offers various setup options, including the option to be integrated with a biochemistry analyzer. Requires no daily maintenance.",
+  "overview": "<p>Achieve exceptional efficiency with an impressive throughput of up to 500 tests/hour. The system incorporates built-in intelligence to help predict reagents and consumables, helping optimize workflows and minimize interruptions – all with the user experience in mind. Proprietary FS-Sampling® (Full Scene Sampling) technology harnesses advanced algorithms and comprehensive databases to detect anomalies such as reagent bubbles and clots. This ensures precise sample collection without needle extraction, maintaining smooth and uninterrupted operation. Additionally, the probe is inserted in a special chamber that delivers a 360° waterfall vacuum wash</p><p>combined with an enhanced Alkaline wash, effectively eliminating carry-over. For maximum convenience, the system supports continuous loading for true walk-away operation, while a dedicated priority channel ensures urgent samples are processed without delay. Patented lock-screen design allows real-time monitoring of analyzer operation.</p>",
+  "mainImage": "wix:image://v1/2ea7da_cd1c7d3d402448febde3e37e573b656c~mv2.webp/BC-5150-2-1-9.webp#originWidth=840&originHeight=785",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_cd1c7d3d402448febde3e37e573b656c~mv2.webp/BC-5150-2-1-9.webp#originWidth=840&originHeight=785",
+    "title": "CL-8000i",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_a9e37991498f491d95ef95daea298249~mv2.webp/08_Living_D_N-1-8.webp#originWidth=1037&originHeight=876",
+    "title": "CL-8000i",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "up to 500 tests/hour"
+   },
+   {
+    "label": "Sample positions",
+    "value": "600"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "36"
+   },
+   {
+    "label": "Sample volume",
+    "value": "10-200μL"
+   },
+   {
+    "label": "Reagent packs",
+    "value": "2 x 50 tests (100 tests total) or 2 x 100 tests (200 tests total)"
+   },
+   {
+    "label": "Reagent cooling",
+    "value": "Continuous reagent cooling system (2-8°C)"
+   },
+   {
+    "label": "Design awards",
+    "value": "Reddot winner 2021 & IF Design Award 2021"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 1150 x 1455 x 1180 mm (w/o SDM module)"
+   },
+   {
+    "label": "Weight",
+    "value": "789kg"
+   },
+   {
+    "label": "Setups",
+    "value": "1 x CL-8000i, 2 x CL-8000i, 1 x CL-8000i + 1 x BS-2800M"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://mindray.scene7.com/is/content/mindray/cl-8000i-product-video-1.0-en_x264-0x720-2500k",
+  "relatedProducts": [
+   "fe221eca-fccd-44f0-b02f-2789a3f651ea",
+   "4fcab11c-24f3-4dc2-8f8c-17dd7daa7dc6",
+   "5d10d2ce-1850-4cac-8463-50045e996b23"
+  ],
+  "sortOrder": 23,
+  "highlights": [
+   {
+    "value": "Up to 500",
+    "unit": "tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "10-200",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "600",
+    "unit": "",
+    "label": "Sample positions"
+   },
+   {
+    "value": "36",
+    "unit": "",
+    "label": "Reagent positions"
+   }
+  ]
+ },
+ {
+  "_id": "cba43208-2fba-4810-b1d1-771e8d6d046f",
+  "title": "BC-5150",
+  "slug": "bc-5150",
+  "discipline": "Hematology",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/5-part-differential-analyzers/bc-5150",
+  "cardDescription": "Compact hematology analyzer delivering accurate CBC and five-part differential results, with intuitive software and efficient operation for everyday laboratory testing.",
+  "intro": "Innovative, compact, cost-efficient analyzer along with user-friendly software for CBC + 5 part results. An accurate and efficient solution for labs.",
+  "overview": "<p>Requires only 3 reagents, 2 of which are stored inside the analyzer, thus making it more compact and cost-efficient. Also, the BC-5150 supports bi-directional LIS with test results and patient information. Furthermore, it inherits its convenient and proven, powerful software design with an intuitive interface from the BC-6800 platform.</p>",
+  "mainImage": "wix:image://v1/2ea7da_15b6395aebe440bd98f7acdcdc11965a~mv2.webp/BC-5150-2-1.webp#originWidth=519&originHeight=600",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_15b6395aebe440bd98f7acdcdc11965a~mv2.webp/BC-5150-2-1.webp#originWidth=519&originHeight=600",
+    "title": "BC-5150",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Display",
+    "value": "10.4” TFT Touch screen w/ wide viewing angle"
+   },
+   {
+    "label": "Parameters (whole blood)",
+    "value": "25 reportable parameters + 12 research parameters"
+   },
+   {
+    "label": "Histograms",
+    "value": "3 (WBC, RBC, PLT)"
+   },
+   {
+    "label": "Scattergrams",
+    "value": "3 (DIFF*3)"
+   },
+   {
+    "label": "Sample Volume",
+    "value": "Whole Blood 15μL\nCapillary Whole Blood 15μL\nPrediluted 20μL"
+   },
+   {
+    "label": "Throughput",
+    "value": "60 samples/hour."
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 400 x 320 x 410 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "24kg"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "",
+  "relatedProducts": [
+   "241705fc-de0c-4e34-8bcf-316ae35c2647",
+   "f25ac4ac-a712-48eb-a7ba-2d627cb97739",
+   "b3496da3-9cd6-4bd6-92ea-545c17c57ce2"
+  ],
+  "sortOrder": 24,
+  "highlights": [
+   {
+    "value": "60",
+    "unit": "samples/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "15",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "25",
+    "unit": "reportable parameters",
+    "label": "Parameters"
+   },
+   {
+    "value": "24",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "d1424d80-715e-4a11-b35e-f4189a6e2386",
+  "title": "BS-240/BS-240Pro",
+  "slug": "bs-240-bs-240pro",
+  "discipline": "Biochemistry",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemistry/small-test-volume/bs-240pro",
+  "cardDescription": "Compact benchtop chemistry analyzer combining versatile testing capabilities with efficient operation, offering laboratories an adaptable solution for routine clinical chemistry analysis.",
+  "intro": "Compact, efficient, versatile benchtop chemistry analyzer, featuring advanced features and capabilities that set it apart from comparable products.",
+  "overview": "<p>The analyzer incorporates cutting-edge technology for superior performance. Its smart-sampling technology automates hemolysate preparation for HbA1c testing, while pretreatment-free operation maximizes productivity. A built-in step-by-step maintenance guide ensures effortless use, and the advanced auto-washing system minimizes carryover and reduces water consumption. Despite its compact design, the analyzer delivers impressive throughput. Additionally, the BS-240Pro is equipped with an intelligent probe offering optional clog detection for enhanced reliability.</p>",
+  "mainImage": "wix:image://v1/2ea7da_b87aad2a5f6e4bc3847149f84340df49~mv2.webp/BC-5150-2-1-13.webp#originWidth=1037&originHeight=968",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_b87aad2a5f6e4bc3847149f84340df49~mv2.webp/BC-5150-2-1-13.webp#originWidth=1037&originHeight=968",
+    "title": "BS-240/BS-240Pro",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_eb06db197bfa4190beac95e457127af9~mv2.webp/08_Living_D_N-1-12.webp#originWidth=1037&originHeight=876",
+    "title": "BS-240/BS-240Pro",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_019165506bd2459f8c2ca380f0b1c0ef~mv2.webp/BC-700_720-2-2.webp#originWidth=756&originHeight=507",
+    "title": "BS-240/BS-240Pro",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_d444f8478ea04aa78db0ff83291bae57~mv2.webp/BC-700_720-3-1.webp#originWidth=756&originHeight=507",
+    "title": "BS-240/BS-240Pro",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Models",
+    "value": "BS-240, BS-240Pro"
+   },
+   {
+    "label": "Throughput",
+    "value": "BS-240: Up to 200 tests/hour\nBS-240Pro: Up to 360 tests/hour"
+   },
+   {
+    "label": "Sample positions",
+    "value": "BS-240: Up to 80\nBS-240Pro: Up to 100"
+   },
+   {
+    "label": "Reagent Positions",
+    "value": "BS-240: Up to 80\nBS-240Pro: Up to 100"
+   },
+   {
+    "label": "Refrigerated compartment 24h",
+    "value": "BS-240: 2-12°C\nBS-240Pro: Not specified"
+   },
+   {
+    "label": "Sample volume (µL)",
+    "value": "BS-240: 2-45\nBS-240Pro: 2-35"
+   },
+   {
+    "label": "Wavelengths",
+    "value": "BS-240: 8\nBS-240Pro: 12"
+   },
+   {
+    "label": "Water consumption (L/H)",
+    "value": "BS-240: ≤4\nBS-240Pro: ≤6.5"
+   },
+   {
+    "label": "Dimensions DxWxH (mm)",
+    "value": "BS-240: 580 x 690 x 595\nBS-240Pro: 660 x 860 x 550"
+   },
+   {
+    "label": "Weight (kg)",
+    "value": "BS-240: 79\nBS-240Pro: 115 ± 15"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=ksCjG_4MXUE",
+  "videoUrl": "",
+  "relatedProducts": [
+   "216bfafa-0eb0-4953-a944-39150b3c8572",
+   "fece13bd-8dfe-40ac-9ef9-532ea00b4d05",
+   "e6035b99-fcf2-4426-a882-cd5d0fac7e15"
+  ],
+  "sortOrder": 25,
+  "highlights": []
+ },
+ {
+  "_id": "e6035b99-fcf2-4426-a882-cd5d0fac7e15",
+  "title": "BS-600M",
+  "slug": "bs-600m",
+  "discipline": "Biochemistry",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemistry/medium-test-volume/bs-600m",
+  "cardDescription": "Chemistry analyzer with integrated ISE measurement, continuous sample loading and rapid reruns, helping laboratories simplify operation and maintain responsive clinical testing workflows.",
+  "intro": "Powerful yet efficient chemistry analyzer equipped with an integrated ISE module for simplified operation. Its flexible sample management supports continuous sample loading and rapid initiation of sample reruns, creating a more responsive workflow.",
+  "overview": "<p>A compact system with a footprint of just 1.2m<sup>2</sup> provides flexible workflow management with continuous rack loading and STAT priority for urgent samples. For HbA1c testing, onboard whole‑blood hemolysis streamlines processing by eliminating manual pretreatment, reducing biohazard exposure, and minimizing human error. With a throughput of 120 HbA1c tests per hour, turnaround times are significantly reduced, and all results remain fully traceable to IFCC/NGSP standards. Accuracy is further strengthened by the PDR Optical Platform®, which delivers panoramic, real‑time monitoring and signal traceback to eliminate interference and noise throughout the reaction process. A user‑friendly design requiring no daily maintenance, combined with an intelligent interface and breathing LED indicators, enhances operational ease. High‑level Sigma metric performance ensures superior result quality at lower cost, boosting clinical confidence and satisfaction. Proprietary FS‑Sampling® (Full Scene Sampling) technology identifies sample containers using advanced databases and algorithms to ensure highly accurate aspiration.</p>",
+  "mainImage": "wix:image://v1/2ea7da_8ab7d46efb1145b0b19f3e93c78fe031~mv2.webp/bs600m-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_8ab7d46efb1145b0b19f3e93c78fe031~mv2.webp/bs600m-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "BS-600M",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_7869c6ae9033423da43a162e33db03a7~mv2.webp/BS-600M.webp#originWidth=894&originHeight=935",
+    "title": "BS-600M",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "600 photometric tests/hour and up to 800 tests/hour with ISE"
+   },
+   {
+    "label": "On-board tests",
+    "value": "up to 77 photometric tests + 3ISEs + 3 serum indices"
+   },
+   {
+    "label": "SDM",
+    "value": "120 samples by 12 racks, sample continuous loading, STAT in priority"
+   },
+   {
+    "label": "Sample volume",
+    "value": "1.5~ 45μl, step at 0.1Μl"
+   },
+   {
+    "label": "HbA1c",
+    "value": "Whole blood for HbA1c test"
+   },
+   {
+    "label": "Reagent tray",
+    "value": "80 positions"
+   },
+   {
+    "label": "Reagent volume",
+    "value": "10~200μl, step at 0.5Μl"
+   },
+   {
+    "label": "Reaction volume",
+    "value": "70~300μL"
+   },
+   {
+    "label": "Reaction cuvettes",
+    "value": "124 reusable cuvettes with 8-step auto wash"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) :1380 x 860 x 1200 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "350kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=NlgVt4gblkQ",
+  "videoUrl": "",
+  "relatedProducts": [
+   "d1424d80-715e-4a11-b35e-f4189a6e2386",
+   "fece13bd-8dfe-40ac-9ef9-532ea00b4d05",
+   "216bfafa-0eb0-4953-a944-39150b3c8572"
+  ],
+  "sortOrder": 26,
+  "highlights": [
+   {
+    "value": "600",
+    "unit": "photometric tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "1.5~45",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "80",
+    "unit": "positions",
+    "label": "Reagent tray"
+   },
+   {
+    "value": "350",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "e9fc3cf4-88a4-4bef-87e7-4e011a042826",
+  "title": "VES-MATIC CUBE 30 TOUCH",
+  "slug": "ves-matic-cube-30-touch",
+  "discipline": "ESR",
+  "installation": "",
+  "manufacturer": "DIESSE",
+  "manufacturerLogo": "wix:image://v1/2ea7da_13ab85146c314c33a18f2f02115952cf~mv2.png/diesse-logo.png",
+  "manufacturerUrl": "https://www.diesse.it/en/products/cube-30-touch/",
+  "cardDescription": "Automated ESR analyzer testing directly from EDTA samples, eliminating dedicated citrate tubes and supporting continuous sample loading for an efficient laboratory workflow.",
+  "intro": "Automated system for direct ESR determination using EDTA samples, eliminating the need for dedicated citrate tubes. Features continuous sample loading for streamlined workflow efficiency.",
+  "overview": "<p>The system can process up to 30 samples simultaneously, delivering 30 results in under 25 minutes. It supports both batch and continuous operating modes without any sample consumption. Testing is performed directly on blood collected in standard lavender-top EDTA tubes, the same tubes used for full blood count analysis. The system eliminates biological risk by performing ESR measurements directly in the closed EDTA tube used for the full blood count. No blood is exposed, no sample needs to be withdrawn, and no liquid waste is produced.</p>",
+  "mainImage": "wix:image://v1/2ea7da_0acc7a7ac3104c779f2b8a4bd8754b8a~mv2.webp/VES_MATIC_CUBE_30_TOUCH-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_0acc7a7ac3104c779f2b8a4bd8754b8a~mv2.webp/VES_MATIC_CUBE_30_TOUCH-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "VES-MATIC CUBE 30 TOUCH",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_5be6e4c9686048e9bd6c97ce23aa9358~mv2.webp/CUBE-30-TOUCH.webp#originWidth=1600&originHeight=1600",
+    "title": "VES-MATIC CUBE 30 TOUCH",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Sample capacity",
+    "value": "30 samples"
+   },
+   {
+    "label": "Barcode Reader",
+    "value": "Automatic internal"
+   },
+   {
+    "label": "Working mode",
+    "value": "Batch/continuous working mode"
+   },
+   {
+    "label": "Tube compatibility",
+    "value": "Analyze different and non-dedicated tubes"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 310 x 403 x 460 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "14.1kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=pOxeUxJvX3Q",
+  "videoUrl": "",
+  "relatedProducts": [
+   "ec9f5c92-4e69-450d-af64-0281d4ea278e",
+   "024c61b5-3cfb-4083-82d4-981d6c3ba01f"
+  ],
+  "sortOrder": 27,
+  "highlights": [
+   {
+    "value": "30",
+    "unit": "samples",
+    "label": "Sample capacity"
+   },
+   {
+    "value": "14.1",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "ec9f5c92-4e69-450d-af64-0281d4ea278e",
+  "title": "VES-MATIC 5",
+  "slug": "ves-matic-5",
+  "discipline": "ESR",
+  "installation": "",
+  "manufacturer": "DIESSE",
+  "manufacturerLogo": "wix:image://v1/2ea7da_13ab85146c314c33a18f2f02115952cf~mv2.png/diesse-logo.png",
+  "manufacturerUrl": "https://www.diesse.it/en/products/ves-matic-5/",
+  "cardDescription": "Automated ESR system using the modified Westergren method directly in EDTA tubes, with continuous random-access loading and minimal sample volume requirements.",
+  "intro": "Fully automated ESR system based on the modified Westergren method, designed to perform testing directly in EDTA tubes. It supports continuous, random-access loading and requires only minimal sample volume, ensuring streamlined and efficient operation.",
+  "overview": "<p>With a throughput of 190 tests per hour and capacity for 18 racks of 10 samples, the system is built for demanding laboratory environments. The 89-position analysis module maximizes workflow efficiency, while a dedicated method for 0.5 ml pediatric/low-volume samples allows direct measurement with no sample manipulation. It supports continuous, random-access loading of virtually any cell-counter rack, ensuring uninterrupted operation.</p><p>Upcoming Artificial Intelligence-based recognition of lipemic, hemolyzed, coagulated, and mislabeled samples.</p>",
+  "mainImage": "wix:image://v1/2ea7da_200859d6ba304ca6a49414515ffe33dd~mv2.webp/Ves_matic_5-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_200859d6ba304ca6a49414515ffe33dd~mv2.webp/Ves_matic_5-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "VES-MATIC 5",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_b2231a11826a457eaac07f501d7b1179~mv2.webp/DIESSE-VES-MATIC-5.webp#originWidth=1600&originHeight=1600",
+    "title": "VES-MATIC 5",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "up to 190 tests/hour (1st result after 28 mins)"
+   },
+   {
+    "label": "Walkaway operation",
+    "value": "Walkaway mode supported"
+   },
+   {
+    "label": "Sample loading",
+    "value": "Continuous loading"
+   },
+   {
+    "label": "Sample access",
+    "value": "Random-access"
+   },
+   {
+    "label": "Sample Capacity",
+    "value": "18 racks of 10 samples"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 830 x 850 x 750 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "70kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=uCDErRAMOQ8",
+  "videoUrl": "",
+  "relatedProducts": [
+   "e9fc3cf4-88a4-4bef-87e7-4e011a042826",
+   "024c61b5-3cfb-4083-82d4-981d6c3ba01f"
+  ],
+  "sortOrder": 28,
+  "highlights": [
+   {
+    "value": "Up to 190",
+    "unit": "tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "18",
+    "unit": "racks of 10 samples",
+    "label": "Sample capacity"
+   },
+   {
+    "value": "70",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "f25ac4ac-a712-48eb-a7ba-2d627cb97739",
+  "title": "BC-6200",
+  "slug": "bc-6200",
+  "discipline": "Hematology",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/hematology/5-part-differential-analyzers/bc-6200",
+  "cardDescription": "Six-part differential hematology analyzer combining reticulocyte analysis, SF Cube technology and advanced flagging to support precise results with less manual review.",
+  "intro": "RET-capable, compact, high-performance, and affordable 6-part differential analyzer with advanced flagging efficiency, minimizing manual review. Proprietary SF Cube® technology for precise and reliable cell differentiation, with added reticulocyte analysis for deeper hematology insights. Compatible with LabXpert® software.",
+  "overview": "<p>Measures in routine CBC, the actual number of nucleated red blood cells (NRBCs), if they are present in the sample, without any additional reagents or extra costs. The analyzer also automatically calculates the neutrophil-to-lymphocyte ratio (NLR) parameter in each CBC + DIFF. Apart from the 5-part, it also introduces InR (information about malaria) as a parameter to test for malaria, hence the 6-part terminology that is often used. What sets the BC-6200 apart is its RET (reticulocyte) analysis, which makes it especially valuable for anemia diagnosis, monitoring bone marrow response, and guiding treatment decisions.</p><p><strong>LabXpert® Software:</strong> streamlines laboratory workflows and optimizes data analysis with advanced features such as improved re-examination efficiency and auto-validation for normal samples. It also offers an intuitive interface for the review and validation of pathological samples, making complex processes simpler and more efficient.</p>",
+  "mainImage": "wix:image://v1/2ea7da_0780804789a74a5b8f90e0783ed6d3e6~mv2.webp/BC-5150-2-1-16.webp#originWidth=1037&originHeight=968",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_0780804789a74a5b8f90e0783ed6d3e6~mv2.webp/BC-5150-2-1-16.webp#originWidth=1037&originHeight=968",
+    "title": "BC-6200",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_caaa228af1ba43bda7c8ffa15ec38224~mv2.webp/08_Living_D_N-1-15.webp#originWidth=1037&originHeight=876",
+    "title": "BC-6200",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Parameters (whole blood)",
+    "value": "37 reportable parameters + 29 research parameters (whole blood)"
+   },
+   {
+    "label": "Parameters (body fluids)",
+    "value": "7 reportable parameters + 11 research parameters (body fluids)"
+   },
+   {
+    "label": "Histograms",
+    "value": "2 for RBC, PLT"
+   },
+   {
+    "label": "3D Scattergrams",
+    "value": "3 (DIFF, WNB, RET)"
+   },
+   {
+    "label": "Sample Volume",
+    "value": "Whole Blood (Autoloader, Closed Tube) 80μL\nCapillary Blood (Closed Tube) 35μL\nPrediluted (Closed Tube) 20μL\nBody Fluid (Closed Tube) 85μL"
+   },
+   {
+    "label": "Throughput",
+    "value": "Up to 110 samples/hour (CBC + DIFF)\nUp to 65 samples/hour (RET)\nUp to 40 samples/hour (Body fluid)"
+   },
+   {
+    "label": "2D Scattergrams",
+    "value": "5 (DIFF, WNB, RET, RET-EXT, PLT-O)"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 826 x 672 x 695 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "87.5kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=YQhz7jxorMg",
+  "videoUrl": "",
+  "relatedProducts": [
+   "241705fc-de0c-4e34-8bcf-316ae35c2647",
+   "cba43208-2fba-4810-b1d1-771e8d6d046f",
+   "b3496da3-9cd6-4bd6-92ea-545c17c57ce2"
+  ],
+  "sortOrder": 29,
+  "highlights": [
+   {
+    "value": "Up to 110",
+    "unit": "samples/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "80",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "37",
+    "unit": "reportable parameters",
+    "label": "Parameters"
+   },
+   {
+    "value": "87.5",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "fe221eca-fccd-44f0-b02f-2789a3f651ea",
+  "title": "CL-2600i",
+  "slug": "cl-2600i",
+  "discipline": "Immunology",
+  "installation": "",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemiluminescence-immunoassay/medium-test-volume/cl-2600i",
+  "cardDescription": "Automated chemiluminescence immunoassay analyzer offering intuitive operation and biochemistry integration, with no daily maintenance required to simplify routine laboratory testing workflows.",
+  "intro": "Worry-free, user-friendly, fully automated chemiluminescence immunoassay analyzer that can be integrated with a biochemistry analyzer, and is free of daily maintenance.",
+  "overview": "<p>Proprietary FS-Sampling® (Full Scene Sampling) technology leverages databases and advanced algorithms to identify anomalies detected by the probe – such as reagent bubbles or clots – ensuring accurate sample collection <strong>without needle extraction and maintaining smooth, uninterrupted operation.</strong> Additionally, the probe is inserted in a special chamber that delivers a 360° waterfall vacuum wash combined with an enhanced Alkaline wash, effectively eliminating carry-over to less than 0.1 ppm. Moreover, the system applies ultrasonic energy to break fibrin in the sample. Continuous loading support allows for true walk-away operation.</p>",
+  "mainImage": "wix:image://v1/2ea7da_22fc83e84273414b80e96dfdc002eecb~mv2.webp/BC-5150-2-1-7.webp#originWidth=840&originHeight=785",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_22fc83e84273414b80e96dfdc002eecb~mv2.webp/BC-5150-2-1-7.webp#originWidth=840&originHeight=785",
+    "title": "CL-2600i",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_cbcc319a13f74e5f9066f98e36551d8d~mv2.webp/08_Living_D_N-1-6.webp#originWidth=1037&originHeight=876",
+    "title": "CL-2600i",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "up to 240 tests/hour"
+   },
+   {
+    "label": "Sample positions",
+    "value": "70 (on racks)"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "25"
+   },
+   {
+    "label": "Walk-away time",
+    "value": "5 hours"
+   },
+   {
+    "label": "Reagent packs",
+    "value": "2 x 50 tests (100 tests total) or 2 x 100 tests (200 tests total)"
+   },
+   {
+    "label": "Washing",
+    "value": "Enhanced washing"
+   },
+   {
+    "label": "Reagent cooling",
+    "value": "Continuous reagent cooling system (2-8°C)"
+   },
+   {
+    "label": "Footprint",
+    "value": "<1m2"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "",
+  "relatedProducts": [
+   "4fcab11c-24f3-4dc2-8f8c-17dd7daa7dc6",
+   "c49fd12f-14d8-498e-b90f-9cf7e1b4704a",
+   "5d10d2ce-1850-4cac-8463-50045e996b23"
+  ],
+  "sortOrder": 30,
+  "highlights": [
+   {
+    "value": "Up to 240",
+    "unit": "tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "70",
+    "unit": "",
+    "label": "Sample positions"
+   },
+   {
+    "value": "25",
+    "unit": "",
+    "label": "Reagent positions"
+   },
+   {
+    "value": "<1",
+    "unit": "m²",
+    "label": "Footprint"
+   }
+  ]
+ },
+ {
+  "_id": "fece13bd-8dfe-40ac-9ef9-532ea00b4d05",
+  "title": "BS-430",
+  "slug": "bs-430",
+  "discipline": "Biochemistry",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemistry/medium-test-volume/bs-430",
+  "cardDescription": "Cost-efficient chemistry analyzer delivering accurate, stable results through smart operational features, helping laboratories improve everyday testing productivity with straightforward, user-friendly operation.",
+  "intro": "Reliable, cost-efficient chemistry analyzer that offers high accuracy and stability, and smart features that enhance productivity and ease-of-use.",
+  "overview": "<p>The system delivers highly accurate and traceable results, supported by an advanced optical grating system and tungsten halogen lamp with a 2,000-hour lifespan – ensuring exceptional reliability, accuracy, and stability. Designed for cost efficiency, it requires minimal reagent volume per test and features a dry bath for reduced maintenance. Additional capabilities include onboard auto-hemolysis for HbA1c, automatic rerun, intelligent carryover management, and enzyme linearity extension to minimize false negatives and accelerate turnaround time. Furthermore, the analyzer integrates HbA1c smart-sampling technology, enabling automatic hemolysate preparation for whole blood samples. This not only shortens turnaround time but also eliminates biohazard risks and manual handling errors.</p>",
+  "mainImage": "wix:image://v1/2ea7da_2b112cf78bf44e4fb018b136565a36d1~mv2.webp/BC-5150-2-1-10.webp#originWidth=840&originHeight=785",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_2b112cf78bf44e4fb018b136565a36d1~mv2.webp/BC-5150-2-1-10.webp#originWidth=840&originHeight=785",
+    "title": "BS-430",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_f5faec13f3a04b64851508bb2a308fb3~mv2.webp/08_Living_D_N-1-9.webp#originWidth=1037&originHeight=876",
+    "title": "BS-430",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "420 photometric tests/hour, up to 626 tests/hour w/ ISE"
+   },
+   {
+    "label": "Wavelengths",
+    "value": "12"
+   },
+   {
+    "label": "Sample positions",
+    "value": "120"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "92"
+   },
+   {
+    "label": "Reagent cooling",
+    "value": "Continuous reagent cooling system (2-8°C)"
+   },
+   {
+    "label": "Sample volume",
+    "value": "1.5-45μL"
+   },
+   {
+    "label": "Carry-over",
+    "value": "≤0.05μL"
+   },
+   {
+    "label": "Water Consumption",
+    "value": "≤20L/H"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 720 x 1050 x 1150 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "≤200kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=TRkIiFPVo7s",
+  "videoUrl": "",
+  "relatedProducts": [
+   "d1424d80-715e-4a11-b35e-f4189a6e2386",
+   "e6035b99-fcf2-4426-a882-cd5d0fac7e15",
+   "216bfafa-0eb0-4953-a944-39150b3c8572"
+  ],
+  "sortOrder": 31,
+  "highlights": [
+   {
+    "value": "420",
+    "unit": "photometric tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "1.5-45",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "120",
+    "unit": "",
+    "label": "Sample positions"
+   },
+   {
+    "value": "92",
+    "unit": "",
+    "label": "Reagent positions"
+   }
+  ]
+ },
+ {
+  "_id": "ff6c00f3-60df-4169-b8ef-627ec75c06fc",
+  "title": "M680",
+  "slug": "m680",
+  "discipline": "Biochemistry",
+  "installation": "Integrated",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemistry/large-test-volume/m680",
+  "cardDescription": "Integrated chemistry and immunoassay system combining robust performance with streamlined workflows, helping laboratories improve efficiency while reducing maintenance requirements and service costs.",
+  "intro": "Reliable, robust, and fully integrated chemistry and immunoassay solution, engineered to boost workflow efficiency while minimizing maintenance needs and reducing service costs.",
+  "overview": "<p>Occupying just 2.2 m2, the system integrates chemistry, immunoassay, ISE, and whole-blood HbA1c testing in one compact platform. It offers flexible management with continuous rack loading and STAT priority for urgent samples. For HbA1c, onboard hemolysis of whole blood enhances workflow</p><p>efficiency, eliminating manual pretreatment to reduce biohazard risks and human error. With a throughput of 120 HbA1c tests per hour, turnaround time is significantly shortened, and all results are traceable to IFCC/NGSP standards. Accuracy is reinforced by the <strong>PDR Optical Platform®</strong>, delivering panoramic, real-time monitoring and signal traceback to eliminate interference and noise during reactions for consistently precise results. The user-friendly design requires no daily maintenance and features an intelligent interface and breathing LED indicators. High-level Sigma metric performance ensures laboratories deliver superior quality results at reduced cost, enhancing clinical confidence and satisfaction. Proprietary <strong>FS-Sampling®</strong> (Full Scene Sampling) technology identifies sample containers using advanced databases and algorithms, improving aspiration accuracy. Finally, the probe is inserted into a dedicated chamber, receiving 360° waterfall vacuum washing and enhanced cleaning to reduce carryover to less than 0.1 ppm.</p>",
+  "mainImage": "wix:image://v1/2ea7da_d063f3d292b74f37add601fa5e6d4544~mv2.webp/M680-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_d063f3d292b74f37add601fa5e6d4544~mv2.webp/M680-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "M680",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_4cd0bab287fd4711b43eea24a26ce177~mv2.webp/08_Living_D_N-1-10.webp#originWidth=1037&originHeight=876",
+    "title": "M680",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Chemistry Throughput",
+    "value": "600 photometric tests/hour, up to 800 tests/hour w/ ISE"
+   },
+   {
+    "label": "Immunoassay Throughput",
+    "value": "Up to 240 tests/hour"
+   },
+   {
+    "label": "STAT",
+    "value": "40 positions"
+   },
+   {
+    "label": "Footprint",
+    "value": "2.2m2"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) ≤880 x 2500 x 1230 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "670kg"
+   }
+  ],
+  "youtubeUrl": "",
+  "videoUrl": "https://mindray.scene7.com/is/content/mindray/m680-product-video-en-0x720-3000k",
+  "relatedProducts": [
+   "e6035b99-fcf2-4426-a882-cd5d0fac7e15",
+   "fece13bd-8dfe-40ac-9ef9-532ea00b4d05",
+   "d1424d80-715e-4a11-b35e-f4189a6e2386"
+  ],
+  "sortOrder": 32,
+  "highlights": [
+   {
+    "value": "600",
+    "unit": "photometric tests/hour",
+    "label": "Chemistry throughput"
+   },
+   {
+    "value": "2.2",
+    "unit": "m²",
+    "label": "Footprint"
+   },
+   {
+    "value": "670",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "70070780-5216-4eb9-a232-8f678a6d08fa",
+  "title": "Chorus Evo",
+  "slug": "chorus-evo",
+  "discipline": "Immunology",
+  "installation": "Stand Alone",
+  "manufacturer": "DIESSE",
+  "manufacturerLogo": "wix:image://v1/2ea7da_13ab85146c314c33a18f2f02115952cf~mv2.png/diesse-logo.png",
+  "manufacturerUrl": "https://www.diesse.it/en/products/chorus-evo/",
+  "cardDescription": "Automated random-access immunoassay analyzer supporting three detection methods and over 150 assays, providing laboratories with flexible testing across diverse clinical applications.",
+  "intro": "Fully automated immunoassay processing with on-board touchscreen control — single-test flexibility with walk-away simplicity.",
+  "overview": "<p>Designed for high flexibility and efficiency, the system provides 48 sample positions and the capacity for 86 individual monotest reagents, ensuring maximum productivity. Its random-access capability streamlines laboratory workflow and reduces turnaround time.</p><p>With ELISA, CLIA, and Macroarray technologies integrated into one platform, the analyzer easily performs multiple test methods simultaneously and supports comprehensive diagnostic profiles in a single run.</p><p>Its extensive test menu covers a wide array of clinical specialties, including autoimmunity, infectious diseases, inflammatory markers, stool antigens, urinary antigens, biological drug monitoring, tumor markers, anemia, allergy, bone metabolism, and neurodegenerative diseases.</p>",
+  "mainImage": "wix:image://v1/2ea7da_ecfd8766dd7243879c48d88ad88935d7~mv2.webp/chorus_evo-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_ecfd8766dd7243879c48d88ad88935d7~mv2.webp/chorus_evo-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "Chorus Evo",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_7b83ab33bf1d4f93bf4ae5a259f8f588~mv2.webp/chorus-evo2.webp#originWidth=1600&originHeight=1600",
+    "title": "Chorus Evo",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Sample type",
+    "value": "serum/stool/urine/csf"
+   },
+   {
+    "label": "STAT support",
+    "value": "STAT available"
+   },
+   {
+    "label": "Methods",
+    "value": "ELISA, CLIA, Macroarray"
+   },
+   {
+    "label": "Sample Capacity",
+    "value": "48"
+   },
+   {
+    "label": "Reagent Capacity",
+    "value": "86 monotests"
+   },
+   {
+    "label": "Dimensions",
+    "value": "(DxWxH) 840 x 940 x 760 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "120kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=9Y_lBdMms1U",
+  "videoUrl": "",
+  "relatedProducts": [
+   "8cd59da2-adde-4036-8d21-66bba0501a16",
+   "478d3a8c-d611-469a-b36f-c3cc27c0d694",
+   "b0b60662-384a-48dc-8075-a84d6100b6c4"
+  ],
+  "sortOrder": 33,
+  "highlights": [
+   {
+    "value": "48",
+    "unit": "samples",
+    "label": "Sample capacity"
+   },
+   {
+    "value": "86",
+    "unit": "monotests",
+    "label": "Reagent capacity"
+   },
+   {
+    "value": "120",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "216bfafa-0eb0-4953-a944-39150b3c8572",
+  "title": "BS-1000M",
+  "slug": "bs-1000m",
+  "discipline": "Biochemistry",
+  "installation": "Stand Alone",
+  "manufacturer": "Mindray",
+  "manufacturerLogo": "wix:image://v1/2ea7da_ae21129ee76342d2a4feb98f0f18d254~mv2.png/mindray-logo.png",
+  "manufacturerUrl": "https://www.mindray.com/en/products/laboratory-diagnostics/chemistry/large-test-volume/bs-1000m",
+  "cardDescription": "Fully automated chemistry analyzer combining analytical accuracy, enhanced biosafety and integration capabilities, supporting a broad assay menu for efficient clinical laboratory testing.",
+  "intro": "Efficient, fully automated chemistry analyzer offering high-quality integration, elevated biosafety, and exceptional analytical accuracy, supporting a broad menu of clinical chemistry assays.",
+  "overview": "<p>BS-1000M is a versatile chemistry analyzer capable of whole-blood HbA1c testing, photometric chemistry assays, and operation with an integrated ISE module. It supports an extensive menu of clinical chemistry assays and enhances biosafety with an integrated auto-decapper. The system can also be integrated with the CL-2600i to form M980 immunoassay modules to create a unified, high-efficiency workflow.</p>",
+  "mainImage": "wix:image://v1/2ea7da_27792c9752d9460fa3f3a82f7c001a39~mv2.webp/bs-1000m-removebg-preview.webp#originWidth=938&originHeight=875",
+  "gallery": [
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_27792c9752d9460fa3f3a82f7c001a39~mv2.webp/bs-1000m-removebg-preview.webp#originWidth=938&originHeight=875",
+    "title": "BS-1000M",
+    "description": ""
+   },
+   {
+    "type": "image",
+    "src": "wix:image://v1/2ea7da_7869c6ae9033423da43a162e33db03a7~mv2.webp/BS-600M.webp#originWidth=894&originHeight=935",
+    "title": "BS-1000M",
+    "description": ""
+   }
+  ],
+  "specifications": [
+   {
+    "label": "Throughput",
+    "value": "1000 photometric tests/hour, up to 1200 tests/hour with ISE"
+   },
+   {
+    "label": "On-board tests",
+    "value": "up to 66 (60 photometric tests, 3 ISEs and 3 serum indexes)"
+   },
+   {
+    "label": "SDM",
+    "value": "180 samples by racks, sample continuous loading, STAT in priority, start in 1 minute"
+   },
+   {
+    "label": "Sample volume",
+    "value": "1-25μL, with an increment of 0.1μ"
+   },
+   {
+    "label": "Reagent positions",
+    "value": "109 positions with cooling system"
+   },
+   {
+    "label": "Reagent volume",
+    "value": "10-200μL, with an increment of 0.5μL"
+   },
+   {
+    "label": "Reaction volume",
+    "value": "80-280μL"
+   },
+   {
+    "label": "Reaction cuvettes",
+    "value": "206 reusable cuvettes with an optional path of 5mm"
+   },
+   {
+    "label": "Dimensions (D x W x H)",
+    "value": "900 x 1720 x 1230 mm"
+   },
+   {
+    "label": "Weight",
+    "value": "≤450kg"
+   }
+  ],
+  "youtubeUrl": "https://www.youtube.com/watch?v=NlgVt4gblkQ",
+  "videoUrl": "",
+  "relatedProducts": [
+   "d1424d80-715e-4a11-b35e-f4189a6e2386",
+   "fece13bd-8dfe-40ac-9ef9-532ea00b4d05",
+   "e6035b99-fcf2-4426-a882-cd5d0fac7e15"
+  ],
+  "sortOrder": 34,
+  "highlights": [
+   {
+    "value": "1000",
+    "unit": "photometric tests/hour",
+    "label": "Throughput"
+   },
+   {
+    "value": "1-25",
+    "unit": "μL",
+    "label": "Sample volume"
+   },
+   {
+    "value": "109",
+    "unit": "positions",
+    "label": "Reagent positions"
+   },
+   {
+    "value": "≤450",
+    "unit": "kg",
+    "label": "Weight"
+   }
+  ]
+ },
+ {
+  "_id": "180a9d7d-d218-4e0f-b0a7-bd4dea2d63dc",
+  "title": "Automated Liquid Handler",
+  "slug": "automated-liquid-handler",
+  "discipline": "Liquid Handling",
+  "installation": "",
+  "manufacturer": "",
+  "manufacturerLogo": "",
+  "manufacturerUrl": "",
+  "cardDescription": "Automated liquid handling system for precise multichannel pipetting, supporting high-throughput sample preparation and consistent dispensing at microlitre scale across laboratory plates.",
+  "intro": "The Automated Liquid Handler supports laboratory sample preparation through automated multichannel pipetting. It is designed for precise dispensing at microlitre scale across laboratory plates.",
+  "overview": "<p>By automating liquid handling steps, the system supports consistent dispensing and high-throughput sample preparation workflows.</p>",
+  "mainImage": "",
+  "gallery": [],
+  "specifications": [],
+  "youtubeUrl": "",
+  "videoUrl": "",
+  "relatedProducts": [],
+  "sortOrder": 35,
+  "highlights": []
+ }
+]
