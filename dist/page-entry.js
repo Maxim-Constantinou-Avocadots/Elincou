@@ -11,6 +11,12 @@
     root.classList.add("home-intro");
   }
 
+  document.addEventListener("DOMContentLoaded", () => {
+    import("/cursor.js?v=1").catch(() => {
+      // The native cursor remains available if the enhancement cannot load.
+    });
+  }, { once: true });
+
   window.addEventListener("pagereveal", (event) => {
     if (event.viewTransition) root.classList.add("has-page-transition");
   });
