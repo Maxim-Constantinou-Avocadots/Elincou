@@ -431,7 +431,8 @@
 
 /* Responsive */
 @media (min-width: 761px) and (min-height: 780px) {
-  .catalogue-filters { position: sticky; top: calc(var(--head-h) + 1.5rem); }
+  .catalogue-filters { position: sticky; top: calc(var(--head-h) + 1.5rem); transition: top 260ms var(--intro-ease, ease); }
+  body:has(.elincou-nav--hidden) .catalogue-filters { top: 1.5rem; }
 }
 @media (max-width: 1140px) {
   .catalogue-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
