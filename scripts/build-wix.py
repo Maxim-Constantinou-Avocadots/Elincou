@@ -2,6 +2,7 @@
 
 import re
 import shutil
+from hashlib import sha256
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -21,12 +22,17 @@ if output.exists():
     shutil.rmtree(output)
 shutil.copytree(source, output)
 
-# Keep queries and fragments. External URLs and asset links keep their original paths.
+# Version the shared stylesheet so Wix cannot serve an older cached copy.
+buttons_version = sha256((source / "buttons.css").read_bytes()).hexdigest()[:12]
+
+# Keep page queries and fragments. Other asset links and external URLs stay as authored.
 href = re.compile(r'(\bhref\s*=\s*)(["\'])(/[^"\'?#]*)([^"\']*)\2', re.IGNORECASE)
 
 
-def explicit_page(match):
+def resolve_href(match):
     attribute, quote, path, suffix = match.groups()
+    if path == "/buttons.css" and not suffix:
+        return f"{attribute}{quote}{path}?v={buttons_version}{quote}"
     route = path.rstrip("/") + "/"
     if route not in routes:
         return match[0]
@@ -35,6 +41,6 @@ def explicit_page(match):
 
 for page in output.rglob("*.html"):
     html = page.read_text(encoding="utf-8")
-    page.write_text(href.sub(explicit_page, html), encoding="utf-8")
+    page.write_text(href.sub(resolve_href, html), encoding="utf-8")
 
 print(f"Prepared {len(routes) + 1} pages in {output.name}/.")
