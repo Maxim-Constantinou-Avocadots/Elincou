@@ -3,7 +3,7 @@
 // replaces it if it was edited in the Wix dashboard since.
 import {
   esc, imageUrl, imageSize, pad, cardHTML, productHref, fetchProduct, slim, sameContent, ARROW, PLACEHOLDER,
-} from "/js/products-shared.js";
+} from "/js/products-shared.js?v=20261202-6";
 import { getForm } from "/js/wix/wix-forms.js";
 import { toSubmissionValues, createSubmission } from "/js/wix/wix-forms-submissions.js";
 import { errorsForField, mapSubmissionErrors } from "/js/wix/wix-form-validate.js";
@@ -74,7 +74,7 @@ function heroHTML(p) {
     ? `<div class="ip-maker">${p.manufacturerLogo ? `<img src="${esc(imageUrl(p.manufacturerLogo, 260, 90))}" alt="${esc(p.manufacturer)}" height="28">` : `<span class="ip-maker__name">${esc(p.manufacturer)}</span>`}<span class="ip-maker__by">Manufacturer</span></div>`
     : "";
   const main = pics[0]
-    ? `<img class="ip-stage__img" src="${esc(imageUrl(pics[0], 1100, 1000))}" alt="${esc(p.title)}" width="${imageSize(pics[0]).width}" height="${imageSize(pics[0]).height}" fetchpriority="high">`
+    ? `<img class="ip-stage__img" src="${esc(imageUrl(pics[0], 1600, 1600))}" alt="${esc(p.title)}" width="${imageSize(pics[0]).width}" height="${imageSize(pics[0]).height}" fetchpriority="high">`
     : `<div class="ip-stage__empty">${PLACEHOLDER}</div>`;
   const thumbs = pics.length > 1
     ? `<ol class="ip-thumbs" aria-label="Product images">${pics.map((src, i) => `<li><button type="button" data-image="${i}" aria-label="Show image ${i + 1} of ${pics.length}"${i === 0 ? ' aria-current="true"' : ""}><img src="${esc(imageUrl(src, 160, 140))}" alt="" loading="lazy"><span>${pad(i + 1)}</span></button></li>`).join("")}</ol>`
@@ -126,7 +126,7 @@ function overviewHTML(p, n) {
   if (!p.overview) return "";
   const pics = images(p);
   const figure = pics[1]
-    ? `<figure class="ip-figure"><img src="${esc(imageUrl(pics[1], 1100, 900))}" alt="${esc(p.title)}" loading="lazy"><figcaption>Fig. 01 — ${esc(p.title)}</figcaption></figure>`
+    ? `<figure class="ip-figure"><img src="${esc(imageUrl(pics[1], 1600, 1600))}" alt="${esc(p.title)}" loading="lazy"><figcaption>Fig. 01 — ${esc(p.title)}</figcaption></figure>`
     : "";
   const maker = p.manufacturer
     ? `<aside class="ip-makercard">
@@ -361,7 +361,7 @@ function wire(p) {
       stageImg.removeAttribute("height");
       requestAnimationFrame(() => stageImg.classList.remove("is-swapping"));
     };
-    next.src = imageUrl(pics[current], 1100, 1000);
+    next.src = imageUrl(pics[current], 1600, 1600);
   };
   thumbs.forEach((t) => t.addEventListener("click", () => show(+t.dataset.image)));
 
@@ -370,7 +370,7 @@ function wire(p) {
   const boxCount = box.querySelector(".ip-lightbox__count");
   const showBox = (i) => {
     current = (i + pics.length) % pics.length;
-    boxImg.src = imageUrl(pics[current], 1800, 1600);
+    boxImg.src = imageUrl(pics[current], 2400, 2400);
     boxImg.alt = `${p.title}, image ${current + 1} of ${pics.length}`;
     boxCount.textContent = `${pad(current + 1)} / ${pad(pics.length)}`;
     box.classList.toggle("is-single", pics.length < 2);

@@ -14,7 +14,11 @@ export function imageUrl(src, width = 900, height = width) {
   const match = /^wix:image:\/\/v1\/([^/#]+)/.exec(src);
   if (!match) return src;
   const id = match[1];
-  return `https://static.wixstatic.com/media/${id}/v1/fit/w_${width},h_${height},q_90/${id}`;
+  // Asking for the image at (or above) its own size: serve the original file untouched, so it isn't
+  // resampled and re-compressed by the CDN.
+  const { width: ow, height: oh } = imageSize(src);
+  if (/originWidth=/.test(src) && width >= ow && height >= oh) return `https://static.wixstatic.com/media/${id}`;
+  return `https://static.wixstatic.com/media/${id}/v1/fit/w_${width},h_${height},q_95/${id}`;
 }
 
 export function imageSize(src) {

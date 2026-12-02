@@ -1,7 +1,7 @@
 // Catalogue — filters, search and paging over the instrument cards. The cards are rendered at build
 // time from the Products CMS snapshot; on load the live collection is fetched and, if anything was
 // added or edited in the Wix dashboard since, the cards, filters and counts are redrawn from it.
-import { cardHTML, fetchProducts, slim, esc, pad } from "/js/products-shared.js";
+import { cardHTML, fetchProducts, slim, esc, pad } from "/js/products-shared.js?v=20261202-6";
 
 const filters = document.getElementById("catalogue-filters");
 const search = filters.elements.q;

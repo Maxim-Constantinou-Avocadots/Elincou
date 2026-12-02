@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 DATA = ROOT / "data" / "products.json"
 CATALOGUE = DIST / "products" / "index.html"
-VERSION = "20261202-5"  # bump when products.css / product.css / product.js / products.js change
+VERSION = "20261202-6"  # bump when products.css / product.css / product.js / products.js change
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -27,7 +27,7 @@ def image_url(src, w=900, h=None):
     m = re.match(r"^wix:image://v1/([^/#]+)", src or "")
     if not m:
         return src or ""
-    return f"https://static.wixstatic.com/media/{m[1]}/v1/fit/w_{w},h_{h or w},q_90/{m[1]}"
+    return f"https://static.wixstatic.com/media/{m[1]}/v1/fit/w_{w},h_{h or w},q_95/{m[1]}"
 
 
 def strip_tags(s):
