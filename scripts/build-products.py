@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 DATA = ROOT / "data" / "products.json"
 CATALOGUE = DIST / "products" / "index.html"
-VERSION = "20261202-7"  # bump when products.css / product.css / product.js / products.js change
+VERSION = "20261202-7"  # bump for product detail asset changes
+CATALOGUE_CSS_VERSION = "20261202-8"
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -155,7 +156,7 @@ def main():
     page = re.sub(r'(<p id="catalogue-count" role="status">)[^<]*', lambda m: f"{m[1]}{len(products)} instruments", page)
     page = re.sub(r'<script type="application/json" id="catalogue-data">.*?</script>', "", page, flags=re.S)
     page = page.replace("</main>", json_script({"products": [slim(p) for p in products], "built": built}, "catalogue-data") + "</main>", 1)
-    page = re.sub(r'/products\.css\?v=[^"]*', f"/products.css?v={VERSION}", page)
+    page = re.sub(r'/products\.css\?v=[^"]*', f"/products.css?v={CATALOGUE_CSS_VERSION}", page)
     page = re.sub(r'<script src="/products\.js[^"]*"[^>]*></script>', f'<script type="module" src="/products.js?v={VERSION}"></script>', page)
     CATALOGUE.write_text(page)
     print(f"Built {len(products)} product pages and the catalogue ({len(disciplines)} disciplines).")
