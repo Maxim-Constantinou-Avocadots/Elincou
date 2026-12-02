@@ -48,3 +48,8 @@ body.home [data-brand-button] > .brand-button-dot {
 @media (prefers-reduced-motion: reduce) {
   body.home [data-brand-button] { transition: none; }
 }
+
+/* Wix inserts this promotional banner with an inline display value. */
+#wixheadless-banner-container {
+  display: none !important;
+}
