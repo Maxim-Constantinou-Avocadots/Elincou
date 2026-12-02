@@ -73,22 +73,11 @@ body.home [data-brand-button] > .brand-button-dot {
   opacity: 1;
 }
 
-.elincou-cursor__dot,
 .elincou-cursor__arrow {
   position: absolute;
   inset: 0 auto auto 0;
   pointer-events: none;
   will-change: transform;
-}
-
-.elincou-cursor__dot::before {
-  content: "";
-  display: block;
-  width: 7px;
-  height: 7px;
-  clip-path: circle(50%);
-  background: var(--elincou-button-green);
-  transition: transform 230ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .elincou-cursor__arrow svg {
@@ -97,10 +86,6 @@ body.home [data-brand-button] > .brand-button-dot {
   height: 30px;
   transform-origin: 4px 3px;
   transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.elincou-cursor.is-interactive .elincou-cursor__dot::before {
-  transform: scale(1.2);
 }
 
 .elincou-cursor.is-pressed .elincou-cursor__arrow svg {

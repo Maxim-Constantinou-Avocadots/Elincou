@@ -1,13 +1,11 @@
 const pointer = matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
 const nativeControls = "input, textarea, select, iframe, dialog[open], [contenteditable]:not([contenteditable='false'])";
-const interactiveControls = "a:any-link, button:enabled, summary, [role='button']:not([aria-disabled='true'])";
 
 const cursor = document.createElement("div");
 cursor.className = "elincou-cursor";
 cursor.setAttribute("aria-hidden", "true");
 cursor.hidden = true;
 cursor.innerHTML = `
-  <div class="elincou-cursor__dot"></div>
   <div class="elincou-cursor__arrow">
     <svg viewBox="0 0 27 30" focusable="false">
       <path d="M4.6 3.2 23 11.6c.8.4.7 1.5-.2 1.7l-7.9 2.2-3.8 7.3c-.4.8-1.6.7-1.8-.2L3.2 4.5c-.3-1 .5-1.8 1.4-1.3Z"
@@ -15,41 +13,14 @@ cursor.innerHTML = `
     </svg>
   </div>`;
 document.body.append(cursor);
-const [dot, arrow] = cursor.children;
+const arrow = cursor.firstElementChild;
 
 let target;
-let pointerX = 0;
-let pointerY = 0;
-let dotX = 0;
-let dotY = 0;
-let frame = 0;
-let previousTime = 0;
-
-function positionCursor() {
-  // Keep the arrow tip aligned with the actual click point.
-  arrow.style.transform = `translate3d(${pointerX - 4}px, ${pointerY - 3}px, 0)`;
-  dot.style.transform = `translate3d(${dotX + 16}px, ${dotY + 15}px, 0)`;
-}
-
-function render(time) {
-  const elapsed = previousTime ? time - previousTime : 16;
-  const blend = 1 - Math.exp(-elapsed / 36);
-  previousTime = time;
-  dotX += (pointerX - dotX) * blend;
-  dotY += (pointerY - dotY) * blend;
-  positionCursor();
-  frame = Math.hypot(pointerX - dotX, pointerY - dotY) > 0.25
-    ? requestAnimationFrame(render)
-    : 0;
-}
 
 function hide() {
   target?.classList.remove("elincou-cursor-target");
   target = undefined;
-  cursor.classList.remove("is-visible", "is-pressed", "is-interactive");
-  cancelAnimationFrame(frame);
-  frame = 0;
-  previousTime = 0;
+  cursor.classList.remove("is-visible", "is-pressed");
 }
 
 function move(event) {
@@ -60,8 +31,6 @@ function move(event) {
 
   if (cursor.hidden && getComputedStyle(cursor).position !== "fixed") return;
 
-  pointerX = event.clientX;
-  pointerY = event.clientY;
   if (target !== event.target) {
     target?.classList.remove("elincou-cursor-target");
     const next = event.target;
@@ -72,19 +41,11 @@ function move(event) {
     }
     target = next;
     target.classList.add("elincou-cursor-target");
-    cursor.classList.toggle("is-interactive", native === "pointer" || Boolean(next.closest(interactiveControls)));
   }
-  if (!cursor.classList.contains("is-visible")) {
-    dotX = pointerX;
-    dotY = pointerY;
-    cursor.hidden = false;
-    positionCursor();
-    cursor.classList.add("is-visible");
-  }
-  if (!frame) {
-    previousTime = 0;
-    frame = requestAnimationFrame(render);
-  }
+  // Keep the arrow tip aligned with the actual click point.
+  arrow.style.transform = `translate3d(${event.clientX - 4}px, ${event.clientY - 3}px, 0)`;
+  cursor.hidden = false;
+  cursor.classList.add("is-visible");
 }
 
 const passive = { passive: true };
