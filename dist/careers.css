@@ -507,15 +507,6 @@
   box-shadow: 0 18px 40px -18px #0e0e0e40;
   overscroll-behavior: contain;
 }
-.cr-dd__list::before {
-  content: "";
-  position: sticky;
-  top: 0;
-  z-index: 1;
-  display: block;
-  height: 3px;
-  background: linear-gradient(90deg, #61bb78 0 36%, #3777ff 36% 72%, #ffe156 72%);
-}
 .cr-select.opens-up .cr-dd__list { top: auto; bottom: calc(100% + 8px); }
 .careers-page main .cr-dd__list:is(:focus, :focus-visible) { outline: none; }
 .cr-dd__option {
