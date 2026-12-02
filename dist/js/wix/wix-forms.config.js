@@ -16,4 +16,19 @@ export const WIX_FORMS = {
       message_12bntt: true,
     },
   },
+  // Created 2026-12-02 and verified the same way: schema and dashboard summary read back (7 fields),
+  // one real submission accepted, then deleted.
+  contact_enquiry: {
+    formId: "ed78b4ae-39ac-47ae-9d7d-da472e1bc6e3",
+    name: "Contact enquiry",
+    targets: {
+      topic_dcyuvk: true,
+      first_name_9g04dx: true,
+      last_name_wys4wh: true,
+      email_4im25x: true,
+      phone_209gvh: true,
+      organisation_m8j1px: true,
+      message_iazl9k: true,
+    },
+  },
 };
