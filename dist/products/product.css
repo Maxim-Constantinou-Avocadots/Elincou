@@ -266,10 +266,11 @@
   z-index: 20;
   border-bottom: 1px solid var(--line);
   background: #fff;
-  transition: transform 260ms var(--intro-ease, ease);
+  transition: top 260ms var(--intro-ease, ease);
 }
-/* The site header slides away when scrolling down; the section bar follows it to the top. */
-body:has(.elincou-nav--hidden) .ip-tabs { transform: translateY(calc(-1 * var(--head-h))); }
+/* The site header slides away when scrolling down; once stuck, the section bar follows it to the
+   top. Changing the sticky offset (not a transform) leaves the bar alone while it is in the flow. */
+body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
 @media (prefers-reduced-motion: reduce) { .ip-tabs { transition: none; } }
 .ip-tabs__inner { display: flex; align-items: center; gap: 1.5rem; min-height: 64px; padding: 0 var(--ip-pad); }
 .ip-tabs__title {
