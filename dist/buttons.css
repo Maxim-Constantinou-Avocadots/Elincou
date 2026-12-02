@@ -73,7 +73,7 @@ body.home [data-brand-button] > .brand-button-dot {
   opacity: 1;
 }
 
-.elincou-cursor__glow,
+.elincou-cursor__dot,
 .elincou-cursor__arrow {
   position: absolute;
   inset: 0 auto auto 0;
@@ -81,13 +81,13 @@ body.home [data-brand-button] > .brand-button-dot {
   will-change: transform;
 }
 
-.elincou-cursor__glow::before {
+.elincou-cursor__dot::before {
   content: "";
   display: block;
-  width: 42px;
-  height: 42px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgb(97 187 120 / 0.48), rgb(97 187 120 / 0.15) 48%, transparent 72%);
+  background: var(--elincou-button-green);
   transition: transform 230ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
@@ -95,12 +95,11 @@ body.home [data-brand-button] > .brand-button-dot {
   display: block;
   width: 27px;
   height: 30px;
-  filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.28));
   transform-origin: 4px 3px;
   transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.elincou-cursor.is-interactive .elincou-cursor__glow::before {
+.elincou-cursor.is-interactive .elincou-cursor__dot::before {
   transform: scale(1.2);
 }
 

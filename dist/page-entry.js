@@ -12,7 +12,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    import("/cursor.js?v=1").catch(() => {
+    import("/cursor.js?v=2").catch(() => {
       // The native cursor remains available if the enhancement cannot load.
     });
   }, { once: true });
