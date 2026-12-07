@@ -39,26 +39,48 @@ function youtubeId(url) {
   return m ? m[1] : "";
 }
 
-/** Series products list their models in a "Models" row and write values as "Model: value" lines. */
+/**
+ * Series products list their models in a "Models" row and write values as "Model: value" lines.
+ * Two optional rows in the same format describe each model on its card instead of in the table:
+ * "Tagline" (one line on what the model is) and "Best for" (who it suits).
+ */
+const META = { tagline: /^(tagline|summary)$/i, bestFor: /^best\s*for$/i };
+const same = (v) => String(v).toLowerCase().replace(/\s+/g, "");
+
 function seriesOf(specs) {
   const modelsRow = specs.find((s) => /^models?$/i.test(s.label.trim()));
   if (!modelsRow) return null;
   const models = modelsRow.value.split(/,|\n/).map((m) => m.trim()).filter(Boolean);
   if (models.length < 2) return null;
   const key = (m) => m.toLowerCase().replace(/[^a-z0-9]/g, "");
-  const rows = specs.filter((s) => s !== modelsRow).map((s) => {
+  const meta = { tagline: {}, bestFor: {} };
+  const rows = [];
+  for (const s of specs) {
+    if (s === modelsRow) continue;
     const lines = s.value.split("\n").map((l) => l.trim()).filter(Boolean);
-    const byModel = {};
+    let byModel = {};
     for (const line of lines) {
       const m = /^([^:]+):\s*(.*)$/.exec(line);
       const model = m && models.find((name) => key(name) === key(m[1]));
-      if (!model) return { label: s.label, value: s.value };
+      if (!model) { byModel = null; break; }
       byModel[model] = m[2];
     }
-    return { label: s.label, byModel };
-  });
-  return { models, rows };
+    const metaKey = byModel && Object.keys(META).find((k) => META[k].test(s.label.trim()));
+    if (metaKey) { meta[metaKey] = byModel; continue; }
+    if (!byModel) { rows.push({ label: s.label, value: s.value, differs: false }); continue; }
+    const values = models.map((m) => byModel[m] ?? "");
+    rows.push({ label: s.label, values, differs: new Set(values.map(same)).size > 1 });
+  }
+  return { models, rows, meta };
 }
+
+const slugOf = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// The model the visitor picked (by name, so it survives a re-render with fresh CMS data). "" = none.
+let pickedModel = (() => {
+  const wanted = new URLSearchParams(location.search).get("model");
+  const series = seriesOf((snapshot.product.specifications || []).filter((s) => s && s.label && s.value));
+  return (wanted && series && series.models.find((m) => slugOf(m) === wanted)) || "";
+})();
 
 const lines = (value) => esc(value).split("\n").map((l) => `<span>${l}</span>`).join("");
 
@@ -99,7 +121,68 @@ function heroHTML(p) {
     </div>
     <div class="ip-stage">
       <figure class="ip-stage__product">${main}</figure>
+      ${thumbsHTML(p)}
     </div>
+  </section>
+  ${railHTML(p)}`;
+}
+
+/** Small gallery strip on the hero image when the product has more than one picture. */
+function thumbsHTML(p) {
+  const pics = images(p).slice(0, 5);
+  if (pics.length < 2) return "";
+  return `<div class="ip-thumbs" role="group" aria-label="Product images">${pics.map((src, i) =>
+    `<button type="button" data-thumb="${esc(imageUrl(src, 1600, 1600))}" aria-pressed="${i === 0}" aria-label="Show image ${i + 1} of ${pics.length}"><img src="${esc(imageUrl(src, 160, 160))}" alt="" loading="lazy"></button>`).join("")}</div>`;
+}
+
+const specsOf = (p) => (p.specifications || []).filter((s) => s && s.label && s.value);
+
+/** A one-line note per model for the rail: its tagline, else its first spec that differs. */
+function modelNote(series, i) {
+  const name = series.models[i];
+  if (series.meta.tagline[name]) return series.meta.tagline[name];
+  const row = series.rows.find((r) => r.differs);
+  return row ? `${row.label.replace(/\s*\(.*\)\s*$/, "")}: ${row.values[i]}` : "";
+}
+
+/** Series only: the models in the series, right under the hero. Picking one carries through the page. */
+function railHTML(p) {
+  const series = seriesOf(specsOf(p));
+  if (!series) return "";
+  return `<nav class="ip-rail" aria-label="Models in the ${esc(p.title)}" style="--n:${series.models.length}">
+    <p class="ip-rail__label"><span>${series.models.length} models</span> in this series</p>
+    <div class="ip-rail__list">${series.models.map((m, i) => `<button type="button" data-pick="${esc(m)}" aria-pressed="false">
+      <small>M.${pad(i + 1)}</small><strong>${esc(m)}</strong><span>${esc(modelNote(series, i))}</span></button>`).join("")}</div>
+  </nav>`;
+}
+
+/** Series only: one card per model with what sets it apart, so visitors can choose before the full table. */
+function modelsHTML(p, n) {
+  const series = seriesOf(specsOf(p));
+  if (!series) return "";
+  const diffs = series.rows.filter((r) => r.differs).slice(0, 3);
+  return `<section class="ip-section ip-models" id="models" aria-labelledby="models-title">
+    <div class="ip-models__head">
+      <div>
+        <p class="ip-label">${pad(n)} — Choose your model</p>
+        <h2 id="models-title">${series.models.length} models, one platform<em>.</em></h2>
+      </div>
+      <p>Every model in the ${esc(p.title)} shares the same core. Here is what sets each one apart.</p>
+    </div>
+    <ol class="ip-models__grid" style="--n:${series.models.length}">${series.models.map((m, i) => `
+      <li class="ip-model" data-model-card="${esc(m)}">
+        <p class="ip-model__idx"><span>M.${pad(i + 1)}</span></p>
+        <h3>${esc(m)}</h3>
+        ${series.meta.tagline[m] ? `<p class="ip-model__tagline">${esc(series.meta.tagline[m])}</p>` : ""}
+        ${diffs.length ? `<dl class="ip-model__specs">${diffs.map((r) => `<div><dt>${esc(r.label)}</dt><dd>${r.values[i] ? esc(r.values[i]) : "—"}</dd></div>`).join("")}</dl>` : ""}
+        ${series.meta.bestFor[m] ? `<div class="ip-model__best"><p>Best for</p><p>${esc(series.meta.bestFor[m])}</p></div>` : ""}
+        <div class="ip-model__actions">
+          <button type="button" data-pick="${esc(m)}" aria-pressed="false"><span data-pick-label>Select</span></button>
+          <a href="#quote" data-pick="${esc(m)}" data-pick-only data-request="Quotation">Enquire about the ${esc(m)} <span aria-hidden="true">${ARROW}</span></a>
+        </div>
+      </li>`).join("")}
+    </ol>
+    <p class="ip-models__help">Not sure which model fits? <a href="#quote" data-request="Technical information">Ask our application specialists</a>, and we'll match it to your test menu and sample volumes.</p>
   </section>`;
 }
 
@@ -148,24 +231,26 @@ function specsHTML(p, n) {
   if (series) {
     const { models, rows } = series;
     const head = models.map((m, i) => `<th scope="col" data-col="${i}">${esc(m)}</th>`).join("");
-    const trs = rows.map((r) => {
-      if (!r.byModel) return `<tr><th scope="row">${esc(r.label)}</th><td colspan="${models.length}" class="ip-cmp__span">${lines(r.value)}</td></tr>`;
-      const values = models.map((m) => r.byModel[m] ?? "");
-      const differs = new Set(values).size > 1;
-      return `<tr${differs ? " data-diff" : ""}><th scope="row">${esc(r.label)}</th>${values.map((v, i) => `<td data-col="${i}">${v ? esc(v) : '<span class="ip-na">—</span>'}</td>`).join("")}</tr>`;
+    const group = (label, cls) => `<tr class="ip-cmp__group ${cls}"><th scope="colgroup" colspan="${models.length + 1}">${label}</th></tr>`;
+    const diffRows = rows.filter((r) => r.differs).map((r) =>
+      `<tr data-diff><th scope="row">${esc(r.label)}</th>${r.values.map((v, i) => `<td data-col="${i}">${v ? esc(v) : '<span class="ip-na">—</span>'}</td>`).join("")}</tr>`).join("");
+    const sameRows = rows.filter((r) => !r.differs).map((r) => {
+      const value = r.values ? r.values.find(Boolean) || "" : r.value;
+      const allModels = r.values ? `<small class="ip-cmp__all">All models</small>` : "";
+      return `<tr class="ip-cmp__same"><th scope="row">${esc(r.label)}</th><td colspan="${models.length}" class="ip-cmp__span">${lines(value)}${allModels}</td></tr>`;
     }).join("");
-    body = `<div class="ip-cmp" data-show="all">
+    body = `<div class="ip-cmp">
       <div class="ip-cmp__bar">
-        <div class="ip-seg" role="group" aria-label="Show model">
-          <button type="button" data-model="all" aria-pressed="true">All ${models.length} models</button>
-          ${models.map((m, i) => `<button type="button" data-model="${i}" aria-pressed="false">${esc(m)}</button>`).join("")}
+        <div class="ip-seg" role="group" aria-label="Highlight a model">
+          <button type="button" data-pick="" aria-pressed="true">All ${models.length} models</button>
+          ${models.map((m) => `<button type="button" data-pick="${esc(m)}" aria-pressed="false">${esc(m)}</button>`).join("")}
         </div>
-        <label class="ip-toggle"><input type="checkbox" data-diff-only><span aria-hidden="true"></span>Differences only</label>
+        ${diffRows && sameRows ? `<label class="ip-toggle"><input type="checkbox" data-diff-only><span aria-hidden="true"></span>Differences only</label>` : ""}
       </div>
       <div class="ip-cmp__scroll" tabindex="0" aria-label="Model comparison table">
-        <table class="ip-cmp__table" style="--models:${models.length}"><thead><tr><th scope="col">Specification</th>${head}</tr></thead><tbody>${trs}</tbody></table>
+        <table class="ip-cmp__table" style="--models:${models.length}"><thead><tr><th scope="col">Specification</th>${head}</tr></thead>
+          <tbody>${diffRows ? group("What's different", "is-diff") + diffRows : ""}${sameRows ? group("Same on every model", "is-same") + sameRows : ""}</tbody></table>
       </div>
-      <p class="ip-cmp__note">Rows that differ between models are marked <span class="ip-cmp__mark" aria-hidden="true"></span>.</p>
     </div>`;
   } else {
     body = `<dl class="ip-spec">${specs.map((s, i) => `<div class="ip-spec__row"><dt><span class="ip-spec__idx">${pad(i + 1)}</span>${esc(s.label)}</dt><dd>${lines(s.value.replace(/\s\|\s/g, "\n"))}</dd></div>`).join("")}</dl>`;
@@ -241,6 +326,7 @@ function quoteHTML(p, n) {
       <form class="ip-form" id="quote-form" data-wix-form="product_enquiry" novalidate>
         <input type="hidden" name="instrument_76xcrz" value="${esc(p.title)}">
         <p class="ip-form__product"><span>Instrument</span><strong data-product-name>${esc(p.title)}</strong></p>
+        ${modelChoiceHTML(p)}
         <fieldset class="ip-form__group">
           <legend>I'd like</legend>
           <div class="ip-form__choices">
@@ -275,6 +361,19 @@ function quoteHTML(p, n) {
   </section>`;
 }
 
+/** Series only: which model the enquiry is about. Sent inside the instrument field, so the Wix form is unchanged. */
+function modelChoiceHTML(p) {
+  const series = seriesOf(specsOf(p));
+  if (!series) return "";
+  const options = [...series.models, ""];
+  return `<fieldset class="ip-form__group">
+    <legend>Model</legend>
+    <div class="ip-form__choices ip-form__choices--models" style="--n:${options.length}">
+      ${options.map((m, i) => `<label><input type="radio" name="series_model" value="${esc(m)}"${m === pickedModel ? " checked" : ""}><span><small>${m ? `M.${pad(i + 1)}` : "?"}</small>${m ? esc(m) : "Not sure yet"}</span></label>`).join("")}
+    </div>
+  </fieldset>`;
+}
+
 function field(label, name, autocomplete, type = "text", optional = false, wide = false) {
   return `<label class="ip-field${wide ? " ip-field--wide" : ""}">${label}${optional ? " <small>(optional)</small>" : ""}
     <input type="${type}" name="${name}" autocomplete="${autocomplete}"${optional ? "" : ' required aria-required="true"'} aria-describedby="err-${name}">
@@ -295,6 +394,7 @@ function relatedHTML(p, n) {
 
 function tabsHTML(p) {
   const tabs = [
+    seriesOf(specsOf(p)) && ["models", "Models"],
     p.overview && ["overview", "Overview"],
     (p.specifications || []).length && ["specifications", "Specifications"],
     (p.youtubeUrl || p.videoUrl) && ["video", "Video"],
@@ -303,7 +403,7 @@ function tabsHTML(p) {
   return `<nav class="ip-tabs" aria-label="On this page"><div class="ip-tabs__inner">
     <span class="ip-tabs__title">${esc(p.title)}</span>
     <ul>${tabs.map(([id, label]) => `<li><a href="#${id}" data-tab="${id}">${label}</a></li>`).join("")}</ul>
-    <a href="#quote" class="ip-tabs__cta" data-request="Quotation" data-brand-button="primary">Request a quote <span class="brand-button-dot" aria-hidden="true"></span></a>
+    <a href="#quote" class="ip-tabs__cta" data-request="Quotation" data-brand-button="primary"><span data-cta-label>Request a quote</span> <span class="brand-button-dot" aria-hidden="true"></span></a>
   </div></nav>`;
 }
 
@@ -313,6 +413,7 @@ function render(p) {
   let n = 0;
   const next = () => ++n;
   const sections = [
+    modelsHTML(p, seriesOf(specsOf(p)) ? next() : 0),
     overviewHTML(p, p.overview ? next() : 0),
     specsHTML(p, (p.specifications || []).length ? next() : 0),
     videoHTML(p, p.youtubeUrl || p.videoUrl ? next() : 0),
@@ -394,19 +495,48 @@ function wire(p) {
     setTimeout(() => root.querySelector("#quote-form input[name='first_name_i7lflb']")?.focus({ preventScroll: true }), 600);
   }));
 
-  // Model comparison: show one model or all, and optionally only the rows that differ.
-  const cmp = root.querySelector(".ip-cmp");
-  if (cmp) {
-    const buttons = [...cmp.querySelectorAll("[data-model]")];
-    buttons.forEach((b) => b.addEventListener("click", () => {
-      buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      cmp.dataset.show = b.dataset.model;
-      cmp.querySelectorAll("[data-col]").forEach((cell) => {
-        cell.hidden = b.dataset.model !== "all" && cell.dataset.col !== b.dataset.model;
+  // Series: one picked model carries through the rail, the cards, the table and the quote form.
+  const series = seriesOf(specsOf(p));
+  if (series) {
+    const instrument = root.querySelector('#quote-form input[name="instrument_76xcrz"]');
+    const apply = (name, { updateUrl = true } = {}) => {
+      pickedModel = series.models.includes(name) ? name : "";
+      const col = String(series.models.indexOf(pickedModel));
+      root.querySelectorAll("[data-pick]").forEach((b) => {
+        const on = b.dataset.pick === pickedModel;
+        if (!b.hasAttribute("data-pick-only")) b.setAttribute("aria-pressed", String(on));
+        const label = b.querySelector("[data-pick-label]");
+        if (label) label.textContent = on ? "Selected" : "Select";
       });
-    }));
-    cmp.querySelector("[data-diff-only]").addEventListener("change", (e) => cmp.classList.toggle("is-diff-only", e.target.checked));
+      root.querySelectorAll("[data-model-card]").forEach((c) => c.classList.toggle("is-picked", c.dataset.modelCard === pickedModel));
+      root.querySelectorAll(".ip-cmp [data-col]").forEach((cell) => cell.classList.toggle("is-picked", cell.dataset.col === col));
+      root.querySelectorAll('input[name="series_model"]').forEach((r) => { r.checked = r.value === pickedModel; });
+      const label = pickedModel || p.title;
+      root.querySelectorAll("[data-product-name]").forEach((el) => { el.textContent = label; });
+      if (instrument) instrument.value = pickedModel ? `${p.title}: ${pickedModel}` : `${p.title} (model not decided)`;
+      const cta = root.querySelector("[data-cta-label]");
+      if (cta) cta.textContent = pickedModel ? `Enquire about the ${pickedModel}` : "Request a quote";
+      if (updateUrl) {
+        const url = new URL(location.href);
+        if (pickedModel) url.searchParams.set("model", slugOf(pickedModel));
+        else url.searchParams.delete("model");
+        history.replaceState(history.state, "", url);
+      }
+    };
+    root.querySelectorAll("[data-pick]").forEach((b) => b.addEventListener("click", () => apply(b.dataset.pick)));
+    root.querySelectorAll('input[name="series_model"]').forEach((r) => r.addEventListener("change", () => apply(r.value)));
+    apply(pickedModel, { updateUrl: false });
+    root.querySelector("#quote-form")?.addEventListener("reset", () => setTimeout(() => apply(pickedModel, { updateUrl: false })));
+    const cmp = root.querySelector(".ip-cmp");
+    cmp?.querySelector("[data-diff-only]")?.addEventListener("change", (e) => cmp.classList.toggle("is-diff-only", e.target.checked));
   }
+
+  // Hero gallery: thumbnails swap the main picture.
+  const stageImg = root.querySelector(".ip-stage__img");
+  root.querySelectorAll("[data-thumb]").forEach((t, _, all) => t.addEventListener("click", () => {
+    if (stageImg) { stageImg.src = t.dataset.thumb; stageImg.removeAttribute("width"); stageImg.removeAttribute("height"); }
+    all.forEach((x) => x.setAttribute("aria-pressed", String(x === t)));
+  }));
 
   root.querySelector("[data-print]")?.addEventListener("click", () => print());
   const copy = root.querySelector("[data-copy]");
