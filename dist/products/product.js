@@ -121,18 +121,9 @@ function heroHTML(p) {
     </div>
     <div class="ip-stage">
       <figure class="ip-stage__product">${main}</figure>
-      ${thumbsHTML(p)}
     </div>
   </section>
   ${railHTML(p)}`;
-}
-
-/** Small gallery strip on the hero image when the product has more than one picture. */
-function thumbsHTML(p) {
-  const pics = images(p).slice(0, 5);
-  if (pics.length < 2) return "";
-  return `<div class="ip-thumbs" role="group" aria-label="Product images">${pics.map((src, i) =>
-    `<button type="button" data-thumb="${esc(imageUrl(src, 1600, 1600))}" aria-pressed="${i === 0}" aria-label="Show image ${i + 1} of ${pics.length}"><img src="${esc(imageUrl(src, 160, 160))}" alt="" loading="lazy"></button>`).join("")}</div>`;
 }
 
 const specsOf = (p) => (p.specifications || []).filter((s) => s && s.label && s.value);
@@ -530,13 +521,6 @@ function wire(p) {
     const cmp = root.querySelector(".ip-cmp");
     cmp?.querySelector("[data-diff-only]")?.addEventListener("change", (e) => cmp.classList.toggle("is-diff-only", e.target.checked));
   }
-
-  // Hero gallery: thumbnails swap the main picture.
-  const stageImg = root.querySelector(".ip-stage__img");
-  root.querySelectorAll("[data-thumb]").forEach((t, _, all) => t.addEventListener("click", () => {
-    if (stageImg) { stageImg.src = t.dataset.thumb; stageImg.removeAttribute("width"); stageImg.removeAttribute("height"); }
-    all.forEach((x) => x.setAttribute("aria-pressed", String(x === t)));
-  }));
 
   root.querySelector("[data-print]")?.addEventListener("click", () => print());
   const copy = root.querySelector("[data-copy]");

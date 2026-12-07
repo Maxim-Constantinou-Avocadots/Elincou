@@ -605,7 +605,7 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
   .ip-figure { display: none; }
   .ip-cmp [hidden] { display: table-cell !important; }
   .ip-cmp.is-diff-only tbody tr { display: table-row !important; }
-  .ip-rail, .ip-thumbs, .ip-model__actions, .ip-models__help { display: none !important; }
+  .ip-rail, .ip-model__actions, .ip-models__help { display: none !important; }
   .ip-cmp__scroll { overflow: visible; }
   .ip-cmp__table { min-width: 0; font-size: 10pt; }
   .ip-cmp__table thead th { position: static; background: #eee; color: #000; }
@@ -730,11 +730,6 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
 .ip-form__choices--models { grid-template-columns: repeat(min(var(--n), 5), minmax(0, 1fr)); }
 .ip-form__choices--models span { min-height: 72px; }
 
-.ip-thumbs { position: absolute; left: clamp(16px, 2vw, 32px); bottom: clamp(16px, 2vw, 32px); z-index: 2; display: flex; gap: 8px; }
-.ip-thumbs button { width: 64px; height: 64px; padding: 6px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
-.ip-thumbs button[aria-pressed="true"] { border: 2px solid var(--onyx); padding: 5px; }
-.ip-thumbs img { width: 100%; height: 100%; object-fit: contain; }
-
 @media (max-width: 1100px) {
   .ip-rail { grid-template-columns: 1fr; }
   .ip-rail__label { padding-block: .8rem; border-bottom: 1px solid var(--line); }
@@ -747,5 +742,4 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
   .ip-models__grid { grid-template-columns: 1fr; }
   .ip-form__choices--models { grid-template-columns: 1fr 1fr; }
   .ip-form__choices--models span { min-height: 0; }
-  .ip-thumbs button { width: 52px; height: 52px; }
 }
