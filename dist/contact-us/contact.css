@@ -272,7 +272,7 @@
   height: 3px;
   background: linear-gradient(90deg, #61bb78 0 36%, #3777ff 36% 72%, #ffe156 72%);
 }
-#enquiry-form[hidden] { display: none; }
+#enquiry-form[hidden], .enquiry-done[hidden] { display: none; }
 .enquiry-compose__head {
   display: flex;
   justify-content: space-between;
