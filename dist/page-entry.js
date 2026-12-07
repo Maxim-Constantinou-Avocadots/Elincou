@@ -11,6 +11,10 @@
     root.classList.add("home-intro");
   }
 
+  document.addEventListener("DOMContentLoaded", () => {
+    import("/cookie-consent.js?v=1").catch((error) => console.warn("Cookie choices could not load.", error));
+  }, { once: true });
+
   window.addEventListener("pagereveal", (event) => {
     if (event.viewTransition) root.classList.add("has-page-transition");
   });
