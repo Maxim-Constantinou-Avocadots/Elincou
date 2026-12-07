@@ -93,10 +93,10 @@
     try {
       const manager = await Promise.race([
         managerReady,
-        new Promise((_, reject) => setTimeout(() => reject(new Error("Consent service unavailable")), 8000))
+        new Promise((_, reject) => setTimeout(() => reject(new Error("Consent service unavailable")), 30000))
       ]);
       const updated = await new Promise((resolve, reject) => {
-        const timeout = setTimeout(() => reject(new Error("Consent update timed out")), 10000);
+        const timeout = setTimeout(() => reject(new Error("Consent update timed out")), 15000);
         const complete = (callback, value) => { clearTimeout(timeout); callback(value); };
         manager.setConsentPolicy(policy,
           (value) => complete(resolve, value), (error) => complete(reject, error));
