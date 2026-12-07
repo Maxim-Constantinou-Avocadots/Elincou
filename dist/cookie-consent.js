@@ -132,6 +132,12 @@
   panel.addEventListener("click", handle);
   dialog.addEventListener("click", handle);
   reopen.addEventListener("click", preferences);
+  // Any page control marked data-cookie-settings (for example on the Cookie Policy) opens the same panel.
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest("[data-cookie-settings]")) return;
+    event.preventDefault();
+    preferences();
+  });
   window.addEventListener("storage", (event) => {
     if (event.key === storageKey) location.reload();
   });

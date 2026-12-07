@@ -82,6 +82,22 @@ let pickedModel = (() => {
   return (wanted && series && series.models.find((m) => slugOf(m) === wanted)) || "";
 })();
 
+/**
+ * Responsive sources for a CMS image: CDN-resized widths up to the original's own width (capped at
+ * 1600), so phones and tablets never download the full-size original.
+ */
+function responsive(src, sizes) {
+  const m = /^wix:image:\/\/v1\/([^/#]+)/.exec(src || "");
+  if (!m) return { src: esc(src), attrs: "" };
+  const { width: ow } = imageSize(src);
+  const widths = [...new Set([480, 800, 1200, 1600].filter((w) => w < ow).concat(Math.min(ow, 1600)))];
+  const url = (w) => `https://static.wixstatic.com/media/${m[1]}/v1/fit/w_${w},h_${w},q_90/${m[1]}`;
+  return {
+    src: esc(url(widths[widths.length - 1])),
+    attrs: ` srcset="${esc(widths.map((w) => `${url(w)} ${w}w`).join(", "))}" sizes="${sizes}"`,
+  };
+}
+
 const lines = (value) => esc(value).split("\n").map((l) => `<span>${l}</span>`).join("");
 
 // ---------- section templates ----------
@@ -92,8 +108,9 @@ function heroHTML(p) {
   const maker = p.manufacturer
     ? `<div class="ip-maker">${p.manufacturerLogo ? `<img src="${esc(imageUrl(p.manufacturerLogo, 260, 90))}" alt="${esc(p.manufacturer)}" height="28">` : `<span class="ip-maker__name">${esc(p.manufacturer)}</span>`}<span class="ip-maker__by">Manufacturer</span></div>`
     : "";
+  const hero = responsive(heroImage, "(max-width: 960px) 84vw, 46vw");
   const main = heroImage
-    ? `<img class="ip-stage__img" src="${esc(imageUrl(heroImage, 1600, 1600))}" alt="${esc(p.title)}" width="${imageSize(heroImage).width}" height="${imageSize(heroImage).height}" fetchpriority="high">`
+    ? `<img class="ip-stage__img" src="${hero.src}"${hero.attrs} alt="${esc(p.title)}" width="${imageSize(heroImage).width}" height="${imageSize(heroImage).height}" fetchpriority="high">`
     : `<div class="ip-stage__empty">${PLACEHOLDER}</div>`;
   const video = p.youtubeUrl || p.videoUrl;
   const rail = railHTML(p);
@@ -191,8 +208,9 @@ function figuresHTML(p) {
 function overviewHTML(p, n) {
   if (!p.overview) return "";
   const pics = images(p);
+  const second = responsive(pics[1], "(max-width: 960px) 92vw, 50vw");
   const figure = pics[1]
-    ? `<figure class="ip-figure"><img src="${esc(imageUrl(pics[1], 1600, 1600))}" alt="${esc(p.title)}" loading="lazy"><figcaption>Fig. 01 — ${esc(p.title)}</figcaption></figure>`
+    ? `<figure class="ip-figure"><img src="${second.src}"${second.attrs} alt="${esc(p.title)}" loading="lazy"><figcaption>Fig. 01 — ${esc(p.title)}</figcaption></figure>`
     : "";
   const maker = p.manufacturer
     ? `<aside class="ip-makercard">

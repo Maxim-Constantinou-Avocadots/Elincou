@@ -670,3 +670,32 @@ html:not(.home-intro) #loader { display: none; }
     to { transform: translateY(-100%); visibility: hidden; }
   }
 }
+
+/* Touch targets: at least 44px tall on tablet and phone screens. */
+@media (max-width: 1100px) {
+  .elincou-nav__toggle, .elincou-nav__contact { min-height: 44px; }
+  .elincou-nav__brand { display: inline-flex; align-items: center; min-height: 44px; }
+  .hero .el-btn, .faqs__contact { height: auto; min-height: 44px; }
+}
+
+/* Small labels on product cards: larger, and dark enough to read (WCAG AA contrast). */
+.pcard__cat { font-size: 11.5px; color: #5f5f5f; }
+.pcard__idx { color: #2e7d4c; }
+
+/* Cookie Policy: the button that reopens cookie preferences (matches the legal pages' outlined button). */
+.legal-cookie-settings {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.4rem;
+  min-height: 44px;
+  padding: .65rem 1.1rem;
+  border: 1px solid var(--legal-accent, #0e0e0e);
+  background: var(--legal-accent, #0e0e0e);
+  color: #fff;
+  font: inherit;
+  font-size: .9375rem;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease;
+}
+.legal-cookie-settings span { width: 6px; height: 6px; background: currentColor; }
+.legal-cookie-settings:is(:hover, :focus-visible) { background: #fff; color: var(--legal-accent, #0e0e0e); }

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found — Elincou</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/Logo/elincou-discipline.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400;600&amp;display=swap">
+  <link rel="stylesheet" href="/buttons.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #111;
+      background: #fff;
+      font: 400 1rem/1.5 "Gothic A1", Arial, sans-serif;
+    }
+    header, .error-copy { padding-inline: clamp(1.25rem, 5vw, 7rem); }
+    header {
+      display: flex;
+      align-items: center;
+      min-height: 4.5rem;
+      border-bottom: 1px solid #e6e6e6;
+    }
+    header a { display: inline-flex; }
+    header img { display: block; width: 7.5rem; height: auto; }
+    main {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      min-height: calc(100svh - 4.5rem);
+    }
+    .error-copy {
+      align-self: center;
+      padding-block: clamp(3.5rem, 9vw, 9rem);
+    }
+    .status {
+      width: min(100%, 12rem);
+      margin: 0;
+      padding-bottom: .65rem;
+      border-bottom: 2px solid transparent;
+      border-image: linear-gradient(90deg, #61bb78 33.33%, #3777ff 33.33% 66.67%, #ffe156 66.67%) 1;
+      font-size: .875rem;
+      letter-spacing: .06em;
+    }
+    h1 {
+      margin: 1.8rem 0 1rem;
+      font-size: clamp(3.1rem, 6.7vw, 8rem);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -.075em;
+    }
+    h1 span { color: #61bb78; }
+    .description { max-width: 29rem; margin: 0; color: #454945; }
+    .home-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .9rem;
+      min-height: 3rem;
+      margin-top: 2rem;
+      padding: .65rem 1.2rem;
+      border: 1px solid #111;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      transition: background-color 200ms ease, color 200ms ease;
+    }
+    .home-link::after {
+      content: "";
+      width: .44rem;
+      height: .44rem;
+      background: currentColor;
+    }
+    .home-link:hover, .home-link:focus-visible { background: #fff; color: #111; }
+    a:focus-visible { outline: 2px solid #61bb78; outline-offset: 4px; }
+    .error-mark {
+      display: grid;
+      place-items: center;
+      background: #f3f2f7;
+    }
+    .error-mark::before {
+      content: "";
+      width: min(63%, 31rem);
+      aspect-ratio: 1;
+      background: #61bb78;
+      mask: url("/assets/Logo/elincou-discipline.svg") center / contain no-repeat;
+    }
+    @media (max-width: 750px) {
+      main { grid-template-columns: 1fr; min-height: 0; }
+      .error-mark { min-height: 17rem; }
+      .error-mark::before { width: min(42%, 13rem); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .home-link { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" aria-label="Elincou home">
+      <img src="/assets/Logo/elincou-nav.svg" width="132" height="45" alt="">
+    </a>
+  </header>
+  <main>
+    <section class="error-copy">
+      <p class="status">ERROR 404</p>
+      <h1>Page not found<span>.</span></h1>
+      <p class="description">This page may have moved, or the address may be incorrect.</p>
+      <a class="home-link" href="/">Back to Home</a>
+    </section>
+    <div class="error-mark" aria-hidden="true"></div>
+  </main>
+</body>
+</html>

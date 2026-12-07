@@ -370,10 +370,9 @@
   display: block;
   width: 100%;
   margin-top: .45rem;
-  padding: .7rem 0 .75rem;
-  border: 0;
-  border-bottom: 1px solid #0e0e0e47;
-  background: transparent;
+  padding: .7rem .9rem .75rem;
+  border: 1px solid #0e0e0e47;
+  background: var(--el-white);
   color: var(--onyx);
   font: inherit;
   font-family: var(--el-font-family);
@@ -381,14 +380,14 @@
   font-weight: 400;
   letter-spacing: 0;
   text-transform: none;
-  transition: border-color .3s var(--exp), box-shadow .3s var(--exp);
+  transition: border-color .3s var(--exp);
 }
 .enquiry-compose textarea {
   display: block;
   width: 100%;
   min-height: 10rem;
   padding: 1rem 1.1rem;
-  border: 1px solid #0e0e0e33;
+  border: 1px solid #0e0e0e47;
   background: var(--el-white);
   color: var(--onyx);
   font: inherit;
@@ -396,7 +395,7 @@
   font-weight: 400;
   line-height: 1.6;
   resize: vertical;
-  transition: border-color .3s var(--exp), box-shadow .3s var(--exp);
+  transition: border-color .3s var(--exp);
 }
 .enquiry-compose textarea::placeholder { color: #8a8a8a; }
 .enquiry-count {
@@ -446,7 +445,7 @@
 .enquiry-under { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
 .enquiry-under .enquiry-error { margin-top: .6rem; }
 .enquiry-under .enquiry-count { margin-left: auto; }
-.contact-page main .enquiry-fields input[aria-invalid="true"] { border-bottom-color: #c2410c; }
+.contact-page main .enquiry-fields input[aria-invalid="true"] { border-color: #c2410c; }
 .contact-page main .enquiry-compose textarea[aria-invalid="true"] { border-color: #c2410c; }
 .enquiry-cta:disabled { opacity: .6; cursor: progress; }
 .enquiry-status:not(:empty) { color: #c2410c; }
@@ -487,15 +486,10 @@
 }
 
 .contact-page main :focus-visible { outline: 2px solid var(--g); outline-offset: 3px; }
-.contact-page main .enquiry-fields input:focus {
-  outline: none;
-  border-bottom-color: var(--g);
-  box-shadow: 0 1px 0 var(--g);
-}
-.contact-page main .enquiry-compose textarea:focus {
+.contact-page main :is(.enquiry-fields input, .enquiry-compose textarea):focus {
   outline: none;
   border-color: var(--g);
-  box-shadow: inset 0 0 0 1px var(--g);
+  box-shadow: none;
 }
 .enquiry-topics input:focus-visible + span { outline: 2px solid var(--g); outline-offset: -2px; }
 

@@ -1,6 +1,7 @@
 """Build the product pages and the catalogue from the Products CMS snapshot.
 
     python3 scripts/build-products.py            # uses data/products.json
+    python3 scripts/build-social.py              # then: social tags on the other pages
 
 data/products.json is a snapshot of the Wix "Products" collection (same field keys). Each product
 gets dist/products/<slug>/index.html with its SEO head, structured data, a no-JS fallback and the
@@ -18,9 +19,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 DATA = ROOT / "data" / "products.json"
 CATALOGUE = DIST / "products" / "index.html"
-VERSION = "20261207-3"  # bump for product detail asset changes
-CATALOGUE_CSS_VERSION = "20261202-8"
+VERSION = "20261207-4"  # bump for product detail asset changes
+CATALOGUE_CSS_VERSION = "20261207-1"
 
+SHARE_IMAGE = "https://static.wixstatic.com/media/2ea7da_2dcfb434eb0c441d93308b1d752ddb54~mv2.jpg"
 ESC = lambda s: html.escape(str(s or ""), quote=True)
 
 
@@ -92,14 +94,20 @@ def noscript(p):
     </div></noscript>"""
 
 
+# Shorter meta descriptions for products whose card text runs past 160 characters (card text unchanged).
+SEO_DESCRIPTIONS = {k: v for k, v in json.loads((ROOT / "data" / "seo-descriptions.json").read_text()).items() if not k.startswith("_")}
+
+
 def product_head(head, p):
     desc = p.get("cardDescription") or p.get("intro") or ""
+    meta_desc = SEO_DESCRIPTIONS.get(p["slug"], desc)
     title = f'{p["title"]} — {p["discipline"] + " | " if p.get("discipline") else ""}Elincou'
     head = re.sub(r"<title>.*?</title>", f"<title>{ESC(title)}</title>", head)
-    head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{ESC(desc)}">', head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{ESC(meta_desc)}">', head)
     head = re.sub(r'<link rel="stylesheet" href="/products\.css[^"]*">', "", head)
     head = re.sub(r'<script[^>]*src="/products\.js[^"]*"[^>]*></script>', "", head)  # catalogue script
     image = image_url(p.get("mainImage"), 1200, 1200)
+    share_image = image or SHARE_IMAGE  # products without a photo still get a social image
     ld = {"@context": "https://schema.org", "@type": "Product", "name": p["title"], "description": desc,
           "category": p.get("discipline") or None, "image": image or None,
           "brand": {"@type": "Brand", "name": p["manufacturer"]} if p.get("manufacturer") else None,
@@ -107,8 +115,8 @@ def product_head(head, p):
           if p.get("manufacturer") else None}
     ld = {k: v for k, v in ld.items() if v}
     extra = (f'<meta property="og:type" content="product"><meta property="og:title" content="{ESC(p["title"])} — Elincou">'
-             f'<meta property="og:description" content="{ESC(desc)}">'
-             + (f'<meta property="og:image" content="{ESC(image)}">' if image else "")
+             f'<meta property="og:description" content="{ESC(meta_desc)}">'
+             + f'<meta property="og:image" content="{ESC(share_image)}"><meta name="twitter:card" content="summary_large_image">'
              + f'<link rel="stylesheet" href="/products.css?v={VERSION}"><link rel="stylesheet" href="/products/product.css?v={VERSION}">'
              + f'<script type="module" src="/products/product.js?v={VERSION}"></script>'
              + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
@@ -125,6 +133,8 @@ def main():
     head_end = source.index("<main")
     main_end = source.index("</main>") + len("</main>")
     head, tail = source[:head_end], source[main_end:]
+    # The catalogue's own social tags (from build-social.py) don't belong on product pages.
+    head = re.sub(r'<meta (?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>', "", head)
 
     # Remove pages of products that are no longer in the snapshot.
     for folder in (DIST / "products").iterdir():
