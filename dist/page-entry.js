@@ -12,7 +12,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    import("/cookie-consent.js?v=1").catch((error) => console.warn("Cookie choices could not load.", error));
+    import("/cookie-consent.js?v=2").catch((error) => console.warn("Cookie choices could not load.", error));
   }, { once: true });
 
   window.addEventListener("pagereveal", (event) => {

@@ -60,10 +60,20 @@
     legal.append(item);
   } else document.body.append(reopen);
 
+  // The headless manager exists before Wix supplies its policy and authenticated client.
+  // Wait for that setup script too, so choices cannot race its initialisation.
   const managerReady = new Promise((resolve) => {
-    if (window.consentPolicyManager) resolve(window.consentPolicyManager);
-    else window.addEventListener("consentPolicyManagerReady",
-      () => resolve(window.consentPolicyManager), { once: true });
+    const observe = () => {
+      const script = document.getElementById("site-consent-policy");
+      if (!script) return;
+      observer.disconnect();
+      const ready = () => resolve(window.consentPolicyManager);
+      script.addEventListener("load", ready, { once: true });
+      if (performance.getEntriesByName(script.src).some((entry) => entry.responseEnd > 0)) ready();
+    };
+    const observer = new MutationObserver(observe);
+    observer.observe(document.head, { childList: true });
+    observe();
   });
 
   function status(message) {
@@ -85,15 +95,15 @@
         managerReady,
         new Promise((_, reject) => setTimeout(() => reject(new Error("Consent service unavailable")), 8000))
       ]);
-      await new Promise((resolve, reject) => {
+      const updated = await new Promise((resolve, reject) => {
         const timeout = setTimeout(() => reject(new Error("Consent update timed out")), 10000);
         const complete = (callback, value) => { clearTimeout(timeout); callback(value); };
-        const result = manager.setConsentPolicy(policy,
+        manager.setConsentPolicy(policy,
           (value) => complete(resolve, value), (error) => complete(reject, error));
-        if (result?.then) result.then((value) => complete(resolve, value), (error) => complete(reject, error));
       });
-      const current = manager.getCurrentConsentPolicy();
-      if (optional.some((key) => current.policy[key] !== policy[key])) throw new Error("Consent was not applied");
+      if (updated?.policy && optional.some((key) => updated.policy[key] !== policy[key])) {
+        throw new Error("Consent was not applied");
+      }
       const record = { version: 1, policy, expiresAt: Date.now() + lifetime };
       localStorage.setItem(storageKey, JSON.stringify(record));
       saved = record;
@@ -122,14 +132,6 @@
   panel.addEventListener("click", handle);
   dialog.addEventListener("click", handle);
   reopen.addEventListener("click", preferences);
-  managerReady.then((manager) => {
-    // Restore only this banner's explicit visitor choice, never infer agreement from Wix defaults.
-    const expected = saved?.policy || minimal;
-    const current = manager.getCurrentConsentPolicy().policy;
-    if (optional.some((key) => current[key] !== expected[key])) {
-      manager.setConsentPolicy(expected, () => {}, (error) => console.warn("Elincou consent sync failed.", error));
-    }
-  });
   window.addEventListener("storage", (event) => {
     if (event.key === storageKey) location.reload();
   });
