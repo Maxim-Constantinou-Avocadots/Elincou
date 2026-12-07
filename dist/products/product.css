@@ -614,25 +614,10 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
 
 /* Product series — model rail, "Choose your model" cards, grouped comparison table.
    Shown only when the product's specifications start with a "Models" row. */
-.ip-rail {
-  display: grid;
-  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
-  border-bottom: 1px solid var(--onyx);
-  background: #fff;
-}
-.ip-rail__label {
-  display: flex;
-  align-items: center;
-  gap: .6rem;
-  padding: 1rem var(--ip-pad);
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-}
-.ip-rail__label span { color: var(--onyx); font-weight: 600; }
-.ip-rail__list { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); border-left: 1px solid var(--line); }
+.ip-rail { position: relative; z-index: 2; align-self: end; width: 100%; border-top: 1px solid var(--line); background: #fff; }
+.ip-rail__list { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+.ip-stage--series { grid-template-rows: minmax(0, 1fr) auto; }
+.ip-stage--series .ip-stage__product { width: auto; height: 84%; max-width: 84%; }
 .ip-rail button {
   display: grid;
   align-content: start;
@@ -731,10 +716,10 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
 .ip-form__choices--models span { min-height: 72px; }
 
 @media (max-width: 1100px) {
-  .ip-rail { grid-template-columns: 1fr; }
-  .ip-rail__label { padding-block: .8rem; border-bottom: 1px solid var(--line); }
-  .ip-rail__list { border-left: 0; }
   .ip-models__grid { grid-template-columns: repeat(min(var(--n), 2), minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+  .ip-stage--series { height: auto; grid-template-rows: clamp(320px, 80vw, 540px) auto; }
 }
 @media (max-width: 640px) {
   .ip-rail__list { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }

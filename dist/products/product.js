@@ -96,6 +96,7 @@ function heroHTML(p) {
     ? `<img class="ip-stage__img" src="${esc(imageUrl(heroImage, 1600, 1600))}" alt="${esc(p.title)}" width="${imageSize(heroImage).width}" height="${imageSize(heroImage).height}" fetchpriority="high">`
     : `<div class="ip-stage__empty">${PLACEHOLDER}</div>`;
   const video = p.youtubeUrl || p.videoUrl;
+  const rail = railHTML(p);
   return `
   <nav class="ip-crumbs" aria-label="Breadcrumb"><ol>
     <li><a href="/products/index.html">Products</a></li>
@@ -119,11 +120,11 @@ function heroHTML(p) {
         ${p.manufacturerUrl ? `<li><a href="${esc(p.manufacturerUrl)}" target="_blank" rel="noopener">Manufacturer page ${ICON.out}</a></li>` : ""}
       </ul>
     </div>
-    <div class="ip-stage">
+    <div class="ip-stage${rail ? " ip-stage--series" : ""}">
       <figure class="ip-stage__product">${main}</figure>
+      ${rail}
     </div>
-  </section>
-  ${railHTML(p)}`;
+  </section>`;
 }
 
 const specsOf = (p) => (p.specifications || []).filter((s) => s && s.label && s.value);
@@ -136,12 +137,11 @@ function modelNote(series, i) {
   return row ? `${row.label.replace(/\s*\(.*\)\s*$/, "")}: ${row.values[i]}` : "";
 }
 
-/** Series only: the models in the series, right under the hero. Picking one carries through the page. */
+/** Series only: the models in the series, along the bottom of the hero image. Picking one carries through the page. */
 function railHTML(p) {
   const series = seriesOf(specsOf(p));
   if (!series) return "";
   return `<nav class="ip-rail" aria-label="Models in the ${esc(p.title)}" style="--n:${series.models.length}">
-    <p class="ip-rail__label"><span>${series.models.length} models</span> in this series</p>
     <div class="ip-rail__list">${series.models.map((m, i) => `<button type="button" data-pick="${esc(m)}" aria-pressed="false">
       <small>M.${pad(i + 1)}</small><strong>${esc(m)}</strong><span>${esc(modelNote(series, i))}</span></button>`).join("")}</div>
   </nav>`;

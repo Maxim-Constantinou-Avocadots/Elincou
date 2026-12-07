@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 DATA = ROOT / "data" / "products.json"
 CATALOGUE = DIST / "products" / "index.html"
-VERSION = "20261207-2"  # bump for product detail asset changes
+VERSION = "20261207-3"  # bump for product detail asset changes
 CATALOGUE_CSS_VERSION = "20261202-8"
 
 ESC = lambda s: html.escape(str(s or ""), quote=True)
