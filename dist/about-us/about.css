@@ -273,7 +273,8 @@
   background: transparent;
   color: #425649;
   padding: 0 clamp(10px, 1.58vw, 30px);
-  min-height: clamp(42px, 3.05vw, 55px);
+  min-height: clamp(44px, 3.05vw, 55px);
+  min-width: 44px;
   font-size: .875rem;
 }
 .about-history__years button[data-visible] { background: #e1eee5; color: var(--history-dark); }

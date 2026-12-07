@@ -452,6 +452,7 @@
   .catalogue-layout:has(.catalogue-filters:not([hidden])) { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .catalogue-filter-groups label { min-height: 44px; }
   .catalogue-results { flex: 1 1 auto; }
+  .catalogue-card__tags { font-size: .875rem; letter-spacing: .1em; }
 }
 @media (max-width: 600px) {
   .pg-hero__copy { padding-top: 32px; }

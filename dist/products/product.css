@@ -544,6 +544,13 @@ body:has(.elincou-nav--hidden) .ip-tabs { top: 0; }
   .ip-spec { grid-template-columns: 1fr; }
 }
 @media (max-width: 960px) {
+  .ip-crumbs { padding-block: 4px; }
+  :is(.ip-crumbs, .ip-quick, .ip-quote__direct) a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
   .ip-hero { grid-template-columns: 1fr; min-height: 0; }
   .ip-stage { order: -1; height: clamp(360px, 92vw, 600px); border-left: 0; border-bottom: 1px solid var(--line); }
   .ip-overview { grid-template-columns: 1fr; }
