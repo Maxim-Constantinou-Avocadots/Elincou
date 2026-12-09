@@ -37,14 +37,25 @@ shutil.copytree(source, output)
 # Version shared assets so Wix cannot serve an older cached copy.
 asset_versions = {
     "/" + name: sha256((source / name).read_bytes()).hexdigest()[:12]
-    for name in ("about-us/about.css", "buttons.css", "page-entry.js", "products.css", "products/product.css")
+    for name in (
+        "about-us/about.css",
+        "buttons.css",
+        "homepage.css",
+        "page-entry.js",
+        "products.css",
+        "products/product.css",
+        "products/product.js",
+    )
 }
 
 # Keep page queries and fragments. Other asset links and external URLs stay as authored.
 href = re.compile(r'(\bhref\s*=\s*)(["\'])(/[^"\'?#]*)([^"\']*)\2', re.IGNORECASE)
 
 
-shared_script = re.compile(r'(<script\b[^>]*?\ssrc\s*=\s*)(["\'])(/page-entry\.js)\2', re.IGNORECASE)
+shared_script = re.compile(
+    r'(<script\b[^>]*?\ssrc\s*=\s*)(["\'])(/(?:page-entry\.js|products/product\.js))(?:\?v=[^"\'&#]+)?\2',
+    re.IGNORECASE,
+)
 canonical_link = re.compile(r'<link\b(?=[^>]*\srel\s*=\s*(["\'])canonical\1)[^>]*>', re.IGNORECASE)
 
 

@@ -328,7 +328,7 @@ function quoteHTML(p, n) {
       </ul>
       <dl class="ip-quote__direct">
         <div><dt>Email</dt><dd><a href="mailto:hello@elincou.com?subject=${encodeURIComponent(p.title + " enquiry")}">hello@elincou.com</a></dd></div>
-        <div><dt>Phone</dt><dd><a href="tel:+35799123456">+357 99 123 456</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+35722719519">+357 22 719519</a></dd></div>
       </dl>
     </div>
     <div class="ip-quote__panel">

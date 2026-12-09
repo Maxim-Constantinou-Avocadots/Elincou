@@ -445,6 +445,7 @@
 @media (max-width: 960px) {
   .pg-hero { grid-template-columns: 1fr; min-height: 0; }
   .pg-hero__media { order: -1; height: clamp(340px, 100vw, 560px); border-left: 0; border-bottom: 1px solid var(--line); }
+  .catalogue-card__idx, .catalogue-card__tags { font-size: .875rem; letter-spacing: .1em; }
 }
 @media (max-width: 760px) {
   .catalogue-list__head { display: block; }
@@ -452,7 +453,6 @@
   .catalogue-layout:has(.catalogue-filters:not([hidden])) { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .catalogue-filter-groups label { min-height: 44px; }
   .catalogue-results { flex: 1 1 auto; }
-  .catalogue-card__tags { font-size: .875rem; letter-spacing: .1em; }
 }
 @media (max-width: 600px) {
   .pg-hero__copy { padding-top: 32px; }

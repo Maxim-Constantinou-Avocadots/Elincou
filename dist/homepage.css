@@ -141,6 +141,18 @@ section[id] { scroll-margin-top: var(--head-h); }
   .elincou-footer__grid { grid-template-columns: 1fr 1fr; gap: 2rem 2.5rem; }
   .elincou-footer__art, .elincou-footer__navigation,
   .elincou-footer__legal, .elincou-footer__values { grid-column: auto; }
+  .elincou-footer nav a,
+  .elincou-footer__credit a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .elincou-footer__pages button {
+    place-items: center start;
+    width: 44px;
+    height: 44px;
+  }
 }
 @media (max-width: 600px) {
   .elincou-footer { padding: 3vw 3vw 0; font-size: 1rem; }
