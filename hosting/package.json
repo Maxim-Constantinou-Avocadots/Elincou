@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@wix/astro": "^3.1.4",
+    "@wix/astro-wix-hosting-adapter": "^3.0.5",
+    "@wix/cli": "^1.2.23",
+    "@wix/essentials": "^1.0.15",
+    "astro": "^7.3.2"
+  }
+}

@@ -1,0 +1,8 @@
+/.astro/
+/.wix/
+/.wrangler/
+/.env*
+/dist/
+/node_modules/
+/public/
+/src/generated/
